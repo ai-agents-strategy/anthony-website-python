@@ -1,0 +1,36 @@
+# Site Architecture
+
+Personal brand website for "Python for Marketing" — Anthony's public identity, writing, and open-source work.
+
+Built with Astro (static output), Markdown/MDX content collections, and deployed via GitHub Actions to GitHub Pages.
+
+Site URL configured in `astro.config.mjs` as `https://anthony.id`. No base path — assumes custom domain. GitHub repo: `christmantoro/anthony-id`.
+
+## Stack
+
+- **Astro** — static site generator, content collections, zero-JS by default
+- **MDX** — enabled via `@astrojs/mdx` for interactive content later
+- **Sitemap** — auto-generated via `@astrojs/sitemap`
+- **Atkinson font** — loaded locally via `astro/config` font API, woff files in `src/assets/fonts/`
+
+## Global constants
+
+`src/consts.ts` holds all site-wide values: `SITE_TITLE`, `SITE_DESCRIPTION`, `SITE_AUTHOR`, `GITHUB_URL`, `LINKEDIN_URL`, `EMAIL`. Import from here — do not hardcode strings in components.
+
+## Layout system
+
+`src/layouts/BlogPost.astro` — used for writing post detail pages. Props: `title`, `description`, `publishedAt`, `updatedAt?`, `tags?`. Not tied to any specific collection type.
+
+Other pages use full inline `<!doctype html>` with `<BaseHead>`, `<Header>`, `<Footer>` components — no shared page layout wrapper for non-article pages.
+
+## Components
+
+- `BaseHead.astro` — meta tags, OG, canonical, font preload, RSS link
+- `Header.astro` — nav (Writing, Open Source, About) + GitHub icon link
+- `Footer.astro` — copyright, GitHub + LinkedIn + email icon links
+- `FormattedDate.astro` — formats Date to human-readable string
+- `HeaderLink.astro` — nav anchor with active state styling
+
+## CSS
+
+`src/styles/global.css` — base styles, CSS variables (`--accent`, `--gray`, `--gray-light`, `--gray-dark`, `--black`, `--box-shadow`). Bear Blog-derived. All component-level styles are scoped via `<style>` blocks in `.astro` files.

@@ -1,0 +1,37 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Case Studies — Anthony"
+			description="Deep dives into real marketing and automation problems solved with Python."
+		/>
+		<style>
+			.page-title {
+				margin-bottom: 0.25em;
+			}
+			.coming-soon {
+				color: rgb(var(--gray));
+				font-style: italic;
+				margin-top: 2em;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1 class="page-title">Case Studies</h1>
+			<p>
+				Deep dives into real problems: the business context, the Python approach, the tools
+				used, the outcome, and what I learned.
+			</p>
+			<p class="coming-soon">Case studies coming soon. Follow along in the <a href="/writing">writing</a> section.</p>
+		</main>
+		<Footer />
+	</body>
+</html>

@@ -1,0 +1,43 @@
+# Pages
+
+All pages live in `src/pages/`. Static output — no SSR.
+
+## /
+
+`src/pages/index.astro`
+
+Sections:
+1. **Hero** — "Python for Marketing" headline, subheadline from `SITE_DESCRIPTION`, two CTAs (primary: Writing, secondary: Open Source)
+2. **Writing** — latest 3 non-draft posts sorted by `publishedAt` desc, link to `/writing`
+3. **Open Source** — featured projects (`featured: true`), up to 3, link to `/open-source`
+4. **About snippet** — two-sentence bio, link to `/about`
+
+## /writing
+
+`src/pages/writing/index.astro` — all non-draft posts, sorted newest first. Shows title, description, date, tags.
+
+`src/pages/writing/[...slug].astro` — post detail via `getStaticPaths` over `posts` collection. Renders `BlogPost` layout with post data + `<Content />`.
+
+## /open-source
+
+`src/pages/open-source/index.astro` — all projects as cards. Shows title, status badge, description, stack tags, GitHub/demo/details links.
+
+## /projects/[slug]
+
+`src/pages/projects/[slug].astro` — project detail via `getStaticPaths` over `projects` collection. Shows full metadata + rendered markdown body.
+
+## /about
+
+`src/pages/about.astro` — inline page (no layout wrapper). Story: sales/marketing → Python. Current focus list. Links to GitHub, LinkedIn, email, writing.
+
+## /contact
+
+`src/pages/contact.astro` — three contact cards: email, GitHub, LinkedIn. No form — direct links for v1.
+
+## /case-studies
+
+`src/pages/case-studies/index.astro` — placeholder. Describes format, points to writing section. Phase 2 work.
+
+## /rss.xml
+
+`src/pages/rss.xml.js` — RSS feed of all non-draft posts. Uses `@astrojs/rss`. Items link to `/writing/[slug]/`.

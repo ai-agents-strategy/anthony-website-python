@@ -1,0 +1,135 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+
+export async function getStaticPaths() {
+	const projects = await getCollection('projects');
+	return projects.map((project) => ({
+		params: { slug: project.id },
+		props: project,
+	}));
+}
+
+type Props = CollectionEntry<'projects'>;
+
+const project = Astro.props;
+const { Content } = await render(project);
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={`${project.data.title} — Anthony`} description={project.data.description} />
+		<style>
+			.back {
+				display: inline-block;
+				margin-bottom: 2em;
+				color: var(--accent);
+				text-decoration: none;
+				font-size: 0.9em;
+			}
+			.back:hover {
+				text-decoration: underline;
+			}
+			.project-header {
+				margin-bottom: 2em;
+				padding-bottom: 1.5em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
+			.project-header h1 {
+				margin-bottom: 0.3em;
+			}
+			.project-meta {
+				display: flex;
+				align-items: center;
+				gap: 1em;
+				flex-wrap: wrap;
+				margin-bottom: 1em;
+			}
+			.status-badge {
+				font-size: 0.78em;
+				padding: 0.2em 0.6em;
+				border-radius: 4px;
+			}
+			.status-active { background: #d1fae5; color: #065f46; }
+			.status-wip { background: #fef3c7; color: #92400e; }
+			.status-archived { background: rgb(var(--gray-light)); color: rgb(var(--gray)); }
+			.stack {
+				display: flex;
+				gap: 0.4em;
+				flex-wrap: wrap;
+			}
+			.stack-tag {
+				background: rgb(var(--gray-light));
+				color: rgb(var(--gray-dark));
+				padding: 0.15em 0.5em;
+				border-radius: 4px;
+				font-size: 0.78em;
+			}
+			.desc {
+				color: rgb(var(--gray));
+				font-size: 1.05em;
+				margin-bottom: 1.2em;
+			}
+			.project-links {
+				display: flex;
+				gap: 1em;
+				flex-wrap: wrap;
+			}
+			.project-links a {
+				color: var(--accent);
+				text-decoration: none;
+				font-weight: 700;
+				font-size: 0.95em;
+			}
+			.project-links a:hover {
+				text-decoration: underline;
+			}
+			.prose {
+				color: rgb(var(--gray-dark));
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<a href="/open-source" class="back">&larr; Open Source</a>
+
+			<div class="project-header">
+				<h1>{project.data.title}</h1>
+				<div class="project-meta">
+					<span class={`status-badge status-${project.data.status}`}>
+						{project.data.status}
+					</span>
+					{project.data.stack.length > 0 && (
+						<div class="stack">
+							{project.data.stack.map((s) => (
+								<span class="stack-tag">{s}</span>
+							))}
+						</div>
+					)}
+				</div>
+				<p class="desc">{project.data.description}</p>
+				<div class="project-links">
+					{project.data.repoUrl && (
+						<a href={project.data.repoUrl} target="_blank" rel="noopener noreferrer">
+							View on GitHub &rarr;
+						</a>
+					)}
+					{project.data.demoUrl && (
+						<a href={project.data.demoUrl} target="_blank" rel="noopener noreferrer">
+							Live demo &rarr;
+						</a>
+					)}
+				</div>
+			</div>
+
+			<div class="prose">
+				<Content />
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

@@ -1,48 +1,274 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
+import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { GITHUB_URL, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+
+const posts = (await getCollection('posts'))
+	.filter((p) => !p.data.draft)
+	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
+	.slice(0, 3);
+
+const projects = (await getCollection('projects'))
+	.filter((p) => p.data.featured)
+	.slice(0, 3);
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<style>
+			.hero {
+				padding: 4em 0 3em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+				margin-bottom: 3em;
+			}
+			.hero h1 {
+				font-size: 3.5em;
+				margin-bottom: 0.4em;
+				line-height: 1.1;
+			}
+			.hero p {
+				font-size: 1.2em;
+				color: rgb(var(--gray));
+				max-width: 560px;
+				margin-bottom: 1.5em;
+				line-height: 1.6;
+			}
+			.cta-group {
+				display: flex;
+				gap: 1em;
+				flex-wrap: wrap;
+			}
+			.btn-primary {
+				background: var(--accent);
+				color: white;
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				font-size: 0.95em;
+			}
+			.btn-primary:hover {
+				background: var(--accent-dark);
+				color: white;
+			}
+			.btn-secondary {
+				color: var(--accent);
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				font-size: 0.95em;
+				border: 2px solid var(--accent);
+			}
+			.btn-secondary:hover {
+				background: rgb(var(--gray-light));
+			}
+			section {
+				margin-bottom: 3.5em;
+			}
+			.section-header {
+				display: flex;
+				align-items: baseline;
+				justify-content: space-between;
+				margin-bottom: 1.5em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+				padding-bottom: 0.5em;
+			}
+			.section-header h2 {
+				font-size: 1.2em;
+				margin: 0;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+				color: rgb(var(--gray));
+			}
+			.section-header a {
+				font-size: 0.9em;
+				color: var(--accent);
+				text-decoration: none;
+			}
+			.section-header a:hover {
+				text-decoration: underline;
+			}
+			.post-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: flex;
+				flex-direction: column;
+				gap: 1.5em;
+			}
+			.post-item a {
+				text-decoration: none;
+				color: inherit;
+			}
+			.post-item h3 {
+				margin: 0 0 0.2em;
+				font-size: 1.1em;
+				color: rgb(var(--black));
+			}
+			.post-item h3:hover {
+				color: var(--accent);
+			}
+			.post-item .meta {
+				font-size: 0.85em;
+				color: rgb(var(--gray));
+				margin-bottom: 0.3em;
+			}
+			.post-item p {
+				margin: 0;
+				color: rgb(var(--gray));
+				font-size: 0.95em;
+			}
+			.project-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: flex;
+				flex-direction: column;
+				gap: 1.2em;
+			}
+			.project-card {
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 8px;
+				padding: 1.2em 1.4em;
+			}
+			.project-card-top {
+				display: flex;
+				align-items: baseline;
+				justify-content: space-between;
+				gap: 1em;
+				margin-bottom: 0.4em;
+			}
+			.project-card h3 {
+				margin: 0;
+				font-size: 1.05em;
+			}
+			.project-card h3 a {
+				color: rgb(var(--black));
+				text-decoration: none;
+			}
+			.project-card h3 a:hover {
+				color: var(--accent);
+			}
+			.project-card p {
+				margin: 0 0 0.8em;
+				color: rgb(var(--gray));
+				font-size: 0.95em;
+			}
+			.stack {
+				display: flex;
+				gap: 0.4em;
+				flex-wrap: wrap;
+			}
+			.stack-tag {
+				background: rgb(var(--gray-light));
+				color: rgb(var(--gray-dark));
+				padding: 0.15em 0.5em;
+				border-radius: 4px;
+				font-size: 0.78em;
+			}
+			.status-badge {
+				font-size: 0.75em;
+				padding: 0.15em 0.5em;
+				border-radius: 4px;
+				background: #d1fae5;
+				color: #065f46;
+				white-space: nowrap;
+			}
+			.about-snippet {
+				background: rgb(var(--gray-light), 0.4);
+				border-radius: 8px;
+				padding: 1.5em 2em;
+			}
+			.about-snippet p {
+				color: rgb(var(--gray-dark));
+				margin-bottom: 1em;
+			}
+		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This template
-				serves as a lightweight, minimally-styled starting point for anyone looking to build a personal
-				website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to
-				<a href="https://docs.astro.build/">read the docs</a>
-				or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out
-				<a href="https://github.com/Charca/astro-blog-template">astro-blog-template</a>
-				by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<section class="hero">
+				<h1>Python for Marketing</h1>
+				<p>
+					I share practical ways to use Python, data, and AI to improve marketing decisions,
+					automate workflows, and build useful tools.
+				</p>
+				<div class="cta-group">
+					<a href="/writing" class="btn-primary">Read the writing</a>
+					<a href="/open-source" class="btn-secondary">Explore open source</a>
+				</div>
+			</section>
+
+			{posts.length > 0 && (
+				<section>
+					<div class="section-header">
+						<h2>Writing</h2>
+						<a href="/writing">All posts &rarr;</a>
+					</div>
+					<ul class="post-list">
+						{posts.map((post) => (
+							<li class="post-item">
+								<a href={`/writing/${post.id}/`}>
+									<p class="meta">
+										<FormattedDate date={post.data.publishedAt} />
+									</p>
+									<h3>{post.data.title}</h3>
+									<p>{post.data.description}</p>
+								</a>
+							</li>
+						))}
+					</ul>
+				</section>
+			)}
+
+			{projects.length > 0 && (
+				<section>
+					<div class="section-header">
+						<h2>Open Source</h2>
+						<a href="/open-source">All projects &rarr;</a>
+					</div>
+					<ul class="project-list">
+						{projects.map((project) => (
+							<li class="project-card">
+								<div class="project-card-top">
+									<h3>
+										<a href={`/projects/${project.id}/`}>{project.data.title}</a>
+									</h3>
+									<span class="status-badge">{project.data.status}</span>
+								</div>
+								<p>{project.data.description}</p>
+								<div class="stack">
+									{project.data.stack.map((s) => (
+										<span class="stack-tag">{s}</span>
+									))}
+								</div>
+							</li>
+						))}
+					</ul>
+				</section>
+			)}
+
+			<section class="about-snippet">
+				<div class="section-header">
+					<h2>About</h2>
+					<a href="/about">More &rarr;</a>
+				</div>
+				<p>
+					I came from sales and marketing. I learned Python to solve real problems — automating
+					reports, analyzing campaign data, building tools that save time. Now I write about
+					what I build and share it publicly.
+				</p>
+				<p>
+					The goal is to show that Python is useful for marketing people, not just engineers.
+				</p>
+			</section>
 		</main>
 		<Footer />
 	</body>
