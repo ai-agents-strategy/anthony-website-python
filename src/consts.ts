@@ -1,4 +1,4 @@
-export const SITE_TITLE = 'Anthony Ch';
+export const SITE_TITLE = 'Anthony Christmantoro';
 export const SITE_DESCRIPTION =
 	'Practical ways to use Python, data, and AI to improve marketing decisions, automate workflows, and build useful tools.';
 export const SITE_AUTHOR = 'Anthony Christmantoro';
