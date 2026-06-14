@@ -10,7 +10,7 @@ import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
 	<head>
 		<BaseHead
 			title="About — Anthony"
-			description="Sales and marketing background, now building with Python, data, and AI."
+			description="Sales and marketing background turned Python practitioner. I help marketing teams replace manual reporting with automated analytics and make confident budget decisions."
 		/>
 		<style>
 			.page-title {
@@ -28,17 +28,78 @@ import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
 				margin-bottom: 0.5em;
 				color: rgb(var(--black));
 			}
-			.focus-list {
+			.lead {
+				font-size: 1.05em;
+				line-height: 1.7;
+				margin-bottom: 1.5em;
+			}
+			.problem-box {
+				background: rgb(var(--gray-light), 0.4);
+				border-left: 4px solid var(--accent);
+				padding: 1.2em 1.5em;
+				border-radius: 0 8px 8px 0;
+				margin: 1.5em 0;
+			}
+			.problem-box p {
+				margin: 0;
+				color: rgb(var(--gray-dark));
+			}
+			.problem-box strong {
+				color: rgb(var(--black));
+			}
+			.capability-list {
 				list-style: none;
 				padding: 0;
 				margin: 0;
 				display: flex;
 				flex-direction: column;
-				gap: 0.5em;
+				gap: 1em;
 			}
-			.focus-list li::before {
-				content: '→ ';
+			.capability-list li {
+				padding-left: 1.4em;
+				position: relative;
+			}
+			.capability-list li::before {
+				content: '→';
+				position: absolute;
+				left: 0;
 				color: var(--accent);
+				font-weight: 700;
+			}
+			.capability-list .outcome {
+				display: block;
+				font-size: 0.9em;
+				color: rgb(var(--gray));
+				margin-top: 0.2em;
+			}
+			.cta-box {
+				background: var(--accent);
+				color: white;
+				padding: 1.5em 2em;
+				border-radius: 8px;
+				margin-top: 2em;
+				margin-bottom: 2em;
+			}
+			.cta-box h2 {
+				color: white;
+				margin-top: 0;
+				font-size: 1.2em;
+			}
+			.cta-box p {
+				margin-bottom: 1em;
+				opacity: 0.9;
+			}
+			.cta-box a {
+				background: white;
+				color: var(--accent);
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				display: inline-block;
+			}
+			.cta-box a:hover {
+				background: rgb(var(--gray-light));
 			}
 			.links {
 				display: flex;
@@ -62,50 +123,76 @@ import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
 		<Header />
 		<main>
 			<h1 class="page-title">About</h1>
-			<p class="tagline">Sales and marketing background. Building with Python, data, and AI.</p>
+			<p class="tagline">Sales background turned Python practitioner. I bridge marketing problems and technical solutions.</p>
 
 			<div class="content">
-				<p>
-					I spent several years in sales and marketing — running campaigns, building pipelines,
-					tracking performance, and trying to make sense of messy data in spreadsheets. At
-					some point I started learning Python to automate the parts of the job that were
-					boring and repetitive.
+				<p class="lead">
+					I spent years running B2B sales and marketing operations — pulling data from five
+					different platforms, building reports in spreadsheets, and presenting numbers to
+					leadership without being sure which campaigns were actually driving revenue.
 				</p>
 
-				<p>
-					That was the inflection point. Once I could write a script that pulled data,
-					cleaned it, and formatted a report automatically, I started seeing everything
-					differently. Not as an engineer — as a marketing person who had a new tool.
+				<div class="problem-box">
+					<p>
+						<strong>The moment that changed everything:</strong> A Monday morning where I realized
+						the "weekly report" I'd been manually assembling for three hours every Sunday
+						night could be automated with 40 lines of Python. That script ran in 90 seconds.
+						I never assembled that report manually again.
+					</p>
+				</div>
+
+				<p class="lead">
+					That was the inflection point. I started seeing every marketing bottleneck as
+					a data problem — not a people problem. Attribution gaps, slow reporting, campaign
+					performance questions that took days to answer. Python didn't make me an engineer.
+					It made me a marketer who could actually see what was happening.
 				</p>
 
-				<p>
-					Now I write about what I build. I share Python tools, automation scripts, and
-					data workflows that solve real marketing problems. The goal is practical: show
-					that Python is useful for people who think in revenue, pipelines, and customer
-					behavior.
-				</p>
-
-				<h2>Current focus</h2>
-				<ul class="focus-list">
-					<li>Python for marketing automation and reporting</li>
-					<li>Campaign analytics and performance tracking</li>
-					<li>AI tools for marketing workflows</li>
-					<li>Open-source tools built for business use cases</li>
+				<h2>What I do now</h2>
+				<ul class="capability-list">
+					<li>
+						<strong>Automated marketing reporting</strong>
+						<span class="outcome">Turn weekly manual reports into self-updating dashboards that refresh while you sleep.</span>
+					</li>
+					<li>
+						<strong>Campaign analytics & attribution</strong>
+						<span class="outcome">Connect spend data to revenue outcomes so you know which channels actually convert.</span>
+					</li>
+					<li>
+						<strong>Marketing mix modeling (starter kits)</strong>
+						<span class="outcome">Build simple models that show how budget shifts between channels affect outcomes.</span>
+					</li>
+					<li>
+						<strong>Customer segmentation & RFM analysis</strong>
+						<span class="outcome">Identify your highest-value customers and retention risks without expensive tools.</span>
+					</li>
 				</ul>
 
-				<h2>Background</h2>
-				<p>
-					Based in Indonesia. Background in B2B sales and digital marketing. Comfortable
-					with both the business side (strategy, campaigns, metrics) and the technical side
-					(Python, data pipelines, dashboards). Writing mostly for marketing and business
-					people who want to use Python practically.
+				<h2>Why this combination works</h2>
+				<p class="lead">
+					Most Python developers don't understand marketing pressure. Most marketers don't
+					speak Python. I sit in the middle — I know what "end of quarter reporting"
+					means, and I can write the script that delivers it in minutes instead of days.
+				</p>
+				<p class="lead">
+					Based in Indonesia, working with teams globally. Background in B2B sales, digital
+					marketing, and marketing operations. Technical stack: Python, pandas, DuckDB,
+					Streamlit, and whatever gets the insight across fastest.
 				</p>
 
+				<div class="cta-box">
+					<h2>Stuck with manual reports or unclear campaign data?</h2>
+					<p>
+						I work with marketing teams who are tired of spreadsheet gymnastics. If you're
+						spending more time pulling data than acting on it — let's talk.
+					</p>
+					<a href={`mailto:${EMAIL}?subject=Reporting%20Bottleneck%20—%20Let's%20Talk`}>Start a conversation →</a>
+				</div>
+
 				<div class="links">
-					<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
-					<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn &rarr;</a>
-					<a href={`mailto:${EMAIL}`}>Email &rarr;</a>
-					<a href="/writing">Writing &rarr;</a>
+					<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub →</a>
+					<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn →</a>
+					<a href="/writing">Writing →</a>
 				</div>
 			</div>
 		</main>
