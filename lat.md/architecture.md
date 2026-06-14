@@ -30,10 +30,14 @@ Other pages use full inline `<!doctype html>` with `<BaseHead>`, `<Header>`, `<F
 Shared UI components used across pages.
 
 - `BaseHead.astro` — meta tags, OG, canonical, font preload, RSS link
-- `Header.astro` — nav (Writing, Open Source, About) + GitHub icon link
+- `Header.astro` — nav (Writing, Open Source, About) + GitHub and LinkedIn icon links (desktop only)
 - `Footer.astro` — copyright, GitHub + LinkedIn + email icon links
 - `FormattedDate.astro` — formats Date to human-readable string
 - `HeaderLink.astro` — nav anchor with active state styling
+- `HomeHero.astro` — hero section with headline, tagline, and CTA buttons (index page only)
+- `HomePostList.astro` — Writing section; accepts `posts: CollectionEntry<'posts'>[]`, renders top 3
+- `HomeProjectList.astro` — Open Source section; accepts `projects: CollectionEntry<'projects'>[]`, renders top 3
+- `HomeAbout.astro` — About snippet section with link to `/about` (index page only)
 
 ## CSS
 
