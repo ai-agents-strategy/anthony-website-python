@@ -65,6 +65,35 @@ const { title, description, publishedAt, updatedAt, tags = [] } = Astro.props;
 				font-size: 0.8em;
 				text-decoration: none;
 			}
+			.article-cta {
+				background: var(--accent);
+				color: white;
+				padding: 1.5em 2em;
+				border-radius: 8px;
+				margin-top: 2.5em;
+			}
+			.article-cta h2 {
+				color: white;
+				margin-top: 0;
+				font-size: 1.2em;
+			}
+			.article-cta p {
+				margin-bottom: 1em;
+				opacity: 0.9;
+				line-height: 1.6;
+			}
+			.article-cta a {
+				background: white;
+				color: var(--accent);
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				display: inline-block;
+			}
+			.article-cta a:hover {
+				background: rgb(var(--gray-light));
+			}
 		</style>
 	</head>
 
@@ -93,6 +122,15 @@ const { title, description, publishedAt, updatedAt, tags = [] } = Astro.props;
 						<hr />
 					</div>
 					<slot />
+
+					<div class="article-cta">
+						<h2>Facing the same problem?</h2>
+						<p>
+							I work with marketing teams to automate reporting, build analytics dashboards,
+							and replace manual data work with Python-powered workflows.
+						</p>
+						<a href="/contact">Start a conversation →</a>
+					</div>
 				</div>
 			</article>
 		</main>
