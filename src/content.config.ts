@@ -26,6 +26,9 @@ const projects = defineCollection({
 		demoUrl: z.string().url().optional(),
 		articleSlug: z.string().optional(),
 		featured: z.boolean().default(false),
+		problemStatement: z.string().optional(),
+		businessImpact: z.string().optional(),
+		beforeAfter: z.string().optional(),
 	}),
 });
 

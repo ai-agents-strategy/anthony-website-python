@@ -130,9 +130,12 @@ const projects = await getCollection('projects');
 		<Header />
 		<main>
 			<h1 class="page-title">Open Source</h1>
-			<p class="page-desc">Python tools for marketing and business workflows.</p>
+			<p class="page-desc">
+				Python tools built to solve real marketing bottlenecks — automated reporting,
+				campaign analytics, and data workflows that save hours every week.
+			</p>
 			<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" class="github-link">
-				View all on GitHub &rarr;
+				Browse all on GitHub →
 			</a>
 
 			{projects.length === 0 ? (

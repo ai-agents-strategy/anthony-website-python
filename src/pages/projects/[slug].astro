@@ -3,6 +3,7 @@ import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
+import { EMAIL } from '../../consts';
 
 export async function getStaticPaths() {
 	const projects = await getCollection('projects');
@@ -90,12 +91,104 @@ const { Content } = await render(project);
 			.prose {
 				color: rgb(var(--gray-dark));
 			}
+			.impact-section {
+				background: rgb(var(--gray-light), 0.4);
+				border-radius: 8px;
+				padding: 1.5em 2em;
+				margin: 2em 0;
+			}
+			.impact-section h2 {
+				margin-top: 0;
+				font-size: 1.15em;
+				color: rgb(var(--black));
+			}
+			.impact-section p {
+				margin-bottom: 0;
+				line-height: 1.7;
+			}
+			.problem-box {
+				border-left: 4px solid #ef4444;
+				background: #fef2f2;
+				padding: 1.2em 1.5em;
+				border-radius: 0 8px 8px 0;
+				margin: 2em 0;
+			}
+			.problem-box h2 {
+				margin-top: 0;
+				font-size: 1.15em;
+				color: rgb(var(--black));
+			}
+			.problem-box p {
+				margin-bottom: 0;
+				line-height: 1.7;
+			}
+			.before-after {
+				margin: 2em 0;
+			}
+			.before-after h2 {
+				font-size: 1.15em;
+				margin-bottom: 0.8em;
+			}
+			.before-after table {
+				width: 100%;
+				border-collapse: collapse;
+				font-size: 0.95em;
+			}
+			.before-after th,
+			.before-after td {
+				padding: 0.8em 1em;
+				text-align: left;
+				border: 1px solid rgb(var(--gray-light));
+			}
+			.before-after th {
+				background: rgb(var(--gray-light), 0.5);
+				font-weight: 700;
+				color: rgb(var(--black));
+			}
+			.before-after td:first-child {
+				color: rgb(var(--gray));
+				width: 50%;
+			}
+			.before-after td:last-child {
+				color: #065f46;
+				background: #ecfdf5;
+				font-weight: 600;
+			}
+			.cta-box {
+				background: var(--accent);
+				color: white;
+				padding: 1.5em 2em;
+				border-radius: 8px;
+				margin-top: 2.5em;
+			}
+			.cta-box h2 {
+				color: white;
+				margin-top: 0;
+				font-size: 1.2em;
+			}
+			.cta-box p {
+				margin-bottom: 1em;
+				opacity: 0.9;
+				line-height: 1.6;
+			}
+			.cta-box a {
+				background: white;
+				color: var(--accent);
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				display: inline-block;
+			}
+			.cta-box a:hover {
+				background: rgb(var(--gray-light));
+			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<a href="/open-source" class="back">&larr; Open Source</a>
+			<a href="/open-source" class="back">← Open Source</a>
 
 			<div class="project-header">
 				<h1>{project.data.title}</h1>
@@ -115,19 +208,69 @@ const { Content } = await render(project);
 				<div class="project-links">
 					{project.data.repoUrl && (
 						<a href={project.data.repoUrl} target="_blank" rel="noopener noreferrer">
-							View on GitHub &rarr;
+							View on GitHub →
 						</a>
 					)}
 					{project.data.demoUrl && (
 						<a href={project.data.demoUrl} target="_blank" rel="noopener noreferrer">
-							Live demo &rarr;
+							Live demo →
 						</a>
 					)}
 				</div>
 			</div>
 
+			{project.data.problemStatement && (
+				<div class="problem-box">
+					<h2>The Problem</h2>
+					<p>{project.data.problemStatement}</p>
+				</div>
+			)}
+
+			{project.data.businessImpact && (
+				<div class="impact-section">
+					<h2>Business Impact</h2>
+					<p>{project.data.businessImpact}</p>
+				</div>
+			)}
+
+			{project.data.beforeAfter && (
+				<div class="before-after">
+					<h2>Before / After</h2>
+					<table>
+						<thead>
+							<tr>
+								<th>Before</th>
+								<th>After</th>
+							</tr>
+						</thead>
+						<tbody>
+							{project.data.beforeAfter.split('\n').filter(line => line.includes('→')).map(line => {
+								const [before, after] = line.split('→');
+								return (
+									<tr>
+										<td>{before.trim()}</td>
+										<td>{after.trim()}</td>
+									</tr>
+								);
+							})}
+						</tbody>
+					</table>
+				</div>
+			)}
+
 			<div class="prose">
 				<Content />
+			</div>
+
+			<div class="cta-box">
+				<h2>Facing the same problem?</h2>
+				<p>
+					I work with marketing teams to automate reporting, build analytics dashboards,
+					and replace manual data work with Python-powered workflows.
+				</p>
+				<a href={`mailto:${EMAIL}?subject=Project%20Inquiry%20—%20${encodeURIComponent(project.data.title)}`}>
+					Start a conversation →
+				</a>
 			</div>
 		</main>
 		<Footer />
