@@ -10,6 +10,7 @@ import HeaderLink from './HeaderLink.astro';
 			<HeaderLink href="/writing">Writing</HeaderLink>
 			<HeaderLink href="/open-source">Open Source</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
+			<HeaderLink href="/resume">Resume</HeaderLink>
 		</div>
 		<div class="social-links">
 			<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
@@ -31,6 +32,9 @@ import HeaderLink from './HeaderLink.astro';
 		padding: 0 1em;
 		background: white;
 		box-shadow: 0 2px 8px rgba(var(--black), 5%);
+		position: sticky;
+		top: 0;
+		z-index: 100;
 	}
 	h2 {
 		margin: 0;
@@ -55,20 +59,21 @@ import HeaderLink from './HeaderLink.astro';
 		text-decoration: none;
 		border-bottom-color: var(--accent);
 	}
-	.social-links,
+	.social-links {
+		display: none;
+	}
 	.social-links a {
 		display: flex;
 		align-items: center;
-	}
-	.social-links a {
 		color: rgb(var(--gray-dark));
 	}
 	.social-links a:hover {
 		color: var(--accent);
 	}
-	@media (max-width: 720px) {
+	@media (min-width: 720px) {
 		.social-links {
-			display: none;
+			display: flex;
+			align-items: center;
 		}
 	}
 </style>

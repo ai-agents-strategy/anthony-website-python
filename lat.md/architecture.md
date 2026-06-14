@@ -8,6 +8,8 @@ Site URL configured in `astro.config.mjs` as `https://anthony.id`. No base path 
 
 ## Stack
 
+Core dependencies and their roles in the build.
+
 - **Astro** — static site generator, content collections, zero-JS by default
 - **MDX** — enabled via `@astrojs/mdx` for interactive content later
 - **Sitemap** — auto-generated via `@astrojs/sitemap`
@@ -25,6 +27,8 @@ Other pages use full inline `<!doctype html>` with `<BaseHead>`, `<Header>`, `<F
 
 ## Components
 
+Shared UI components used across pages.
+
 - `BaseHead.astro` — meta tags, OG, canonical, font preload, RSS link
 - `Header.astro` — nav (Writing, Open Source, About) + GitHub icon link
 - `Footer.astro` — copyright, GitHub + LinkedIn + email icon links
@@ -34,3 +38,5 @@ Other pages use full inline `<!doctype html>` with `<BaseHead>`, `<Header>`, `<F
 ## CSS
 
 `src/styles/global.css` — base styles, CSS variables (`--accent`, `--gray`, `--gray-light`, `--gray-dark`, `--black`, `--box-shadow`). Bear Blog-derived. All component-level styles are scoped via `<style>` blocks in `.astro` files.
+
+Mobile-first: base styles target mobile (18px body, 1em padding, full-width main). `@media (min-width: 720px)` scales up to desktop (20px, 720px max-width, 3em padding). No `max-width` breakpoints — all enhancement queries use `min-width`.

@@ -38,6 +38,10 @@ Sections:
 
 `src/pages/case-studies/index.astro` — placeholder. Describes format, points to writing section. Phase 2 work.
 
+## /resume
+
+`src/pages/resume.astro` — single-page CV. Sections: header, About, Work Experience, Education, Skills. Data in `src/data/resume.ts` — edit there to update content. Print-friendly with Ctrl+P bar. Nav link in site header.
+
 ## /rss.xml
 
 `src/pages/rss.xml.js` — RSS feed of all non-draft posts. Uses `@astrojs/rss`. Items link to `/writing/[slug]/`.
