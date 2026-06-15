@@ -45,6 +45,12 @@ import { resume } from '../data/resume';
 				margin: 0 0 0.6em;
 				font-family: monospace;
 			}
+			.cv-subtitle {
+				font-size: 0.9em;
+				color: rgb(var(--gray));
+				margin: 0 0 0.6em;
+				font-family: monospace;
+			}
 			.cv-location {
 				font-size: 0.85em;
 				color: rgb(var(--gray));
@@ -300,6 +306,7 @@ import { resume } from '../data/resume';
 					<div class="cv-header-info">
 						<h1 class="cv-name">{resume.name}</h1>
 						<p class="cv-title">{resume.title}</p>
+						<p class="cv-subtitle">{resume.subtitle}</p>
 						<p class="cv-location">
 							<a href={resume.locationLink} target="_blank" rel="noopener noreferrer">
 								{resume.location}
@@ -365,6 +372,24 @@ import { resume } from '../data/resume';
 							)}
 						</article>
 					))}
+				</section>
+
+				<!-- Engagement Model -->
+				<section class="cv-section" aria-labelledby="section-engagement">
+					<h2 class="cv-section-title" id="section-engagement">Engagement Model</h2>
+					<p class="cv-summary">{resume.engagementModel.approach}</p>
+					{resume.engagementModel.phases.map((phase) => (
+						<article class="work-item">
+							<div class="work-header">
+								<h3 class="work-company">{phase.phase}: {phase.name}</h3>
+							</div>
+							<p class="work-desc">{phase.description}</p>
+						</article>
+					))}
+					<p class="work-desc" style="margin-top: 1em;">
+						<strong>Availability:</strong> {resume.engagementModel.availability}<br />
+						<strong>Minimum commitment:</strong> {resume.engagementModel.minimumCommitment}
+					</p>
 				</section>
 
 				<!-- Education -->
