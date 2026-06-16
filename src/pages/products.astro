@@ -1,0 +1,321 @@
+---
+import { getCollection } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { EMAIL } from '../consts';
+
+const products = await getCollection('products');
+const featured = products.filter((p) => p.data.featured);
+
+const statusLabels = {
+	live: 'Live',
+	beta: 'Beta',
+	wip: 'WIP',
+	archived: 'Archived',
+};
+
+const statusColors = {
+	live: { bg: '#d1fae5', text: '#065f46' },
+	beta: { bg: '#dbeafe', text: '#1e40af' },
+	wip: { bg: '#fef3c7', text: '#92400e' },
+	archived: { bg: 'rgb(var(--gray-light))', text: 'rgb(var(--gray))' },
+};
+
+const categories = [...new Set(products.map((p) => p.data.category))];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Products — Marketing Technology"
+			description="Marketing technology products: attribution systems, AI commerce, and search intelligence. Built by a Meta Technology Partner."
+		/>
+		<style>
+			.hero {
+				padding: 3em 0 2em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+				margin-bottom: 2.5em;
+			}
+			.hero h1 {
+				font-size: 2.2em;
+				margin-bottom: 0.4em;
+				line-height: 1.1;
+			}
+			.hero .tagline {
+				font-size: 1.15em;
+				color: rgb(var(--gray));
+				max-width: 600px;
+				line-height: 1.6;
+				margin-bottom: 1.5em;
+			}
+			.badge {
+				display: inline-block;
+				background: #ecfdf5;
+				color: #065f46;
+				padding: 0.3em 0.8em;
+				border-radius: 4px;
+				font-size: 0.85em;
+				font-weight: 700;
+				margin-bottom: 1em;
+			}
+			.section {
+				margin-bottom: 3em;
+			}
+			.section h2 {
+				font-size: 1.3em;
+				margin-bottom: 1em;
+				color: rgb(var(--black));
+			}
+			.product-grid {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: flex;
+				flex-direction: column;
+				gap: 1.2em;
+			}
+			.product-card {
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 8px;
+				padding: 1.4em 1.6em;
+				transition: border-color 0.2s, box-shadow 0.2s;
+			}
+			.product-card:hover {
+				border-color: var(--accent);
+				box-shadow: 0 2px 12px rgba(var(--accent-rgb), 0.08);
+			}
+			.card-top {
+				display: flex;
+				align-items: baseline;
+				justify-content: space-between;
+				gap: 1em;
+				margin-bottom: 0.5em;
+				flex-wrap: wrap;
+			}
+			.card-top h3 {
+				margin: 0;
+				font-size: 1.15em;
+			}
+			.card-top h3 a {
+				color: rgb(var(--black));
+				text-decoration: none;
+			}
+			.card-top h3 a:hover {
+				color: var(--accent);
+			}
+			.status-badge {
+				font-size: 0.75em;
+				padding: 0.2em 0.6em;
+				border-radius: 4px;
+				white-space: nowrap;
+				font-weight: 700;
+			}
+			.card-category {
+				font-size: 0.8em;
+				color: rgb(var(--gray));
+				margin-bottom: 0.5em;
+				font-weight: 600;
+				text-transform: uppercase;
+				letter-spacing: 0.05em;
+			}
+			.product-desc {
+				color: rgb(var(--gray-dark));
+				margin: 0 0 0.8em;
+				font-size: 0.95em;
+				line-height: 1.6;
+			}
+			.card-bottom {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				flex-wrap: wrap;
+				gap: 0.8em;
+			}
+			.stack {
+				display: flex;
+				gap: 0.4em;
+				flex-wrap: wrap;
+			}
+			.stack-tag {
+				background: rgb(var(--gray-light));
+				color: rgb(var(--gray-dark));
+				padding: 0.15em 0.5em;
+				border-radius: 4px;
+				font-size: 0.78em;
+			}
+			.card-links {
+				display: flex;
+				gap: 0.8em;
+			}
+			.card-links a {
+				font-size: 0.9em;
+				color: var(--accent);
+				text-decoration: none;
+				font-weight: 700;
+			}
+			.card-links a:hover {
+				text-decoration: underline;
+			}
+			.category-grid {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: flex;
+				flex-direction: column;
+				gap: 0.8em;
+			}
+			.category-item {
+				display: flex;
+				align-items: center;
+				gap: 0.5em;
+				font-size: 0.95em;
+				color: rgb(var(--gray-dark));
+			}
+			.category-marker {
+				width: 8px;
+				height: 8px;
+				border-radius: 2px;
+				background: var(--accent);
+				flex-shrink: 0;
+			}
+			.tech-note {
+				background: rgb(var(--gray-light), 0.4);
+				border-left: 4px solid var(--accent);
+				padding: 1.2em 1.5em;
+				border-radius: 0 8px 8px 0;
+				margin: 2em 0;
+				font-size: 0.95em;
+				color: rgb(var(--gray-dark));
+				line-height: 1.7;
+			}
+			.tech-note strong {
+				color: rgb(var(--black));
+			}
+			.contact-box {
+				background: var(--accent);
+				color: white;
+				padding: 1.5em 2em;
+				border-radius: 8px;
+				margin-top: 2.5em;
+				text-align: center;
+			}
+			.contact-box h2 {
+				color: white;
+				margin-top: 0;
+				font-size: 1.2em;
+			}
+			.contact-box p {
+				color: rgba(255, 255, 255, 0.9);
+				margin-bottom: 1.5em;
+			}
+			.contact-box a {
+				background: white;
+				color: var(--accent);
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				display: inline-block;
+			}
+			.contact-box a:hover {
+				background: rgb(var(--gray-light));
+			}
+			@keyframes fadeInUp {
+				from { opacity: 0; transform: translateY(20px); }
+				to { opacity: 1; transform: translateY(0); }
+			}
+			.product-card {
+				animation: fadeInUp 0.4s ease forwards;
+			}
+			.product-card:nth-child(1) { animation-delay: 0.05s; }
+			.product-card:nth-child(2) { animation-delay: 0.1s; }
+			.product-card:nth-child(3) { animation-delay: 0.15s; }
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="hero">
+				<span class="badge">Meta Technology Partner</span>
+				<h1>Marketing Technology Products</h1>
+				<p class="tagline">
+					Attribution systems, AI commerce, and search intelligence — built at the intersection
+					of marketing domain knowledge and Python execution.
+				</p>
+			</div>
+
+			{categories.map((cat) => {
+				const catProducts = products.filter((p) => p.data.category === cat);
+				return (
+					<div class="section" key={cat}>
+						<h2>{cat}</h2>
+						<ul class="product-grid">
+							{catProducts.map((product) => {
+								const st = product.data.status as keyof typeof statusColors;
+								const color = statusColors[st] || statusColors.wip;
+								return (
+									<li class="product-card">
+										<div class="card-top">
+											<h3>
+												{product.data.link ? (
+													<a href={product.data.link} target="_blank" rel="noopener noreferrer">
+														{product.data.title}
+													</a>
+												) : (
+													product.data.title
+												)}
+											</h3>
+											<span
+												class="status-badge"
+												style={`background: ${color.bg}; color: ${color.text};`}
+											>
+												{statusLabels[st] || st}
+											</span>
+										</div>
+										<p class="product-desc">{product.data.description}</p>
+										<div class="card-bottom">
+											<div class="stack">
+												{product.data.stack.map((s) => (
+													<span class="stack-tag">{s}</span>
+												))}
+											</div>
+											<div class="card-links">
+												{product.data.link && (
+													<a href={product.data.link} target="_blank" rel="noopener noreferrer">
+														Visit →
+													</a>
+												)}
+											</div>
+										</div>
+									</li>
+								);
+							})}
+						</ul>
+					</div>
+				);
+			})}
+
+			<div class="tech-note">
+				<p>
+					<strong>Stack across all products:</strong> Python, FastAPI, PostgreSQL, Meta Marketing API,
+					Conversion API (CAPI), WhatsApp Business API, OpenAI API. Everything self-hosted
+					with direct API integrations — no third-party black boxes, no data leakage.
+				</p>
+			</div>
+
+			<div class="contact-box">
+				<h2>Have a marketing technology challenge?</h2>
+				<p>
+					I build and advise on attribution, automation, and commerce systems. If you're
+					building something at the intersection of marketing and technology — let's talk.
+				</p>
+				<a href={`mailto:${EMAIL}?subject=Marketing%20Technology%20—%20Let's%20Talk`}>
+					Start a conversation →
+				</a>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

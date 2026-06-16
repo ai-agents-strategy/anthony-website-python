@@ -1,51 +1,37 @@
 export const resume = {
 	name: 'Anthony Christmantoro',
-	title: 'Technical Fractional CMO',
-	subtitle: 'Marketing Strategy + Data Systems + Python Execution',
+	title: 'Technical Marketing Lead',
+	subtitle: 'Marketing Strategy × Data Systems × Python Execution',
 	location: 'Indonesia',
 	locationLink: 'https://www.google.com/maps/place/Indonesia',
-	about: 'Fractional CMO who audits your marketing data, fixes broken attribution, builds automated reporting systems, and executes strategy — not just advises. Sales background turned Python practitioner.',
-	summary: `I help scaling teams replace gut feel with data. Most fractional CMOs give you strategy decks and disappear. I audit your GA4, fix Meta Pixel tracking, build automated dashboards, and run campaigns — backed by numbers I verify myself.
+	about: 'Meta Technology Partner building marketing technology at the intersection of attribution, automation, and commerce. Background in B2B sales and digital marketing turned into Python-powered systems.',
+	summary: `I build marketing technology systems — from attribution pipelines to automated analytics dashboards — at the intersection of marketing domain knowledge and technical execution. Most marketers can’t code. Most developers don’t understand attribution. I sit in the middle.
 
-Started in B2B sales and digital marketing. Spent years drowning in spreadsheets, pulling manual reports, and guessing which channels actually worked. Learned Python to solve the problem. That became the foundation: marketing leadership with technical execution.
+Current focus: Meta advertising attribution, automated marketing reporting, AI-powered commerce systems, and SEO/GEO strategy tools. Indonesia-based, working with global teams.
 
-Now I work with 1-2 teams at a time — auditing data infrastructure, building reporting systems, and executing strategy. Not an agency. Not a consultant who drops a deck and leaves.`,
+Previously ran B2B sales and digital marketing operations across Indonesian accounts, managing pipeline and revenue attribution. The frustration of manual reporting and broken attribution drove the shift to building systems instead of buying tools.`,
 	work: [
 		{
-			company: 'Independent / Fractional CMO',
+			company: 'Independent / Product Builder',
 			link: 'https://anthony.id',
-			title: 'Technical Fractional CMO',
+			title: 'Technical Marketing Lead',
 			start: '2024',
-			end: null as string | null,
-			description: 'Fractional CMO engagements for scaling startups and UMKM with funding. Audit-first approach: fix data infrastructure, then execute strategy.',
+			end: null,
+			description: 'Building marketing technology products and advising scaling teams on data infrastructure, attribution, and automation.',
 			achievements: [
-				'Audited marketing data infrastructure for early-stage startups — identified attribution gaps and tracking issues before any strategy work.',
-				'Built automated reporting systems (Python + Streamlit) that replaced 3+ hours of manual weekly reporting with 90-second automated dashboards.',
-				'Advised on budget reallocation based on verified ROAS data — shifted spend from underperforming channels to profitable ones.',
-				'Designed and built relationship commerce system for UMKM (ChatAgent.so) — increased repeat orders through automated WhatsApp follow-ups.',
+				'Built and shipped ChatAgent.so — WhatsApp AI commerce platform increasing repeat orders through automated follow-ups and relationship commerce.',
+				'Developed WhyRank — SEO/GEO strategist platform for content optimization and search intelligence.',
+				'Built Meta Advertising Analysis Copilot — automated attribution gap detection and budget optimization across multiple ad accounts.',
+				'Maintain direct Meta Marketing API integrations and Conversion API (CAPI) pipelines for real-time event tracking and deduplication.',
 			],
-			skills: ['Marketing Strategy', 'Data Audit', 'Attribution Modeling', 'Python', 'Automated Reporting', 'WhatsApp API', 'GA4 / Meta Pixel'],
-		},
-		{
-			company: 'Pipeline.co.id',
-			link: 'https://pipeline.co.id',
-			title: 'Founder & Builder',
-			start: '2024',
-			end: null as string | null,
-			description: 'Built open-source tools and educational content around Python for marketing — bridging marketing problems and technical solutions.',
-			achievements: [
-				'Developed open-source Python tools for marketing automation and campaign analytics (used by marketing teams in Indonesia).',
-				'Created educational content and case studies documenting real marketing automation implementations.',
-				'Built AI-powered workflows for report generation, data cleaning, and performance tracking.',
-			],
-			skills: ['Python', 'pandas', 'Streamlit', 'Open Source', 'Content Strategy'],
+			skills: ['Meta Marketing API', 'CAPI', 'Attribution Modeling', 'Python', 'WhatsApp API', 'SEO/GEO', 'FastAPI', 'PostgreSQL'],
 		},
 		{
 			company: 'B2B Sales & Digital Marketing',
 			link: '',
 			title: 'Sales & Marketing Specialist',
 			start: '2019',
-			end: '2024' as string | null,
+			end: '2024',
 			description: 'Ran end-to-end digital marketing campaigns and B2B sales operations across Indonesian accounts.',
 			achievements: [
 				'Managed campaigns across paid and organic channels with full responsibility for pipeline and revenue attribution.',
@@ -64,32 +50,11 @@ Now I work with 1-2 teams at a time — auditing data infrastructure, building r
 			end: '2019',
 		},
 	],
-	engagementModel: {
-		approach: 'Audit First, Strategy Second',
-		phases: [
-			{
-				phase: 'Month 1',
-				name: 'Marketing Data Audit',
-				description: 'Deep audit of GA4, Meta Pixel, CRM data flow, and reporting infrastructure before any strategy.',
-			},
-			{
-				phase: 'Month 2',
-				name: 'Strategy + Systems Build',
-				description: 'Channel strategy based on audit findings + automated reporting dashboard + tracking fixes.',
-			},
-			{
-				phase: 'Month 3+',
-				name: 'Execution + Optimization',
-				description: 'Weekly data review, campaign optimization, and strategy refinement based on actual numbers.',
-			},
-		],
-		availability: 'Limited to 2 engagements at a time',
-		minimumCommitment: '3 months',
-	},
 	skills: [
-		'Fractional CMO', 'Marketing Strategy', 'Data Audit', 'Attribution Modeling',
-		'Automated Reporting', 'Python', 'pandas', 'Streamlit', 'GA4', 'Meta Pixel',
-		'Campaign Analytics', 'Marketing Mix Modeling', 'B2B Sales', 'CRM Management',
-		'WhatsApp Business API', 'Astro', 'Tailwind CSS',
+		'Technical Marketing Lead', 'Meta Technology Partner', 'Marketing Data Infrastructure',
+		'Attribution Modeling', 'Conversion API', 'Meta Marketing API', 'Automated Reporting',
+		'Python', 'pandas', 'Streamlit', 'FastAPI', 'GA4', 'Meta Pixel',
+		'Campaign Analytics', 'Marketing Mix Modeling', 'B2B Sales',
+		'WhatsApp Business API', 'SEO/GEO Strategy', 'Astro', 'Tailwind CSS',
 	],
 };
