@@ -64,9 +64,12 @@ For hiring managers, emphasize:
 - Product ownership across the full funnel
 - Bridge between marketing domain knowledge and technical execution
 
-## Content filter
+## Content types
 
-Only publish science/data-driven topics that reinforce the positioning:
-1. Campaign ROI / attribution
-2. Budget allocation / marketing mix modeling
-3. Data-driven GTM / revenue operations
+Three content types serve different purposes. Keep the boundaries clear.
+
+1. **Blog** — thinking and daily notes. Share frameworks, experiments, lessons, and founder decisions as they happen.
+2. **Case Studies** — before/after results. Show a real problem, the approach, and the measurable outcome.
+3. **Products** — internal workflows and tools built as a founder. Showcase systems you built yourself, not just tools you use.
+
+Avoid mixing these. A blog post should not try to be a full case study. A product page should not read like a blog.
