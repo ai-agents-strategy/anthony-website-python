@@ -6,19 +6,19 @@ tags: ["saas", "growth", "whatsapp-commerce", "cltv", "chatagent", "framework"]
 featured: false
 ---
 
-ChatAgent.so is not a website widget.
+[ChatAgent.so](https://www.chatagent.so) is not a website widget.
 
 It is an AI agent for WhatsApp storefront. The job is simple: help sellers answer inbound chats, close orders faster, and turn one-time buyers into repeat customers.
 
 That changes everything about how I measure growth.
 
-## The North Star Metric
+This is the [growth framework I use to grow ChatAgent.so](https://www.chatagent.so). I also apply the same thinking to technical marketing systems, from [SEO automation](/writing/seo-automation-visual-sitemap/) to [marketing report automation](/writing/automating-marketing-reports-with-python/). The pattern is always the same: find the constraint, measure the output, and run focused experiments.
 
-For ChatAgent.so, the North Star Metric is:
+## The North Star Metric
 
 **Monthly Revenue Generated Through AI-Closed Orders** — the total transaction value of orders where the AI agent meaningfully moved the buyer from question to payment.
 
-This metric captures the core promise. We are not optimizing for conversations. We are optimizing for commerce.
+This metric captures the core promise. We are not optimizing for conversations. We are optimizing for commerce. For more on why I focus on revenue velocity over top-of-funnel volume, see [my growth audit of 2.000 leads and a revenue gap](/writing/lima-tahun-founder-2000-leads-conversion/).
 
 Two leading indicators feed into it:
 
@@ -74,7 +74,7 @@ Activation funnel:
 5. First live chat handled by the AI agent
 6. First order closed with agent involvement
 
-The hardest step is number 3. WhatsApp Business API permissions, verification, and number connection create friction. If a seller gets stuck here, nothing else matters.
+The hardest step is number 3. WhatsApp Business API permissions, verification, and number connection create friction. WhatsApp has specific [Business API verification requirements](https://business.whatsapp.com/products/business-platform) that can slow sellers down. If a seller gets stuck here, nothing else matters.
 
 Activation experiments I am running:
 
@@ -95,7 +95,7 @@ Ways to improve this:
 - **Checkout links:** send a payment link inside the chat to reduce drop-off.
 - **Order confirmation flow:** capture address, shipping choice, and payment proof in one thread.
 
-The metric is **order conversion rate per inbound chat session**. I want to know what share of real buyer conversations end with a transaction.
+The metric is **order conversion rate per inbound chat session**. I want to know what share of real buyer conversations end with a transaction. This is closely related to the [sales velocity framework](/writing/lima-tahun-founder-2000-leads-conversion/) I use to diagnose revenue gaps.
 
 ### 4. Retention and repeat orders: increase CLTV
 
@@ -163,7 +163,7 @@ Too many numbers distract. I track these weekly:
 - **Monthly churn rate**
 - **CAC payback period**
 
-The first two are health indicators. The next three measure commercial output. The last two measure whether the business model is sustainable.
+The first two are health indicators. The next three measure commercial output. The last two measure whether the business model is sustainable. If CAC payback is longer than 12 months, the model is fragile. If LTV/CAC is below 3, the unit economics are weak. [David Skok's SaaS metrics framework](https://www.forentrepreneurs.com/saas-metrics-2/) is a useful reference for anyone building these dashboards. These numbers force hard decisions about channels and pricing.
 
 ## The growth loop for WhatsApp commerce
 
@@ -213,5 +213,7 @@ Those become relevant after a small seller can connect, sell, and repeat without
 ## The hard truth
 
 ChatAgent.so will succeed if sellers make more money because of it. Not because the AI is clever. Not because the interface is clean. Because buyers who message a store end up paying more often, and paying again.
+
+For a deeper look at how I diagnose revenue gaps, read my [growth audit of 2.000 leads and a revenue gap](/writing/lima-tahun-founder-2000-leads-conversion/).
 
 That is the only test.

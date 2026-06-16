@@ -104,7 +104,7 @@ A smaller pipeline that moves fast beats a large pipeline that stalls.
 
 ## What I would tell a Series B-D growth team
 
-If your leads are growing but revenue is flat, do not assume the ads are broken. Assume the commercial system is not matched to the demand you are creating.
+If your leads are growing but revenue is flat, do not assume the ads are broken. Assume the commercial system is not matched to the demand you are creating. I apply the same thinking to SaaS in my [WhatsApp commerce growth framework](/writing/saas-growth-framework-chatagent/).
 
 Run a velocity audit before spending more:
 
