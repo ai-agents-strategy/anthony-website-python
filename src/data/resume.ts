@@ -1,13 +1,15 @@
 export const resume = {
 	name: 'Anthony Christmantoro',
 	title: 'Technical Marketing Lead',
-	subtitle: 'Marketing Strategy × Data Systems × Python Execution',
+	subtitle: 'Marketing automation that scales revenue for lean teams',
 	location: 'Indonesia',
 	locationLink: 'https://www.google.com/maps/place/Indonesia',
-	about: 'Meta Technology Partner building marketing technology at the intersection of attribution, automation, and commerce. Background in B2B sales and digital marketing turned into Python-powered systems.',
-	summary: `I build marketing technology systems — from attribution pipelines to automated analytics dashboards — at the intersection of marketing domain knowledge and technical execution. Most marketers can’t code. Most developers don’t understand attribution. I sit in the middle.
+	about: 'Meta Technology Partner helping founders scale revenue through marketing automation, revenue attribution, and AI-powered commerce. Background in B2B sales and digital marketing turned into Python-powered execution.',
+	summary: `I help founders build marketing automation systems that scale revenue without expanding headcount.
 
-Current focus: Meta advertising attribution, automated marketing reporting, AI-powered commerce systems, and SEO/GEO strategy tools. Indonesia-based, working with global teams.
+Most lean teams are stuck between two bad options: hire a full marketing department they can't afford, or stay dependent on agencies and spreadsheets. I build the third option — automated marketing systems that replace repetitive work, connect fragmented data, and make budget decisions faster.
+
+Current focus: Meta advertising attribution, WhatsApp commerce automation, automated marketing reporting, and SEO/GEO strategy tools. Indonesia-based, working with global teams.
 
 Previously ran B2B sales and digital marketing operations across Indonesian accounts, managing pipeline and revenue attribution. The frustration of manual reporting and broken attribution drove the shift to building systems instead of buying tools.`,
 	work: [
