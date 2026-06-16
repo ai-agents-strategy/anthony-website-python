@@ -7,7 +7,7 @@ import HomeAbout from '../components/HomeAbout.astro';
 import HomeHero from '../components/HomeHero.astro';
 import HomePostList from '../components/HomePostList.astro';
 import HomeProjectList from '../components/HomeProjectList.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 const posts = (await getCollection('posts'))
 	.filter((p) => !p.data.draft)
@@ -17,12 +17,22 @@ const posts = (await getCollection('posts'))
 const projects = (await getCollection('projects'))
 	.filter((p) => p.data.featured)
 	.slice(0, 3);
+
+const personSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'Person',
+	name: SITE_AUTHOR,
+	url: Astro.site?.toString(),
+	jobTitle: 'Technical Marketing Lead',
+	sameAs: [GITHUB_URL, LINKEDIN_URL],
+};
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 	</head>
 	<body>
 		<Header />

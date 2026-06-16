@@ -1,5 +1,5 @@
 ---
-title: "CTR and CPL Are Not Enough: The Metrics That Actually Tell You If Meta Ads Are Working"
+title: "CTR and CPL Are Not Enough: The Metrics That Matter"
 description: "Why serious business owners look past CTR and CPL to CPQL and CAC — and how end-to-end funnel optimization creates compound growth for lean teams."
 publishedAt: 2026-06-16
 tags: ["meta-ads", "attribution", "cac", "cpql", "founder-decisions", "lean-teams"]

@@ -1,5 +1,5 @@
 ---
-title: "Mapping an Industry in 60 Minutes: Why Founders Need a Knowledge Graph Before a Marketing Strategy"
+title: "Mapping an Industry in 60 Minutes: A Founder's Guide"
 description: "How knowledge graphs help founders and lean marketing teams see the whole industry landscape, experiment faster, and align execution with long-term vision."
 publishedAt: 2026-06-16
 tags: ["knowledge-graph", "strategy", "founders", "marketing-systems"]
