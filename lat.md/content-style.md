@@ -21,8 +21,9 @@ Make every article readable for a busy founder with no technical background.
 
 1. **Avoid unexplained jargon.** If a technical term is necessary, give a one-line business translation on first use.
 2. **Short sentences win.** Aim for one idea per sentence. One action per paragraph.
-3. **Use business analogies.** Compare technical concepts to operations founders already know: spreadsheets, hiring, cash flow, inventory.
-4. **Lead with the outcome.** Before explaining how something works, explain what decision it improves.
+3. **Use business analogies.** Compare technical concepts to operations founders already know: spreadsheets, hiring, cash flow, inventory, vehicles, buildings, or everyday tools.
+4. **Use simple analogies as structural devices.** Vehicle comparisons work especially well for technology choices: truck vs bicycle, delivery truck vs bicycle, or rented vs owned infrastructure.
+5. **Lead with the outcome.** Before explaining how something works, explain what decision it improves.
 5. **Name tools sparingly.** Only mention a tool or library when it matters to the reader's choice. Do not list stack for its own sake.
 6. **Prefer active voice.** "The system flags underperforming campaigns" not "Underperforming campaigns are flagged by the system."
 7. **Use concrete numbers and examples.** "90 seconds" is better than "fast." "$3,900 per year" is better than "saves money."
