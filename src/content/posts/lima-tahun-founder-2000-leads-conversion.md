@@ -1,99 +1,116 @@
 ---
-title: "5 Tahun Jadi Founder: Kenapa 2.000 Leads Tidak Otomatis Jadi Penjualan"
-description: "Saya menghabiskan Rp 14 juta untuk iklan, mendapat 2.000 kontak, dan menyadari bahwa lead banyak bukan masalah. Masalahnya adalah urgensi."
+title: "Why 2.000 Leads Did Not Move Revenue: A Growth Audit"
+description: "Rp 14 juta in ad spend, 2.000 leads, and a revenue gap. What I rebuilt to stop confusing top-of-funnel volume with commercial velocity."
 publishedAt: 2026-06-16
-tags: ["founder", "sales", "digital-marketing", "leads", "conversion"]
+tags: ["growth", "revenue-ops", "conversion", "sales-velocity", "founder"]
 featured: false
 ---
 
-Tahun 2021 saya memutuskan resign dan jadi full-time entrepreneur.
+In 2021 I left a salary to build my own company.
 
-Saya percaya digital marketing bisa membuka pintu. Kalau saya bisa bikin orang datang, saya bisa bikin mereka beli. Logika itu terdengar benar. Ternyata tidak cukup.
+My bet was simple: digital marketing could generate demand, and demand would convert into revenue. That was true in theory. What I missed was the infrastructure between demand and revenue.
 
-Lima tahun kemudian, saya punya data yang membuka mata.
+Five years later I had a clean dataset to examine.
 
-Rp 14 juta untuk iklan. Dua ribu orang menghubungi. Tapi omzet? Jauh dari angka yang seharusnya muncul dari 2.000 percakapan.
+- Ad spend: Rp 14 juta
+- Leads generated: ~2.000
+- Revenue outcome: far below what 2.000 conversations should produce
 
-Bukan karena timnya malas. Bukan karena iklannya jelek. Orang-orang memang datang. Mereka tanya. Mereka bandingkan. Lalu mereka bilang, "Nanti saya kabari lagi."
+The gap was not creative quality. The gap was commercial velocity. Most leads were interested. Few were ready to decide. The funnel top was full. The funnel bottom was leaking.
 
-Nanti itu sering tidak pernah datang.
+This is the kind of problem a marketing lead solves with more ads. A Head of Growth solves with better qualification.
 
-## Pelajaran pertama: leads tanpa urgensi akan menunda
+## The real metric: sales velocity, not lead volume
 
-Sebelum jadi founder, saya kira yang penting adalah value. Buat produk bagus, buat konten bagus, orang akan beli.
+Lead volume is the easiest number to report. It is also the easiest number to manipulate without improving the business.
 
-Ternyata ada satu layer lagi: urgensi.
+What actually matters is sales velocity:
 
-Produk yang bagus tapi tidak urgent mudah ditunda. Calon pembeli bisa melihatnya, mengakuinya bernilai, lalu memutuskan untuk memikirkannya lagi. Minggu depan. Bulan depan. Sampai akhirnya terlupakan.
+**Sales velocity = (opportunities × average deal value × win rate) ÷ sales cycle length**
 
-Saya melihat pola ini berulang. Orang mengirim pesan panjang menanyakan detail. Mereka minta penjelasan fitur. Mereka tanya harga. Lalu mereka menghilang.
+If any of those four variables is weak, more leads only scale the noise. In my case:
 
-Bukan karena mereka tidak tertarik. Mereka memang tidak butuh sekarang.
+- Opportunities were high, but many were low-urgency.
+- Deal value ranged widely, from under Rp 500k products to services above Rp 10 juta.
+- Win rate was being dragged down by leads who were never going to buy soon.
+- Sales cycle length was unknown because I was not measuring it per channel.
 
-Ini beda dengan produk yang menyelesaikan masalah mendesak. Kalau server down, Anda tidak menunda beli hosting. Kalau toko kosong, Anda tidak menunda beli stok. Urgensi memaksa keputusan.
+I was optimizing for the numerator in reports while the denominator was silently killing the model.
 
-Banyak produk saya bukan masalah mendesak. Itu bukan berarti produknya jelek. Tapi itu berarti saya harus berhenti mengharapkan conversion yang sama dengan produk yang menyelesaikan masalah hari ini.
+## Three constraints that slowed revenue
 
-## Pelajaran kedua: harga mahal membuat orang membandingkan
+Every lead I generated passed through three filters. Each filter either accelerated or delayed revenue.
 
-Saya pernah menjual jasa dengan harga di atas Rp 10 juta. Saya juga pernah menjual produk digital di bawah Rp 500 ribu.
+### 1. Urgency
 
-Yang murah tidak selalu lebih laku. Tapi yang mahal selalu lebih lambat.
+A lead without urgency is a future task on someone else's calendar. They ask questions, compare options, request proposals, then disappear. Not because they dislike the product. Because the problem is not painful enough today.
 
-Kalau harganya tinggi, calon pembeli berubah jadi investigator. Mereka tanya harga kompetitor. Mereka cari review. Mereka tanya ke rekan. Mereka ajak rekan diskusi. Setiap orang yang mereka ajak bicara menambah waktu.
+Most of what I sold was valuable but not urgent. That is a product-positioning problem, not a conversion-rate problem.
 
-Ini bukan hal buruk. Ini realitas.
+The fix was not better copy. It was changing who I targeted and how I framed the cost of waiting.
 
-Sales cycle yang panjang bukan masalah jika marginnya cukup besar dan pipeline-nya stabil. Tapi saya tidak memahami ini di awal. Saya mengharapkan hasil dalam minggu padahal produknya butuh bulan untuk meyakinkan.
+### 2. Price-to-velocity fit
 
-Saya belajar: harga tidak hanya menentukan berapa yang Anda dapat. Harga juga menentukan berapa lama calon pembeli akan mempertimbangkan.
+Cheap products can sell fast. Expensive products can sell profitably. But expensive products that sell fast require urgency, authority, and trust to align at the same time.
 
-## Pelajaran ketiga: semakin banyak yang memutuskan, semakin lambat
+I was selling across a wide price spectrum with the same funnel. A Rp 500k digital product and a Rp 10 juta service should not share the same qualification path. One can self-serve. The other needs discovery calls, proposals, and stakeholder mapping.
 
-Produk B2B atau jasa korporat sering punya masalah ini. Satu orang inisial tertarik. Dia harus lapor ke manajer. Manajer harus bicara ke direktur. Direktur harus bicara ke tim keuangan.
+When price goes up, the buyer adds investigation steps. Each step adds time. Each person added to the decision adds risk. A Head of Growth does not fight this. They design for it.
 
-Setiap tambahan orang bukan hanya menambah waktu. Ia juga menambah kemungkinan batal.
+### 3. Decision authority
 
-Orang pertama bisa jadi supporter Anda. Orang ketiga mungkin tidak mengenal Anda dan tidak punya alasan untuk membela keputusan. Di titik itu, transaksi jadi politik internal, bukan lagi kebutuhan bisnis.
+In B2B, the first person who contacts you is rarely the person who signs. They may be interested, but they still need internal approval. Every additional stakeholder reduces your control and extends the timeline.
 
-Saya pernah punya deal yang tampaknya pasti. Lead dari iklan, cocok banget dengan profil target. Kami sudah sampai ke proposal. Lalu lead itu menghilang. Setelah follow-up berkali-kali, dia bilang: "Tim saya memutuskan pakai vendor lain."
+I lost deals not to competitors, but to invisible internal processes. The prospect liked the proposal. Their team chose another vendor. That is not a sales problem. That is a qualification problem.
 
-Saya tidak kalah dari vendor lain. Saya kalah dari proses internal yang saya tidak lihat.
+## What the numbers were really telling me
 
-## Data yang tidak saya harapkan
+Rp 14 juta and 2.000 leads looks efficient on the surface. Underneath, it was a volume story without a velocity story.
 
-Rp 14 juta. Dua ribu leads. Angka yang terlihat impresif di laporan.
+Most conversations ended in inquiry, not decision. The funnel was generating demand for a product that a large share of that demand did not need urgently enough to buy.
 
-Tapi laporan tidak membayar gaji.
+This is where CAC analysis becomes dangerous. If I divided total spend by customers acquired, the number might look acceptable. But if I divided spend by qualified opportunities that closed within 90 days, the picture changed completely.
 
-Yang saya lihat di belakang angka itu: ribuan percakapan yang sebagian besar berakhir di tanya-jawab. Orang penasaran. Beberapa serius. Mayoritas menunggu.
+Marketing metrics flatter you. Revenue metrics correct you.
 
-Saya tidak akan bagikan angka omzet yang tepat di sini. Bukan karena mau menyembunyikan. Tapi karena poinnya bukan angkanya. Poinnya adalah jarak antara "banyak yang menghubungi" dan "banyak yang membeli" jauh lebih besar dari yang saya kira.
+## The framework I use now
 
-Digital marketing bisa mengisi funnel bagian atas. Tapi funnel bawah tidak terisi sendiri. Bagian itulah yang paling sulit.
+Before spending on acquisition, I run every product and channel through three questions:
 
-## Apa yang saya lakukan sekarang?
+1. Does this solve a problem the buyer feels today?
+2. Is the price aligned with how fast that buyer can decide?
+3. Can the person I am reaching actually sign?
 
-Saya tidak punya jawaban final. Lima tahun mengajarkan saya bahwa tidak ada formula tunggal.
+If the answer to any question is weak, I do not fix it with more traffic. I fix the constraint.
 
-Tapi saya mulai bertanya lebih keras sebelum beriklan:
+For low-urgency products, I either reposition around a current pain or accept a longer sales cycle and build nurture sequences that maintain contact until urgency appears.
 
-- Apakah produk ini menyelesaikan masalah yang orang ingin selesaikan sekarang, atau suatu hari nanti?
-- Apakah harganya masuk akal untuk tingkat urgensi yang ada?
-- Apakah target audiens yang saya bidik punya otoritas untuk memutuskan sendiri?
+For high-price products, I add qualification steps early. Discovery call before demo. Stakeholder map before proposal.
 
-Satu pertanyaan lagi yang paling menyakitkan tapi paling berguna:
+For multi-stakeholder buyers, I sell to the economic buyer from the start, not just the user who found us.
 
-- Apakah saya menjual nice-to-have, atau must-have?
+## What changed in the growth system
 
-Kalau jawabannya nice-to-have, maka leads banyak tapi conversion rendah bukan bug. Itu feature dari produk itu sendiri. Anda bisa memperbaiki copy, optimasi landing page, atau menurunkan harga. Tapi pada akhirnya, orang akan tetap menunda karena produknya tidak terlalu penting untuk hari ini.
+I stopped measuring leads as a primary KPI. Now my weekly dashboard tracks:
 
-## Satu hal yang saya tahu pasti
+- Qualified opportunities per channel
+- Average days from first touch to closed deal
+- Win rate by product and price tier
+- CAC payback period, not just CAC
 
-Leads banyak tidak membuat Anda kaya. Penjualan banyak yang membuat Anda bertahan.
+The result was counterintuitive: I spent less time chasing reach and more time disqualifying bad fit early. That reduced volume but improved velocity.
 
-Saya pernah bangga dengan angka kontak yang masuk. Sekarang saya lebih bangga dengan berapa banyak dari mereka yang benar-benar membeli dan puas.
+A smaller pipeline that moves fast beats a large pipeline that stalls.
 
-Itu berarti fokus saya berubah. Lebih sedikit waktu untuk memoles iklan. Lebih banyak waktu untuk memahami siapa yang benar-benar membutuhkan, mengapa mereka membutuhkan, dan apa yang menghalangi mereka untuk memutuskan.
+## What I would tell a Series B-D growth team
 
-Digital marketing masih penting. Tapi itu hanya pintu masuk. Yang terjadi setelah orang masuklah yang menentukan apakah bisnis Anda hidup atau mati.
+If your leads are growing but revenue is flat, do not assume the ads are broken. Assume the commercial system is not matched to the demand you are creating.
+
+Run a velocity audit before spending more:
+
+- Map your leads by urgency, price tier, and decision authority.
+- Measure sales cycle length per segment.
+- Identify which leads convert in 30, 60, or 90 days.
+- Kill or redesign the acquisition channels that feed the slowest segments.
+
+Growth is not about generating more interest. It is about generating interest that can become revenue within a timeframe your cash flow can support.
