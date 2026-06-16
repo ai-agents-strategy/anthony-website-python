@@ -1,0 +1,72 @@
+# Site Positioning
+
+Public-facing identity and messaging for anthony.id. This positioning drives all copy, content, and product narrative on the site.
+
+## Audience
+
+Primary: **founders of lean teams** who need to scale revenue without expanding headcount.
+
+Secondary: hiring managers at Series B-D international startups looking for bridge roles such as Growth Engineer, Head of MarTech, VP Marketing Tech, or Applied AI — GTM/Revenue Ops.
+
+## Public identity
+
+- Title: **Technical Marketing Lead | Meta Technology Partner**
+- Tagline: **Marketing automation that scales revenue for lean teams.**
+- Promise: help founders build automated marketing systems so they can grow without hiring a bloated team.
+- Differentiator: ships products and systems, not just advice.
+
+"Fractional CMO" is used only in underground/client-selling contexts. It must not appear on the public website, LinkedIn, resume, or job applications.
+
+## Core message architecture
+
+The messaging hierarchy from outcome down to proof.
+
+| Layer | Statement |
+|-------|-----------|
+| Outcome | Scale revenue without expanding headcount. |
+| Mechanism | Automated marketing systems built around attribution, commerce, and search. |
+| Proof | Three proprietary products — ChatAgent.so, WhyRank, Meta Advertising Analysis Copilot. |
+| Credibility | Meta Technology Partner with direct API integrations. |
+| Personality | Builder, not advisor. Indonesia-based, global mindset. |
+
+## Three proprietary products
+
+All product narratives must tie back to the lean-team outcome.
+
+1. **ChatAgent.so** — WhatsApp AI commerce that drives repeat orders without adding sales staff.
+2. **WhyRank** — SEO/GEO strategy system that captures demand automatically.
+3. **Meta Advertising Analysis Copilot** — attribution and budget tooling that makes every dollar accountable.
+
+## What to avoid in public copy
+
+Phrases and positioning that weaken the founder-focused message.
+
+- "Fractional CMO"
+- "Python" as the headline promise (Python is the proof mechanism, not the customer promise)
+- Abstract capability language like "attribution to automation"
+- Heavy jargon without a business translation
+- Positioning that sounds like a generic agency or consulting shop
+
+## Service model (underground only)
+
+When consulting directly, use a 3-phase model:
+1. Audit — $2-3k USD
+2. Strategy/build
+3. Execution retainer — $2,500-4,500/mo USD, max 2 engagements
+
+This pricing is private. Do not publish on the website.
+
+## Hiring narrative
+
+For hiring managers, emphasize:
+- Builder/systems track record
+- Direct Meta API and CAPI experience
+- Product ownership across the full funnel
+- Bridge between marketing domain knowledge and technical execution
+
+## Content filter
+
+Only publish science/data-driven topics that reinforce the positioning:
+1. Campaign ROI / attribution
+2. Budget allocation / marketing mix modeling
+3. Data-driven GTM / revenue operations

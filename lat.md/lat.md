@@ -4,3 +4,5 @@ This directory defines the high-level concepts, business logic, and architecture
 - [[content-collections]] — schema and structure for posts and projects content
 - [[deployment]] — GitHub Pages deploy pipeline and configuration
 - [[pages]] — all routes, their source files, and what each page renders
+- [[positioning]] — public identity, audience, messaging, and what to avoid
+- [[content-style]] — writing rules for blog posts and site copy
