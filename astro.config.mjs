@@ -6,7 +6,10 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://anthony.id',
+	site: 'https://www.anthony.id',
+	redirects: {
+		'/sitemap.xml': '/sitemap-index.xml',
+	},
 	integrations: [
 		mdx(),
 		sitemap({
