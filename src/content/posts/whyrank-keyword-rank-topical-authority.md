@@ -52,6 +52,8 @@ That is where the knowledge graph comes in.
 
 A knowledge graph, in plain language, is a structured map of how concepts connect. In our SEO workflow we use it to see which topics, entities, and sub-questions cluster around the queries we want to own. Then we compare that map against the articles we have already published.
 
+I wrote earlier about how we [map industry knowledge graphs for ChatAgent](/writing/mapping-industry-knowledge-graph/) — the same approach applies here. The graph is not decoration. It is the planning layer that keeps our content from drifting away from what we actually sell.
+
 The gaps become our editorial calendar.
 
 For example, if we want to own "WhatsApp AI agent for real estate," the graph might surface related concepts like lead response time, viewing appointment scheduling, follow-up cadence, CRM integration, multilingual buyer support, and compliance around customer data. Some of those we have covered. Some we have not. The ones we have not are not random blog ideas. They are the missing pieces of the cluster.
