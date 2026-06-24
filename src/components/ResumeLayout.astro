@@ -50,11 +50,36 @@ const { resume, pageTitle, canonicalPath } = Astro.props;
 		<link rel="canonical" href={`https://anthony.id${canonicalPath}`} />
 		<style>
 			.resume-wrap {
-				max-width: 680px;
+				max-width: var(--max-width);
 				margin: 0 auto;
-				padding: 2.5em 1em 4em;
+				padding: 1.5em 1em 3em;
 			}
-
+			.resume-actions {
+				display: flex;
+				justify-content: flex-end;
+				margin-bottom: 0.75em;
+			}
+			.pdf-button {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.4em;
+				background: rgb(var(--black));
+				color: rgb(var(--white));
+				border: none;
+				border-radius: 6px;
+				padding: 0.55em 1em;
+				font-size: 0.9rem;
+				font-weight: 500;
+				cursor: pointer;
+			}
+			.pdf-button:hover {
+				opacity: 0.85;
+			}
+			.pdf-button svg {
+				width: 1em;
+				height: 1em;
+			}
+			.variant-picker {
 			/* ── Header ── */
 			.cv-header {
 				display: flex;
@@ -351,6 +376,7 @@ const { resume, pageTitle, canonicalPath } = Astro.props;
 			/* ── Print styles ── */
 			@media print {
 				.print-bar { display: none !important; }
+				.pdf-button { display: none !important; }
 				.print-contact { display: flex !important; }
 				.cv-contact-links { display: none !important; }
 				.variant-picker { display: none !important; }
@@ -358,6 +384,8 @@ const { resume, pageTitle, canonicalPath } = Astro.props;
 				.cv-section { margin-bottom: 1.2em; }
 				.work-item { margin-bottom: 1em; }
 				body { font-size: 14px; background: white; }
+				.Header { display: none !important; }
+				.Footer { display: none !important; }
 			}
 		</style>
 	</head>
@@ -365,6 +393,18 @@ const { resume, pageTitle, canonicalPath } = Astro.props;
 		<Header />
 		<main>
 			<div class="resume-wrap">
+
+				<!-- Download PDF -->
+				<div class="resume-actions">
+					<button type="button" class="pdf-button" onclick="window.print()" title="Save resume as PDF">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+							<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+							<polyline points="7 10 12 15 17 10"/>
+							<line x1="12" x2="12" y1="15" y2="3"/>
+						</svg>
+						Download PDF
+					</button>
+				</div>
 
 				<!-- Variant picker -->
 				<nav class="variant-picker" aria-label="Resume versions">

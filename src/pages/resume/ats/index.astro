@@ -32,9 +32,24 @@ const title = 'ATS-Friendly Resume | Anthony Christmantoro';
       .variant-list a { display: block; padding: 0.7rem 0.9rem; border: 1px solid #ddd; border-radius: 6px; text-decoration: none; color: #1a1a1a; }
       .variant-list a:hover { border-color: #2f855a; color: #2f855a; }
       .hint { font-size: 0.85rem; color: #666; margin-top: 1rem; }
+      @media print {
+        .variant-list { display: none; }
+        .pdf-actions { display: none; }
+      }
     </style>
   </head>
   <body>
+    <div class="pdf-actions" style="margin: 0.5rem 0 1rem;">
+      <button type="button" style="display: inline-flex; align-items: center; gap: 0.4rem; background: #111; color: #fff; border: none; border-radius: 6px; padding: 0.5rem 0.9rem; font-size: 0.9rem; font-weight: 500; cursor: pointer;" onclick="window.print()" title="Save as PDF">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" x2="12" y1="15" y2="3"/>
+        </svg>
+        Download PDF
+      </button>
+    </div>
+
     <h1>Anthony Christmantoro</h1>
     <p class="subtitle">ATS-Friendly Resume Versions</p>
     <p class="contact">Jakarta, Indonesia · christmantoro@gmail.com · <a href="https://linkedin.com/in/anthony-christmantoro">LinkedIn</a> · <a href="https://anthony.id/resume">Visual Resume</a></p>
