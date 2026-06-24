@@ -62,19 +62,25 @@ Human-facing resume pages with clean layout and a Download PDF button.
 - `/resume` — Technical Marketing Lead
 - `/resume/marketing-manager` — execution-focused
 - `/resume/head-of-marketing` — leadership-focused
+- `/resume/product-marketing-manager` — positioning, demos, sales enablement
+- `/resume/growth-manager` — experiments, funnel optimization, retention
+- `/resume/digital-marketing-manager` — full-funnel digital execution
 - `/resume/technical-sales-specialist` — technical sales and solution scoping
 
 ### ATS-friendly resumes
 
-Parser-friendly plain HTML pages for copy-paste into job applications.
+Plain HTML, single-column, keyword-heavy versions for application forms.
 
-- `/resume/ats` — hub listing all ATS-optimized versions
 - `/resume/ats/technical-marketing-lead`
 - `/resume/ats/growth-marketing-manager`
 - `/resume/ats/marketing-operations-manager`
 - `/resume/ats/strategic-account-manager`
 - `/resume/ats/technical-sales-specialist`
 - `/resume/ats/marketing-manager`
+- `/resume/ats/head-of-marketing`
+- `/resume/ats/product-marketing-manager`
+- `/resume/ats/growth-manager`
+- `/resume/ats/digital-marketing-manager`
 - `/resume/ats/head-of-marketing`
 
 ATS pages are plain HTML, standard sections, no tables/images/icons. Each includes a Download PDF button.

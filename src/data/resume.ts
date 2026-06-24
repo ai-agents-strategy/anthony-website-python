@@ -394,3 +394,244 @@ I am actively building my formal sales process muscle — discovery frameworks, 
 		'FastAPI', 'Vite React', 'MVP Prototyping', 'Engineer Collaboration',
 	],
 };
+
+// Product Marketing Manager variant: positioning, demos, and technical buyer enablement.
+export const productMarketingManagerResume = {
+	...resume,
+	title: 'Product Marketing Manager',
+	subtitle: 'Technical product positioning, launch strategy, and revenue-focused buyer enablement for SaaS and AI products',
+	summary: `I translate complex products into revenue. My background spans B2B sales, growth platform consulting, product building, and end-to-end marketing execution — so I don't just write messaging, I know what buyers actually ask, what features make them buy, and how to enable sales teams to close.
+
+I have built and launched products (ChatAgent.so, WhyRank, Solopreneurs AI), scoped solutions with enterprise clients (Insider, Pipeline), and run demand generation for B2B SaaS (TADA). That mix makes me useful as a product marketer who can demo, write technical positioning, build launch playbooks, and collaborate with product and engineering on roadmap priorities.
+
+Indonesia-based, open to global remote roles and relocation.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'Founder & Product Marketing Lead',
+			achievements: [
+				'Defined product positioning, messaging, and launch strategy for ChatAgent.so, an AI WhatsApp commerce platform.',
+				'Led technical discovery with early B2B customers and translated feedback into product specs and onboarding flows.',
+				'Created demo environments, ROI narratives, and sales enablement materials for the founding sales motion.',
+				'Built FastAPI + Vite React prototypes to validate customer use cases before handing production builds to engineering.',
+			],
+			skills: ['Product Positioning', 'Technical Discovery', 'Demo Design', 'Sales Enablement', 'WhatsApp API', 'FastAPI', 'Vite React'],
+		},
+		{
+			company: 'WhyRank',
+			link: '',
+			title: 'Founder',
+			start: '2024',
+			end: null,
+			description: 'Built an internal SEO strategist platform using knowledge graph models to map topical authority and content coverage gaps.',
+			achievements: [
+				'Defined product concept, positioning, and use-case workflows for SEO strategists and content teams.',
+				'Built knowledge graph engine to identify topical authority opportunities and content coverage gaps.',
+				'Applied graph-based scoring to prioritize SEO investment decisions.',
+			],
+			skills: ['Product Strategy', 'SEO Strategy', 'Knowledge Graph', 'Topical Authority', 'Content Coverage'],
+		},
+		{
+			...resume.work[1],
+			title: 'Solutions Marketing Lead',
+			achievements: [
+				'Created positioning and ROI narratives for integrated marketing and CRM solutions sold to B2B clients.',
+				'Ran client discovery and translated business pain points into solution scoping and campaign proposals.',
+				'Developed sales collateral, case studies, and pitch materials across property, fintech, SaaS, and facility services verticals.',
+				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+			],
+			skills: ['Solution Positioning', 'B2B Sales Enablement', 'Case Studies', 'Vertical Marketing', 'ROI Storytelling'],
+		},
+		{
+			...resume.work[4],
+			title: 'Product Success Consultant',
+			achievements: [
+				'Advised enterprise and growth clients on product adoption, personalization strategies, and retention programs.',
+				'Ran discovery workshops and translated customer needs into implementation roadmaps.',
+				'Collaborated with sales and product teams to improve feature positioning and expansion motions.',
+			],
+			skills: ['Product Adoption', 'Customer Discovery', 'Personalization', 'Retention Strategy', 'Cross-functional Collaboration'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Built B2B demand generation engine and reporting infrastructure for a customer retention SaaS.',
+				'Achieved 144% ROI on paid media across Google, LinkedIn, Facebook, and Quora.',
+				'Revamped website and landing pages to support product-led acquisition.',
+			],
+			skills: ['B2B Demand Generation', 'Paid Media', 'Landing Pages', 'ROI Reporting', 'Product-led Acquisition'],
+		},
+		resume.work[3],
+		resume.work[6],
+	],
+
+	skills: [
+		'Product Marketing', 'Product Positioning', 'Messaging', 'Launch Strategy',
+		'Sales Enablement', 'Technical Demos', 'Buyer Personas', 'Competitive Positioning',
+		'B2B SaaS', 'Martech', 'AI Product', 'WhatsApp Commerce',
+		'CRM', 'Marketing Automation', 'Meta Marketing API', 'Conversion API',
+		'FastAPI', 'Vite React', 'Knowledge Graph', 'SEO Strategy',
+	],
+};
+
+// Growth Manager variant: experiments, funnel optimization, and retention systems.
+export const growthManagerResume = {
+	...resume,
+	title: 'Growth Manager',
+	subtitle: 'Revenue experiments, funnel optimization, and retention systems for B2B and consumer products',
+	summary: `I run growth as a system of experiments. My background spans B2B sales, paid acquisition, product-led growth, retention programs, and AI-powered commerce — so I don't just optimize ads, I look at the full funnel: activation, conversion, repeat revenue, and churn reduction.
+
+I have built automated reporting and attribution systems, shipped AI products, managed end-to-end demand generation, and advised enterprise clients on personalization and retention. I work best with teams that want fast feedback loops, clear metrics, and someone who can both strategize and ship.
+
+Indonesia-based, open to global remote roles and relocation.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'Founder & Growth Lead',
+			achievements: [
+				'Shipped ChatAgent.so, an AI WhatsApp commerce platform focused on conversion and repeat orders.',
+				'Built growth infrastructure including customer intent signals, retention analytics, and lifecycle marketing automation.',
+				'Prototyped backend tools with FastAPI and Vite React to validate customer use cases quickly.',
+			],
+			skills: ['Product-Led Growth', 'Retention', 'Lifecycle Marketing', 'WhatsApp API', 'FastAPI', 'Vite React'],
+		},
+		{
+			company: 'WhyRank',
+			link: '',
+			title: 'Founder',
+			start: '2024',
+			end: null,
+			description: 'Built an internal SEO strategist platform using knowledge graph models to map topical authority and content coverage gaps.',
+			achievements: [
+				'Developed graph-based content coverage scoring to prioritize SEO experiments.',
+				'Built knowledge graph models to identify topical authority gaps and content opportunities.',
+			],
+			skills: ['SEO Growth', 'Knowledge Graph', 'Topical Authority', 'Content Strategy'],
+		},
+		{
+			...resume.work[1],
+			title: 'Growth Lead',
+			achievements: [
+				'Ran growth marketing and retention systems for B2B clients across fintech, SaaS, property, and facility services.',
+				'Built proprietary CRM and marketing automation products to improve client retention and repeat revenue.',
+				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+			],
+			skills: ['Growth Strategy', 'CRM', 'Marketing Automation', 'Retention', 'Multi-industry Growth'],
+		},
+		{
+			...resume.work[3],
+			title: 'Head of Marketing',
+			achievements: [
+				'Redesigned marketing funnel using AAARRR Pirate Metrics across awareness, acquisition, activation, retention, referral, and revenue.',
+				'Implemented App Store Optimization and merchant co-marketing for user acquisition and activation.',
+				'Built marketing automation and analytics integration for qualified lead generation.',
+			],
+			skills: ['AAARRR Funnel', 'ASO', 'Co-marketing', 'Marketing Automation', 'Activation'],
+		},
+		{
+			...resume.work[4],
+			title: 'Strategic Account Manager',
+			achievements: [
+				'Drove MOFU and BOFU growth strategies across acquisition, activation, revenue, and retention (AARR framework).',
+				'Improved CTR, conversion rate, AOV, and lead volume for enterprise and growth clients.',
+			],
+			skills: ['AARR Framework', 'Personalization', 'Retention', 'Growth Metrics', 'Account Strategy'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Owned full-funnel digital marketing: strategy, paid media, landing pages, email automation, and reporting.',
+				'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+				'Revamped website and built data visualization reporting systems for leadership.',
+			],
+			skills: ['Paid Acquisition', 'B2B Lead Gen', 'ROAS/ROI', 'Email Automation', 'Reporting'],
+		},
+		resume.work[6],
+	],
+
+	skills: [
+		'Growth Management', 'Experimentation', 'Funnel Optimization', 'Retention',
+		'Paid Acquisition', 'Lifecycle Marketing', 'AARR / AAARRR Framework', 'Marketing Automation',
+		'Meta Marketing API', 'Conversion API', 'CRM', 'WhatsApp Commerce', 'AI Product',
+		'Python', 'Automated Reporting', 'SEO/GEO', 'Knowledge Graph',
+	],
+};
+
+// Digital Marketing Manager variant: full-funnel execution and team-level ownership.
+export const digitalMarketingManagerResume = {
+	...resume,
+	title: 'Digital Marketing Manager',
+	subtitle: 'Full-funnel digital marketing execution across paid, organic, CRM, and automation for B2B growth',
+	summary: `I run digital marketing end-to-end. From paid media and landing pages to CRM workflows and reporting, I build the systems that turn traffic into revenue. My background spans B2B lead generation, growth platforms, marketing automation, and AI commerce — so I understand how channels, data, and conversion fit together.
+
+I have been the only digital marketing hire managing full execution (TADA), led marketing for a BNPL platform (EmpatKali), and built agency-level campaigns across property, fintech, SaaS, and facility services. I work well with lean teams that need a manager who can both execute and build infrastructure.
+
+Indonesia-based, open to global remote roles and relocation.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'AI Product Marketing Manager',
+			achievements: [
+				'Built ChatAgent.so, an AI WhatsApp commerce platform, and designed digital acquisition flows for early customers.',
+				'Automated SEO/GEO content workflows and marketing reporting with Python-based tooling.',
+				'Maintained Meta Marketing API and Conversion API integrations for real-time event tracking.',
+			],
+			skills: ['Meta Marketing API', 'Conversion API', 'SEO/GEO', 'WhatsApp Commerce', 'Python', 'Automated Reporting'],
+		},
+		{
+			...resume.work[1],
+			title: 'Digital Marketing Manager',
+			achievements: [
+				'Ran digital marketing strategy and execution for B2B clients across fintech, SaaS, property, coworking, cleaning services, and accounting outsourcing.',
+				'Built CRM and marketing automation systems to improve lead nurturing and client retention.',
+				'Managed integrated campaigns, reporting, and client retention end-to-end.',
+				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+			],
+			skills: ['Digital Strategy', 'CRM', 'Marketing Automation', 'Client Management', 'Multi-industry Marketing'],
+		},
+		{
+			...resume.work[3],
+			title: 'Head of Marketing',
+			achievements: [
+				'Redesigned marketing funnel using AAARRR Pirate Metrics framework.',
+				'Led merchant co-marketing and implemented App Store Optimization.',
+				'Built marketing automation and analytics integration for qualified leads.',
+			],
+			skills: ['Funnel Strategy', 'ASO', 'Co-marketing', 'Marketing Automation', 'Analytics'],
+		},
+		{
+			...resume.work[4],
+			title: 'Digital Account Strategist',
+			achievements: [
+				'Drove MOFU and BOFU digital strategies across acquisition, activation, revenue, and retention.',
+				'Improved CTR, conversion rate, AOV, and lead volume for Southeast Asia clients.',
+			],
+			skills: ['Personalization', 'Retention', 'AARR Framework', 'Account Strategy', 'Conversion Optimization'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Owned full digital marketing function: strategy, paid media, website, landing pages, email automation, and reporting.',
+				'Revamped usetada.com and rebuilt the B2B lead generation funnel.',
+				'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+				'Built data visualization reporting systems and improved ROAS/ROI visibility for leadership.',
+			],
+			skills: ['Paid Media', 'B2B Lead Gen', 'ROAS/ROI', 'Email Automation', 'Landing Pages', 'Solo Marketing Owner'],
+		},
+		resume.work[6],
+		resume.work[8],
+	],
+
+	skills: [
+		'Digital Marketing Management', 'Paid Media', 'B2B Lead Generation', 'Marketing Automation',
+		'CRM', 'Email Marketing', 'Landing Pages', 'SEO/GEO',
+		'Meta Marketing API', 'Conversion API', 'Google Ads', 'LinkedIn Ads',
+		'Reporting', 'AARR / AAARRR Framework', 'WhatsApp Commerce', 'AI Product',
+	],
+};

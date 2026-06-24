@@ -452,6 +452,188 @@ export const atsResumes: Record<string, AtsResume> = {
 		certifications: baseCertifications,
 		languages: baseLanguages,
 	},
+
+	'product-marketing-manager': {
+		targetTitle: 'Product Marketing Manager',
+		...baseContact,
+		summary: `Product marketing manager with a technical and entrepreneurial background, experienced in positioning SaaS, martech, and AI products for B2B buyers. Skilled at translating complex capabilities into revenue narratives, building sales enablement, running technical discovery, and collaborating with product and engineering on roadmap priorities. Open to global remote roles and relocation.`,
+		coreCompetencies: [
+			'Product Marketing', 'Product Positioning', 'Messaging', 'Launch Strategy',
+			'Sales Enablement', 'Technical Demos', 'Buyer Personas', 'Competitive Positioning',
+			'B2B SaaS', 'Martech', 'AI Product', 'WhatsApp Commerce', 'CRM',
+			'Marketing Automation', 'Meta Marketing API', 'Conversion API', 'SEO Strategy',
+			'Knowledge Graph', 'Topical Authority', 'FastAPI', 'Vite React', 'MVP Prototyping',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Defined product positioning, messaging, and launch strategy for an AI WhatsApp commerce platform.',
+					'Led technical discovery with early B2B customers and translated feedback into product specs.',
+					'Created demo environments, ROI narratives, and sales enablement materials.',
+					'Prototyped backend services and internal tools with FastAPI and Vite React to validate use cases before handing production builds to engineering.',
+				],
+			},
+			{
+				company: 'WhyRank',
+				title: 'Founder',
+				location: 'Jakarta, Indonesia',
+				start: '2024',
+				end: null,
+				bullets: [
+					'Defined product concept, positioning, and use-case workflows for an internal SEO strategist platform.',
+					'Built knowledge graph engine to identify topical authority opportunities and content coverage gaps.',
+					'Applied graph-based scoring to prioritize SEO investment decisions.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Created positioning and ROI narratives for integrated marketing and CRM solutions sold to B2B clients.',
+					'Ran client discovery and translated business pain points into solution scoping and campaign proposals.',
+					'Developed sales collateral, case studies, and pitch materials across multiple verticals.',
+					'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+				],
+			},
+			{
+				...baseExperience[4],
+				bullets: [
+					'Advised enterprise and growth clients on product adoption, personalization strategies, and retention programs.',
+					'Ran discovery workshops and translated customer needs into implementation roadmaps.',
+					'Collaborated with sales and product teams to improve feature positioning and expansion motions.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Rebuilt B2B lead generation funnel and improved ROAS/ROI visibility for leadership.',
+					'Managed end-to-end campaign execution across Google, LinkedIn, Facebook, and Quora.',
+					'Developed technical reporting systems that connected ad spend to pipeline outcomes.',
+				],
+			},
+			baseExperience[3],
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'growth-manager': {
+		targetTitle: 'Growth Manager',
+		...baseContact,
+		summary: `Growth manager with 10+ years of experience across B2B sales, paid acquisition, retention, marketing automation, and AI-powered commerce. Experienced in running growth experiments, optimizing full-funnel metrics, and building the systems that make marketing repeatable and measurable. Open to global remote roles and relocation.`,
+		coreCompetencies: [
+			'Growth Management', 'Experimentation', 'Funnel Optimization', 'Retention',
+			'Paid Acquisition', 'Lifecycle Marketing', 'AARR / AAARRR Framework', 'Marketing Automation',
+			'Meta Marketing API', 'Conversion API', 'CRM', 'WhatsApp Commerce', 'AI Product',
+			'Python', 'Automated Reporting', 'SEO / GEO', 'Knowledge Graph', 'Topical Authority',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Shipped AI WhatsApp commerce platform focused on conversion and repeat orders.',
+					'Built growth infrastructure including customer intent signals, retention analytics, and lifecycle marketing automation.',
+					'Prototyped backend tools with FastAPI and Vite React to validate customer use cases quickly.',
+				],
+			},
+			{
+				company: 'WhyRank',
+				title: 'Founder',
+				location: 'Jakarta, Indonesia',
+				start: '2024',
+				end: null,
+				bullets: [
+					'Developed graph-based content coverage scoring to prioritize SEO experiments.',
+					'Built knowledge graph models to identify topical authority gaps and content opportunities.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Ran growth marketing and retention systems for B2B clients across fintech, SaaS, property, and facility services.',
+					'Built proprietary CRM and marketing automation products to improve client retention and repeat revenue.',
+					'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+				],
+			},
+			{
+				...baseExperience[3],
+				bullets: [
+					'Redesigned marketing funnel using AAARRR Pirate Metrics across awareness, acquisition, activation, retention, referral, and revenue.',
+					'Implemented App Store Optimization and merchant co-marketing for user acquisition and activation.',
+					'Built marketing automation and analytics integration for qualified lead generation.',
+				],
+			},
+			{
+				...baseExperience[4],
+				bullets: [
+					'Drove MOFU and BOFU growth strategies across acquisition, activation, revenue, and retention (AARR framework).',
+					'Improved CTR, conversion rate, AOV, and lead volume for enterprise and growth clients.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Owned full-funnel digital marketing: strategy, paid media, landing pages, email automation, and reporting.',
+					'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+					'Revamped website and built data visualization reporting systems for leadership.',
+				],
+			},
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'digital-marketing-manager': {
+		targetTitle: 'Digital Marketing Manager',
+		...baseContact,
+		summary: `Digital marketing manager with 10+ years of experience running full-funnel campaigns across paid media, SEO, email, CRM, and marketing automation. Proven ability to manage multi-channel demand generation, optimize ROAS, build reporting systems, and align digital execution with revenue outcomes. Background spans B2B SaaS, fintech BNPL, martech consulting, and agency operations. Open to global remote roles and relocation.`,
+		coreCompetencies: [
+			'Digital Marketing Management', 'Paid Media', 'B2B Lead Generation', 'Marketing Automation',
+			'CRM', 'Email Marketing', 'Landing Pages', 'SEO / SEM',
+			'Meta Marketing API', 'Conversion API', 'Google Ads', 'LinkedIn Ads',
+			'Analytics Dashboards', 'Revenue Attribution', 'ROAS / ROI', 'AARR / AAARRR Framework',
+			'WhatsApp Commerce', 'AI Product',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Built WhatsApp commerce platform and designed digital acquisition flows for early customers.',
+					'Automated SEO/GEO content workflows and marketing reporting with Python-based tooling.',
+					'Maintained Meta Marketing API and Conversion API integrations for real-time event tracking.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Ran digital marketing strategy and execution for B2B clients across fintech, SaaS, property, coworking, cleaning services, and accounting outsourcing.',
+					'Built CRM and marketing automation systems to improve lead nurturing and client retention.',
+					'Managed integrated campaigns, reporting, and client retention end-to-end.',
+					'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+				],
+			},
+			baseExperience[3],
+			baseExperience[4],
+			{
+				...baseExperience[5],
+				bullets: [
+					'Owned full digital marketing function: strategy, paid media, website, landing pages, email automation, and reporting.',
+					'Revamped B2B website and rebuilt the lead generation funnel.',
+					'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+					'Built data visualization reporting systems and improved ROAS/ROI visibility for leadership.',
+				],
+			},
+			baseExperience[6],
+			baseExperience[8],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
 };
 
 export const atsVariants = [
@@ -462,4 +644,7 @@ export const atsVariants = [
 	{ slug: 'technical-sales-specialist', label: 'Technical Sales Specialist' },
 	{ slug: 'marketing-manager', label: 'Marketing Manager' },
 	{ slug: 'head-of-marketing', label: 'Head of Marketing / Head of Growth' },
+	{ slug: 'product-marketing-manager', label: 'Product Marketing Manager' },
+	{ slug: 'growth-manager', label: 'Growth Manager' },
+	{ slug: 'digital-marketing-manager', label: 'Digital Marketing Manager' },
 ];
