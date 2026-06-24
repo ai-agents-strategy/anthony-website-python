@@ -421,11 +421,11 @@ export const atsResumes: Record<string, AtsResume> = {
 	'enterprise-client-partner': {
 		targetTitle: 'Enterprise Client Partner (Enterprise AI)',
 		...baseContact,
-		summary: `Enterprise client partner with a background in B2B sales, strategic account management, and AI/martech product building. Experienced in owning relationships with technical buyers from initial discovery through long-term strategic partnership.
+		summary: `Enterprise client partner with a background in bootstrapped entrepreneurship, B2B sales, strategic account management, and AI/martech product building. Spent 5 years as Co-Founder & Director building direct relationships with business owners, founders, C-suite leaders, and decision-makers across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.
 
-Built and expanded B2B client relationships across property, fintech, SaaS, telecommunications, cleaning services, and accounting outsourcing. Ran P&L, pipeline visibility, and multi-stakeholder delivery at Pipeline. Advised enterprise clients on growth platforms and retention programs at Insider. Built ChatAgent.so, an AI WhatsApp commerce product, and led technical discovery with early B2B customers.
+Experienced in owning relationships with technical buyers from initial discovery through long-term strategic partnership. Comfortable running P&L, shaping deal structures, and navigating complex multi-stakeholder enterprise deal cycles. Built ChatAgent.so, an AI WhatsApp commerce product, and led technical discovery with early B2B customers.
 
-Comfortable with ambiguous technical requirements, evolving AI product surfaces, and complex enterprise deal cycles. Indonesia-based, open to global remote roles and relocation.`,
+Comfortable with ambiguous technical requirements, evolving AI product surfaces, and C-level conversations. Indonesia-based, open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Enterprise Client Partnerships', 'Technical Discovery', 'Solution Selling', 'Outbound Prospecting',
 			'Multi-stakeholder Deal Cycles', 'Account Expansion', 'P&L Ownership', 'B2B Sales',
@@ -435,7 +435,16 @@ Comfortable with ambiguous technical requirements, evolving AI product surfaces,
 		],
 		experience: [
 			baseExperience[0],
-			baseExperience[1],
+			{
+				...baseExperience[1],
+				bullets: [
+					'Co-founded and bootstrapped a B2B services business for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+					'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
+					'Led multi-stakeholder projects from discovery through delivery with clear pipeline visibility and strategic reporting.',
+					'Ran full P&L, managed client retention, and built proprietary CRM and automation systems to support account growth.',
+					'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+				],
+			},
 			{
 				...baseExperience[4],
 				bullets: [

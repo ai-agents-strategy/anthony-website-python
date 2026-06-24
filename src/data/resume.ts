@@ -400,11 +400,11 @@ export const enterpriseClientPartnerResume = {
 	...resume,
 	title: 'Enterprise Client Partner',
 	subtitle: 'Strategic enterprise relationships, AI solution selling, and long-term account growth for technical buyers',
-	summary: `I build and expand enterprise relationships where the product is technical and the buyer needs proof. My background spans B2B account strategy, founder-led sales, martech/AI product building, and running a services business — so I can lead discovery with engineering teams, shape deal structures, and own the full account lifecycle.
+	summary: `I build and expand enterprise relationships where the product is technical and the buyer is a decision-maker. My background combines 5 years as a bootstrapped entrepreneur, B2B sales and account strategy, and hands-on AI/martech product building — so I can sit across from a founder, CMO, CTO, or VP of Operations and talk about business outcomes, not just features.
 
-At Pipeline I led P&L, closed B2B clients, and managed multi-stakeholder projects across property, fintech, SaaS, telecommunications, and facility services. At Insider I advised enterprise clients on growth platforms, personalization, and retention programs. At ChatAgent.so I built an AI commerce product, ran technical discovery with early B2B customers, and prototyped solutions with FastAPI and Vite React before production handoff.
+At Pipeline I spent 5 years as Co-Founder & Director, bootstrapping the business by building direct relationships with owners and leaders at B2B companies across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing. I ran P&L, closed deals, and managed multi-stakeholder projects end-to-end. At Insider I advised enterprise clients on growth platforms and retention programs alongside marketing, product, and executive stakeholders. At ChatAgent.so I built an AI commerce product and led technical discovery with early B2B customers, prototyping solutions with FastAPI and Vite React before engineering handoff.
 
-I am comfortable with ambiguous requirements, evolving AI product surfaces, and complex multi-stakeholder deals. Indonesia-based, open to global remote roles and relocation.`,
+I am comfortable with ambiguous requirements, evolving AI product surfaces, and complex multi-stakeholder deal cycles. Indonesia-based, open to global remote roles and relocation.`,
 
 	work: [
 		{
@@ -422,12 +422,13 @@ I am comfortable with ambiguous requirements, evolving AI product surfaces, and 
 			...resume.work[1],
 			title: 'Co-Founder & Client Partner',
 			achievements: [
-				'Ran full P&L and closed B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
+				'Bootstrapped a B2B services business for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
-				'Developed proprietary CRM and automation systems to support client acquisition, retention, and expansion.',
+				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
 				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
 			],
-			skills: ['Enterprise Relationships', 'P&L Ownership', 'B2B Sales', 'Pipeline Management', 'CRM Development'],
+			skills: ['Enterprise Relationships', 'Bootstrapped Sales', 'C-level Conversations', 'P&L Ownership', 'B2B Sales', 'Pipeline Management', 'CRM Development'],
 		},
 		{
 			...resume.work[4],
