@@ -36,14 +36,15 @@ const baseContact = {
 const baseExperience = [
 	{
 		company: 'ChatAgent',
-		title: 'AI Product Lead',
+		title: 'Founder & Client Partner',
 		location: 'Jakarta, Indonesia',
 		start: 'June 2025',
 		end: 'Present',
 		bullets: [
-			'Building ChatAgent.so, a WhatsApp commerce platform that increases conversion and repeat orders through AI agents and automated follow-ups. chatagent.so is a Meta Technology Partner.',
-			'Built Meta Advertising Analysis Copilot for budget optimization and attribution gap detection across ad accounts.',
-			'Maintain Meta Marketing API and Conversion API (CAPI) integrations for real-time event tracking.',
+			'Bootstrapping www.chatagent.so, a WhatsApp commerce platform and Meta Technology Partner; own partnerships, sales demos, onboarding, and customer success.',
+			'Run the full customer lifecycle: prospecting, offline meetings, product demos, proposals, onboarding, and ongoing success for D2C brands and B2B sales teams.',
+			'Translate customer conversations into product specs and coordinate delivery with two freelance frontend and backend engineers.',
+			'Operate as a solopreneur-founder across sales, partnerships, product decisions, and customer support end-to-end.',
 		],
 	},
 	{
