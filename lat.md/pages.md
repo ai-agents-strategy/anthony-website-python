@@ -36,7 +36,11 @@ Sections:
 
 ## /ats
 
-`/ats` is a role-first navigation hub. It lists resume variants (Product Marketing Manager, Growth Manager, Digital Marketing Manager, Technical Sales, etc.) with a one-line pitch and relevant work proof. Each card links to both the visual resume and the ATS-optimized plain-text version.
+`/ats` redirects to `/resume/ats`, the canonical role-first resume hub.
+
+## /resume/ats
+
+`/resume/ats` lists all resume variants with links to both the visual resume and the ATS-optimized plain-text version. The hub is generated from `atsVariants` in `src/data/resumeAts.ts` so it stays in sync when new variants are added.
 
 Entities listed:
 - Flow Office Space

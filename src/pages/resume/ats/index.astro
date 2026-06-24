@@ -1,83 +1,146 @@
 ---
-import { atsResumes, atsVariants } from '../../../data/resumeAts';
+import BaseHead from '../../../components/BaseHead.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import { atsVariants } from '../../../data/resumeAts';
 
-const title = 'ATS-Friendly Resume | Anthony Christmantoro';
+const title = 'ATS Resume Versions | Anthony Christmantoro';
+const description = 'Role-specific ATS-optimized resumes and visual CVs for Anthony Christmantoro.';
+
+const roles = atsVariants.map((v) => ({
+	label: v.label,
+	slug: v.slug,
+	visual: `/resume/${v.slug}`,
+	ats: `/resume/ats/${v.slug}`,
+}));
 ---
 
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex" />
-    <title>{title}</title>
-    <style>
-      body {
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 2rem 1rem;
-        line-height: 1.6;
-        color: #1a1a1a;
-        background: #fff;
-      }
-      h1 { font-size: 1.6rem; margin: 0 0 0.2rem; }
-      h2 { font-size: 1.1rem; margin: 1.5rem 0 0.6rem; border-bottom: 1px solid #ddd; padding-bottom: 0.2rem; }
-      h3 { font-size: 1rem; margin: 1rem 0 0.1rem; }
-      .subtitle { color: #444; margin: 0 0 0.8rem; }
-      .contact { color: #555; font-size: 0.9rem; margin-bottom: 1.2rem; }
-      .contact a { color: #555; }
-      .variant-list { list-style: none; padding: 0; margin: 0; }
-      .variant-list li { margin-bottom: 0.5rem; }
-      .variant-list a { display: block; padding: 0.7rem 0.9rem; border: 1px solid #ddd; border-radius: 6px; text-decoration: none; color: #1a1a1a; }
-      .variant-list a:hover { border-color: #2f855a; color: #2f855a; }
-      .hint { font-size: 0.85rem; color: #666; margin-top: 1rem; }
-      .pdf-actions { margin: 0.5rem 0 1rem; }
-      .pdf-button {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.4rem;
-        background: #111;
-        color: #fff;
-        border: none;
-        border-radius: 6px;
-        padding: 0.5rem 0.9rem;
-        font-size: 0.9rem;
-        font-weight: 500;
-        cursor: pointer;
-      }
-      .pdf-button:hover { opacity: 0.85; }
-      .pdf-button svg { width: 1em; height: 1em; }
-      @media print {
-        .variant-list { display: none; }
-        .pdf-actions { display: none; }
-      }
-    </style>
-  </head>
-  <body>
-    <div class="pdf-actions">
-      <button type="button" class="pdf-button" onclick="window.print()" title="Save as PDF">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-          <polyline points="7 10 12 15 17 10"/>
-          <line x1="12" x2="12" y1="15" y2="3"/>
-        </svg>
-        Download PDF
-      </button>
-    </div>
+	<head>
+		<BaseHead title={title} description={description} />
+		<style>
+			.ats-hub-wrap {
+				max-width: var(--max-width);
+				margin: 0 auto;
+				padding: 2em 1em 4em;
+			}
+			.ats-hub-header {
+				margin-bottom: 2em;
+			}
+			.ats-hub-header h1 {
+				font-size: 1.8rem;
+				margin: 0 0 0.3em;
+			}
+			.ats-hub-header p {
+				color: rgb(var(--gray-dark));
+				margin: 0 0 0.5em;
+			}
+			.ats-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: grid;
+				gap: 1em;
+			}
+			.ats-card {
+				padding: 1.2em;
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 8px;
+				transition: border-color 0.2s ease, box-shadow 0.2s ease;
+			}
+			.ats-card:hover {
+				border-color: var(--accent);
+				box-shadow: 0 2px 12px rgba(var(--black), 6%);
+			}
+			.ats-card h2 {
+				font-size: 1.15rem;
+				margin: 0 0 0.4em;
+			}
+			.ats-card h2 a {
+				color: inherit;
+				text-decoration: none;
+			}
+			.ats-card h2 a:hover {
+				text-decoration: underline;
+			}
+			.ats-actions {
+				display: flex;
+				gap: 0.6em;
+				flex-wrap: wrap;
+			}
+			.ats-actions a {
+				display: inline-block;
+				font-size: 0.8rem;
+				padding: 0.25em 0.6em;
+				border-radius: 4px;
+				background: rgba(var(--accent-rgb), 0.08);
+				color: var(--accent);
+				text-decoration: none;
+				font-weight: 600;
+			}
+			.ats-actions a:hover {
+				background: var(--accent);
+				color: #fff;
+			}
+			.pdf-actions {
+				margin: 0.5rem 0 1rem;
+			}
+			.pdf-button {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.4em;
+				font-size: 0.85rem;
+				padding: 0.4em 0.8em;
+				border-radius: 6px;
+				border: 1px solid rgb(var(--gray-light));
+				background: #fff;
+				color: rgb(var(--gray-dark));
+				cursor: pointer;
+			}
+			.pdf-button:hover {
+				border-color: var(--accent);
+				color: var(--accent);
+			}
+			@media print {
+				.pdf-actions { display: none; }
+			}
+			.hub-note {
+				margin-top: 2em;
+				font-size: 0.85rem;
+				color: rgb(var(--gray-dark));
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main class="ats-hub-wrap">
+			<header class="ats-hub-header">
+				<div class="pdf-actions">
+					<button class="pdf-button" onclick="window.print()">Print / Save as PDF</button>
+				</div>
+				<h1>Resume Versions</h1>
+				<p>Pick the role that matches the job. Each card links to a visual resume and an ATS-optimized plain-text version.</p>
+			</header>
 
-    <h1>Anthony Christmantoro</h1>
-    <p class="subtitle">ATS-Friendly Resume Versions</p>
-    <p class="contact">Jakarta, Indonesia · christmantoro@gmail.com · <a href="https://linkedin.com/in/anthony-christmantoro">LinkedIn</a> · <a href="https://anthony.id/resume">Visual Resume</a></p>
+			<ul class="ats-list" role="list">
+				{roles.map((r) => (
+					<li>
+						<article class="ats-card">
+							<h2><a href={r.visual}>{r.label}</a></h2>
+							<div class="ats-actions">
+								<a href={r.visual}>Visual resume</a>
+								<a href={r.ats}>ATS version</a>
+							</div>
+						</article>
+					</li>
+				))}
+			</ul>
 
-    <p>Pick the version that matches the job you're applying for. Each variant uses the same work history but rewrites the summary and keyword list for that role's ATS filters.</p>
-
-    <ul class="variant-list">
-      {atsVariants.map((v) => (
-        <li><a href={`/resume/ats/${v.slug}`}>{v.label}</a></li>
-      ))}
-    </ul>
-
-    <p class="hint">Each page is plain HTML. Open it, select all, and copy-paste into a Word doc or ATS form. No tables, no images, no icons.</p>
-  </body>
+			<p class="hub-note">
+				Open to global remote roles and relocation. Salary expectations discussed directly with recruiters.
+			</p>
+		</main>
+		<Footer />
+	</body>
 </html>
