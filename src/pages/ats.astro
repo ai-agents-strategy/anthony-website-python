@@ -1,0 +1,138 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const title = 'ATS Directory | Anthony Christmantoro';
+const description = 'Directory of companies, clients, and industry verticals connected to Anthony Christmantoro.';
+
+const entities = [
+	{
+		name: 'Flow Office Space',
+		category: 'Coworking / Property',
+		description: 'Flexible workspace and office solutions under Midplaza Group.',
+		slug: 'flow-office-space',
+	},
+	{
+		name: 'Midplaza Group',
+		category: 'Property / Real Estate',
+		description: 'Property development and commercial real estate group in Indonesia.',
+		slug: 'midplaza-group',
+	},
+	{
+		name: 'Coworking Space',
+		category: 'Coworking / Property',
+		description: 'Shared workspace and serviced office category across portfolios.',
+		slug: 'coworking-space',
+	},
+	{
+		name: 'Tentram',
+		category: 'Cleaning Services',
+		description: 'Professional cleaning and facility services for offices and commercial spaces.',
+		slug: 'tentram',
+	},
+	{
+		name: 'Globa Virtuoso',
+		category: 'Accounting Outsourcing',
+		description: 'Outsourced accounting, bookkeeping, and finance operations for businesses.',
+		slug: 'globa-virtuoso',
+	},
+];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={title} description={description} />
+		<style>
+			.ats-wrap {
+				max-width: var(--max-width);
+				margin: 0 auto;
+				padding: 2em 1em 4em;
+			}
+			.ats-header {
+				margin-bottom: 2em;
+			}
+			.ats-header h1 {
+				font-size: 1.8rem;
+				margin: 0 0 0.3em;
+			}
+			.ats-header p {
+				color: rgb(var(--gray-dark));
+				margin: 0;
+			}
+			.ats-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: grid;
+				gap: 1em;
+			}
+			.ats-card {
+				display: block;
+				padding: 1.2em;
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 8px;
+				text-decoration: none;
+				color: inherit;
+				transition: border-color 0.2s ease, box-shadow 0.2s ease;
+			}
+			.ats-card:hover {
+				border-color: var(--accent);
+				box-shadow: 0 2px 12px rgba(var(--black), 6%);
+			}
+			.ats-card h2 {
+				font-size: 1.15rem;
+				margin: 0 0 0.2em;
+			}
+			.ats-card .category {
+				display: inline-block;
+				font-size: 0.75rem;
+				font-weight: 600;
+				text-transform: uppercase;
+				letter-spacing: 0.03em;
+				color: var(--accent);
+				background: rgba(var(--accent-rgb), 0.08);
+				padding: 0.2em 0.5em;
+				border-radius: 4px;
+				margin-bottom: 0.6em;
+			}
+			.ats-card p {
+				margin: 0;
+				color: rgb(var(--gray-dark));
+				font-size: 0.95rem;
+			}
+			.ats-note {
+				margin-top: 2em;
+				font-size: 0.85rem;
+				color: rgb(var(--gray-dark));
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main class="ats-wrap">
+			<header class="ats-header">
+				<h1>ATS Directory</h1>
+				<p>Companies, clients, and verticals connected to my work.</p>
+			</header>
+
+			<ul class="ats-list" role="list">
+				{entities.map((e) => (
+					<li>
+						<a href={`/ats/${e.slug}`} class="ats-card">
+							<span class="category">{e.category}</span>
+							<h2>{e.name}</h2>
+							<p>{e.description}</p>
+						</a>
+					</li>
+				))}
+			</ul>
+
+			<p class="ats-note">
+				Detail pages for each entity are coming soon. For now, this directory maps the industries and client types I've worked with across property, coworking, cleaning services, and accounting outsourcing.
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
