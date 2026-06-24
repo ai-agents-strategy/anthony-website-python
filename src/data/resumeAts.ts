@@ -764,9 +764,68 @@ Fluent in Bahasa Indonesia and English. Comfortable in technical architecture co
 		certifications: baseCertifications,
 		languages: baseLanguages,
 	},
+
+	'ai-solution-architect': {
+		targetTitle: 'Digital Technology — AI Solution Architect',
+		...baseContact,
+		summary: `AI Solution Architect with 8+ years of client-facing solutioning and hands-on AI product building. I design LLM-centric agent architectures and workflows, build rapid prototypes and PoCs, and act as the bridge between client business requirements and internal R&D execution. Experience spans WhatsApp commerce AI agents, marketing automation systems, CRM development, and enterprise consulting across fintech, SaaS, property, telecommunications, and services.
+
+Fluent in English and Indonesian. Comfortable in technical architecture discussions, on-site client engagement, and translating business needs into actionable technical specifications. Indonesia-based, open to global remote roles and relocation.`,
+		coreCompetencies: [
+			'AI Solution Architecture', 'LLM Workflows', 'Multi-Agent Systems', 'RAG', 'Prompt Engineering',
+			'Rapid Prototyping', 'PoC Development', 'Client Solutioning', 'Pre-sales Solutioning', 'Vendor-side Delivery',
+			'Workflow Design', 'Technical Specification', 'Use-case Validation',
+			'WhatsApp Business API', 'Meta Marketing API', 'Conversion API', 'CRM/ERP Integrations',
+			'C-level Engagement', 'Executive Communication', 'Cross-functional Leadership',
+			'Python', 'FastAPI', 'Vite React', 'AI Agents',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Designed and implemented AI agent and workflow architectures for a WhatsApp commerce platform, automating product discovery, Q&A, ordering, and reordering.',
+					'Led client-facing solution design from discovery through PoC demo to production handoff, translating business requirements into technical specs for freelance engineers.',
+					'Built rapid prototypes and demos using low-code scripts, LLM frameworks, and frontend/backend tools to validate use cases and align stakeholders.',
+					'Whiteboarded technical solutions with client executives, business users, and technical teams across WhatsApp Business API, CRM/ERP integrations, and automation workflows.',
+					'Iterated demos and PoCs based on client feedback to validate requirements before formal development.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Worked directly with founders, C-suite leaders, and business owners to design marketing automation, CRM, and lead-generation solutions.',
+					'Built internal company database and lead enrichment process to identify qualified leads by industry, location, and company size.',
+					'Delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing, including OFON.',
+					'Managed end-to-end solution delivery with clear workflow design, technical reporting, and client ownership.',
+				],
+			},
+			baseExperience[3],
+			{
+				...baseExperience[4],
+				bullets: [
+					'Advised enterprise clients on AI-driven personalization, journey orchestration, and retention strategies.',
+					'Led solution conversations with marketing, product, and technical stakeholders to align platform value with business outcomes.',
+					'Drove expansion metrics and use-case validation for enterprise and growth accounts across Southeast Asia.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Built data visualization reporting systems and improved ROAS/ROI visibility for leadership.',
+					'Owned full-funnel digital marketing strategy, paid media, landing pages, email automation, and reporting.',
+					'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+				],
+			},
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
 };
 
 export const atsVariants = [
+	{ slug: 'ai-solution-architect', label: 'AI Solution Architect' },
 	{ slug: 'enterprise-technical-sales-specialist', label: 'Enterprise Technical Sales Specialist' },
 	{ slug: 'enterprise-client-partner', label: 'Enterprise Client Partner (Enterprise AI)' },
 	{ slug: 'technical-marketing-lead', label: 'Technical Marketing Lead' },

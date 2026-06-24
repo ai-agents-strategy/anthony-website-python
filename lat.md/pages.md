@@ -72,10 +72,12 @@ Human-facing resume pages with clean layout and a Download PDF button.
 - `/resume/technical-sales-specialist` — demos, POCs, solution scoping
 - `/resume/enterprise-client-partner` — enterprise AI account growth and strategic partnerships
 - `/resume/enterprise-technical-sales-specialist` — Meta Business Messaging / APAC enterprise technical sales
+- `/resume/ai-solution-architect` — LLM-centric AI solution design, multi-agent workflows, rapid prototyping, and pre-sales delivery
 
 ### ATS-friendly resumes
 
 - `/resume/ats` — hub listing all variants
+- `/resume/ats/ai-solution-architect`
 - `/resume/ats/enterprise-technical-sales-specialist`
 - `/resume/ats/enterprise-client-partner` — plain-text Enterprise Client Partner CV
 - `/resume/ats/technical-marketing-lead`

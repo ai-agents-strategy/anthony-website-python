@@ -793,3 +793,73 @@ Indonesia-based, open to global remote roles and relocation.`,
 		'Reporting', 'AARR / AAARRR Framework', 'WhatsApp Commerce', 'AI Product',
 	],
 };
+
+// AI Solution Architect / Pre-sales Solution Consultant variant: LLM-centric solution design, multi-agent workflows, rapid prototyping, and client-facing technical bridge.
+export const aiSolutionArchitectResume = {
+	...resume,
+	title: 'Digital Technology — AI Solution Architect',
+	subtitle: 'Client-facing AI solution design, multi-agent architectures, rapid prototyping, and pre-sales delivery',
+	summary: `I design AI solutions that bridge large language model technology and real business outcomes. My background combines 8+ years of client-facing solutioning, hands-on AI product building, and cross-functional delivery — so I can sit with a client executive in the morning, whiteboard an agent architecture at noon, and ship a working prototype with engineers by the end of the week.
+
+At chatagent.so I built a Meta Technology Partner product that uses AI agents and workflows to automate product discovery, Q&A, ordering, and reordering inside WhatsApp. I led solution design from first client conversation through PoC demo to production handoff, translating business requirements into technical specs for frontend and backend engineers. At Pipeline I spent 5 years as Co-Founder & Director designing integrated marketing and automation solutions for founders, C-suite leaders, and business owners across fintech, SaaS, property, telecommunications, and services. At Insider I advised enterprise clients on personalization, retention, and growth platforms alongside marketing, product, and technical stakeholders.
+
+Fluent in English and Indonesian. Comfortable in technical architecture conversations, rapid prototyping, and acting as the bridge between client business needs and internal R&D execution. Indonesia-based, open to global remote roles and relocation.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'AI Solution Lead & Founder',
+			achievements: [
+				'Designed and implemented AI agent and workflow architectures for a WhatsApp commerce platform, automating product discovery, Q&A, ordering, and reordering.',
+				'Led client-facing solution design from discovery through PoC demo to production handoff, bridging business requirements and engineering execution.',
+				'Built rapid prototypes and demos using low-code scripts, LLM frameworks, and frontend/backend tools to validate use cases and align stakeholders.',
+				'Whiteboarded technical solutions with client executives, business users, and technical teams across WhatsApp Business API, CRM/ERP integrations, and automation workflows.',
+				'Translated client feedback into technical specifications, workflow diagrams, and use cases for freelance engineering teams.',
+				'Iterated demos and PoCs based on client input to validate requirements before formal development.',
+			],
+			skills: ['AI Agents', 'LLM Workflows', 'Solution Architecture', 'Rapid Prototyping', 'PoC Demos', 'WhatsApp Business API', 'RAG', 'Client Solutioning', 'Technical Specification'],
+		},
+		{
+			...resume.work[1],
+			title: 'Co-Founder & Solution Consultant',
+			achievements: [
+				'Worked directly with founders, C-suite leaders, and business owners to design marketing automation, CRM, and lead-generation solutions.',
+				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
+				'Delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
+				'Managed end-to-end solution delivery with clear workflow design, technical reporting, and client ownership.',
+				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+			],
+			skills: ['B2B Solutioning', 'Client Discovery', 'Workflow Design', 'CRM Development', 'Automation Systems', 'Cross-functional Delivery'],
+		},
+		{
+			...resume.work[4],
+			title: 'Solution Consultant',
+			achievements: [
+				'Advised enterprise clients on AI-driven personalization, journey orchestration, and retention strategies.',
+				'Led solution conversations with marketing, product, and technical stakeholders to align platform value with business outcomes.',
+				'Drove expansion metrics and use-case validation for enterprise and growth accounts across Southeast Asia.',
+			],
+			skills: ['Enterprise Consulting', 'Technical Solutioning', 'Stakeholder Management', 'Use-case Validation', 'ROI Storytelling'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Built data visualization reporting systems and improved ROAS/ROI visibility for leadership.',
+				'Owned full-funnel digital marketing strategy, paid media, landing pages, email automation, and reporting.',
+				'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+			],
+			skills: ['Full-funnel Strategy', 'Paid Acquisition', 'B2B Lead Gen', 'Automated Reporting'],
+		},
+		resume.work[6],
+	],
+
+	skills: [
+		'AI Solution Architecture', 'LLM Workflows', 'Multi-Agent Systems', 'RAG', 'Prompt Engineering',
+		'Rapid Prototyping', 'PoC Development', 'Client Solutioning', 'Pre-sales Solutioning', 'Vendor-side Delivery',
+		'WhatsApp Business API', 'Meta Marketing API', 'Conversion API', 'CRM/ERP Integrations',
+		'C-level Engagement', 'Executive Communication', 'Cross-functional Leadership',
+		'Python', 'FastAPI', 'Vite React', 'AI Agents', 'Workflow Design',
+		'English', 'Indonesian',
+	],
+};
