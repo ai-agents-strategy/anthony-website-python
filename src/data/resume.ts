@@ -204,8 +204,9 @@ Currently focused on Meta advertising, Conversion API, automated reporting, and 
 				'Built Meta Advertising Analysis Copilot for budget optimization and attribution gap detection across ad accounts.',
 				'Maintain Meta Marketing API and Conversion API (CAPI) integrations for real-time event tracking.',
 				'Automated SEO/GEO content workflows and marketing reporting with Python-based tooling.',
+				'Built WhyRank, an internal SEO strategist platform that uses knowledge graph models to map topical authority and content coverage gaps for our own properties.',
 			],
-			skills: ['Meta Marketing API', 'CAPI', 'Attribution Modeling', 'WhatsApp API', 'Python', 'Automated Reporting', 'SEO/GEO'],
+			skills: ['Meta Marketing API', 'CAPI', 'Attribution Modeling', 'WhatsApp API', 'Python', 'Automated Reporting', 'SEO/GEO', 'Knowledge Graph', 'Topical Authority'],
 		},
 		{
 			...resume.work[1],
