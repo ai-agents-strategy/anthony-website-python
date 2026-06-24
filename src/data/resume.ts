@@ -32,7 +32,7 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			link: '',
 			title: 'Co-Founder & Director',
 			start: 'Sep 2021',
-			end: null,
+			end: 'May 2025',
 			description: 'Ran full business operations for a marketing and technology agency serving early-seed to Series B startups.',
 			achievements: [
 				'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving early-seed to Series B startups.',

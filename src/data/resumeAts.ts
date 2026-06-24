@@ -51,7 +51,7 @@ const baseExperience = [
 		title: 'Director of Marketing',
 		location: 'Jakarta, Indonesia',
 		start: 'September 2021',
-		end: 'Present',
+		end: 'May 2025',
 		bullets: [
 			'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving early-seed to Series B startups.',
 			'Developed proprietary CRM and marketing automation systems for B2B clients.',
