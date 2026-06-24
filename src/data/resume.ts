@@ -5,9 +5,9 @@ export const resume = {
 	location: 'Jakarta, Indonesia (Open to remote work and relocation)',
 	locationLink: 'https://www.google.com/maps/place/Jakarta,+Indonesia',
 	about: 'Marketing operator turned product builder. 10+ years across B2B sales, digital marketing, growth platforms, and AI commerce. Open to global remote roles and relocation.',
-	summary: `I help teams scale revenue without scaling headcount by building marketing systems that automate repetitive work and surface the data that actually drives decisions. Open to global remote roles and relocation.
+	summary: `I help teams scale revenue without scaling headcount by building marketing systems that automate repetitive work and surface the data that actually drives decisions.
 
-My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL marketing (EmpatKali), and running my own agency and AI product studio. That mix is why I don't just run campaigns — I build the infrastructure behind them: Meta Marketing API, Conversion API, CRM pipelines, automated reporting, WhatsApp commerce, and AI-powered customer engagement.
+My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL fintech during Indonesia's OJK regulatory shift, and running my own agency and AI product studio. Several early roles were at startups affected by pandemic-era funding cycles and fintech regulation changes; each transition expanded my scope into larger-scale growth, martech, and B2B SaaS.
 
 Currently building ChatAgent.so, a WhatsApp commerce platform that helps businesses increase conversion and repeat orders. Indonesia-based, working with global teams.`,
 
@@ -50,28 +50,28 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			title: 'Co-Founder',
 			start: 'Nov 2022',
 			end: 'Feb 2024',
-			description: 'Co-founded an AI copywriting platform similar to Copy.ai, focused on automated content creation and solopreneur client acquisition.',
+			description: 'Side venture: co-founded an AI copywriting platform similar to Copy.ai while running Pipeline.',
 			achievements: [
-				'Built foundational AI copywriting tools for automated content creation, branding, and marketing asset generation.',
-				'Led initial platform development and UX architecture for AI-powered content and client acquisition tools.',
-				'Built an early community of solopreneurs and established feedback loops for product iteration.',
+				'Won startup competition to co-found an AI copywriting platform focused on automated content creation and solopreneur client acquisition.',
+				'Built foundational AI copywriting tools, UX architecture, and community feedback loops.',
+				'Ran this as a parallel venture alongside agency operations.',
 			],
 			skills: ['AI Copywriting Platform', 'AI Content Systems', 'UX Architecture', 'Community Building', 'Product Iteration'],
 		},
 		{
-			company: 'EmpatKali',
+			company: 'EmpatKali / Nantiaja / Xendit',
 			link: '',
-			title: 'Head of Marketing',
+			title: 'Head of Marketing / Marketing Outsourcing Lead',
 			start: 'Mar 2021',
-			end: 'Sep 2021',
-			description: 'Led marketing for an Indonesian BNPL platform (part of Afterpay Group) focused on financial wellness.',
+			end: 'Feb 2023',
+			description: 'BNPL fintech marketing across company pivots: EmpatKali (Afterpay Group), pivot to Nantiaja (Xendit-funded), then continued as outsourced marketing lead for Xendit during core-business refocus.',
 			achievements: [
-				'Redesigned marketing funnel strategy using AAARRR Pirate Metrics across awareness, acquisition, activation, retention, referral, and revenue.',
-				'Collaborated with Finance on sales forecasts and marketing investment planning.',
-				'Led co-marketing with e-commerce merchants and implemented App Store Optimization (ASO).',
-				'Built marketing automation, analytics integration, and content strategies for qualified leads.',
+				'Led marketing for EmpatKali, an Indonesian BNPL platform under Afterpay Group, using AAARRR Pirate Metrics across the full funnel.',
+				'Navigated OJK BNPL regulatory changes and joined the pivot to Nantiaja, funded by Xendit.',
+				'Continued as outsourced marketing team lead for Xendit for ~1.5 years while building my own company.',
+				'Drove co-marketing, App Store Optimization (ASO), and marketing automation for fintech user acquisition.',
 			],
-			skills: ['BNPL Marketing', 'AAARRR Funnel', 'ASO', 'Co-marketing', 'Marketing Automation'],
+			skills: ['BNPL Marketing', 'AAARRR Funnel', 'ASO', 'Co-marketing', 'Fintech Regulation', 'Marketing Automation'],
 		},
 		{
 			company: 'Insider',
@@ -79,11 +79,11 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			title: 'Strategic Account Manager',
 			start: 'May 2020',
 			end: 'Mar 2021',
-			description: 'Advised enterprise and growth clients on mobile/web personalization, email, push, and retention strategies.',
+			description: 'Advised enterprise and growth clients on mobile/web personalization, email, push, and retention strategies. Role ended during post-funding restructure.',
 			achievements: [
 				'Drove MOFU and BOFU strategies across acquisition, activation, revenue, and retention (AARR framework).',
 				'Improved CTR, conversion rate, AOV, and lead volume for clients across Southeast Asia.',
-				'Worked with brands using Insider’s AI-driven predictive segmentation and journey orchestration.',
+				'Worked with brands using Insider&rsquo;s AI-driven predictive segmentation and journey orchestration.',
 			],
 			skills: ['Growth Management Platform', 'Personalization', 'Retention', 'AARR Framework', 'Account Strategy'],
 		},

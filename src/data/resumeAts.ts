@@ -66,20 +66,21 @@ const baseExperience = [
 		start: 'November 2022',
 		end: 'February 2024',
 		bullets: [
-			'Co-founded and built an AI copywriting platform similar to Copy.ai for automated content creation and branding.',
-			'Led platform development and UX architecture for AI-powered content generation and client acquisition tools.',
+			'Side venture: co-founded and built an AI copywriting platform similar to Copy.ai while running Pipeline.',
+			'Won startup competition to co-found the venture; led platform development and UX architecture.',
 			'Built an early community of solopreneurs and established feedback loops for product iteration.',
 		],
 	},
 	{
-		company: 'EmpatKali (Afterpay Group)',
-		title: 'Head of Marketing',
+		company: 'EmpatKali / Nantiaja / Xendit',
+		title: 'Head of Marketing / Marketing Outsourcing Lead',
 		location: 'Jakarta, Indonesia',
 		start: 'March 2021',
-		end: 'September 2021',
+		end: 'February 2023',
 		bullets: [
-			'Led full-funnel marketing strategy using AAARRR Pirate Metrics framework across awareness, acquisition, activation, retention, referral, and revenue.',
-			'Collaborated with Finance on sales forecasts and marketing investment planning.',
+			'Led marketing for EmpatKali, an Indonesian BNPL platform under Afterpay Group, using AAARRR Pirate Metrics framework.',
+			'Navigated OJK BNPL regulatory changes and joined the pivot to Nantiaja, funded by Xendit.',
+			'Continued as outsourced marketing team lead for Xendit for ~1.5 years while building my own company.',
 			'Implemented App Store Optimization and merchant co-marketing programs end-to-end.',
 		],
 	},
@@ -92,7 +93,7 @@ const baseExperience = [
 		bullets: [
 			'Managed enterprise and growth accounts across mobile app personalization, web personalization, email, and push notifications.',
 			'Drove AARR framework execution: acquisition, activation, revenue, and retention.',
-			'Improved CTR, conversion rate, average order value, and lead volume for Southeast Asia clients.',
+			'Role ended during post-funding restructure that included senior leadership changes.',
 		],
 	},
 	{
