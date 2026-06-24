@@ -53,9 +53,10 @@ const baseExperience = [
 		start: 'September 2021',
 		end: 'Present',
 		bullets: [
-			'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving startups.',
+			'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving early-seed to Series B startups.',
 			'Developed proprietary CRM and marketing automation systems for B2B clients.',
-			'Managed integrated campaigns, client retention, hiring, and team training end-to-end.',
+			'Served clients across logistics, property, hospitality, fintech, and SaaS — including Griya Bukit Intan, COHIVE, Kota-Kota, Peakflo, and Lion Logistik.',
+			'Led integrated campaigns, client retention, hiring, and team training end-to-end.',
 		],
 	},
 	{
