@@ -41,9 +41,9 @@ const baseExperience = [
 		start: 'June 2025',
 		end: 'Present',
 		bullets: [
-			'Building AI-powered WhatsApp commerce platform to increase conversion rates and repeat orders for online brands.',
-			'Designed product knowledge systems, customer intent detection, and automated follow-up workflows end-to-end.',
-			'Built analytics infrastructure for retention, customer lifetime value, and lifecycle marketing reporting.',
+			'Building ChatAgent.so, a WhatsApp commerce platform that increases conversion and repeat orders through AI agents and automated follow-ups. chatagent.so is a Meta Technology Partner.',
+			'Built Meta Advertising Analysis Copilot for budget optimization and attribution gap detection across ad accounts.',
+			'Maintain Meta Marketing API and Conversion API (CAPI) integrations for real-time event tracking.',
 		],
 	},
 	{
@@ -167,7 +167,11 @@ const baseEducation = [
 ];
 
 const baseCertifications = [
+	'AI Python for Beginners — DeepLearning.AI',
 	'Project Management — Google Professional Certificates',
+	'Mobile App Retention & Management — Insider One',
+	'Maximizing Audiences for PPC Campaigns — CXL',
+	'Google Ads — CXL',
 ];
 
 const baseLanguages = [
@@ -423,22 +427,22 @@ export const atsResumes: Record<string, AtsResume> = {
 		...baseContact,
 		summary: `Enterprise client partner with a background in bootstrapped entrepreneurship, B2B sales, strategic account management, and AI/martech product building. Spent 5 years as Co-Founder & Director building direct relationships with business owners, founders, C-suite leaders, and decision-makers across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.
 
-Experienced in owning relationships with technical buyers from initial discovery through long-term strategic partnership. Comfortable running P&L, shaping deal structures, and navigating complex multi-stakeholder enterprise deal cycles. Built ChatAgent.so, an AI WhatsApp commerce product, and led technical discovery with early B2B customers.
+Experienced in owning relationships with technical buyers from initial discovery through long-term strategic partnership. Comfortable running P&L, shaping deal structures, and navigating complex multi-stakeholder enterprise deal cycles. Built ChatAgent.so, an AI WhatsApp commerce product — the company is a Meta Technology Partner — and led technical discovery with early B2B customers.
 
 Comfortable with ambiguous technical requirements, evolving AI product surfaces, and C-level conversations. Indonesia-based, open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Enterprise Client Partnerships', 'Technical Discovery', 'Solution Selling', 'Outbound Prospecting',
 			'Multi-stakeholder Deal Cycles', 'Account Expansion', 'P&L Ownership', 'B2B Sales',
 			'AI Product', 'AI Agents', 'Martech / SaaS', 'Personalization', 'Retention',
-			'CRM Implementation', 'Marketing Automation', 'WhatsApp Commerce', 'FastAPI', 'Vite React',
-			'Cross-functional Leadership', 'Product Feedback Loops', 'ROI Storytelling',
+			'CRM Implementation', 'Marketing Automation', 'WhatsApp Commerce', 'Meta Technology Partner',
+			'FastAPI', 'Vite React', 'Cross-functional Leadership', 'Product Feedback Loops', 'ROI Storytelling',
 		],
 		experience: [
 			baseExperience[0],
 			{
 				...baseExperience[1],
 				bullets: [
-					'Co-founded and bootstrapped a B2B services business for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+					'Co-founded and bootstrapped a B2B lead generation agency under chatagent.so for 5 years, building direct relationships with founders, C-suite leaders, and business owners.',
 					'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 					'Led multi-stakeholder projects from discovery through delivery with clear pipeline visibility and strategic reporting.',
 					'Ran full P&L, managed client retention, and built proprietary CRM and automation systems to support account growth.',

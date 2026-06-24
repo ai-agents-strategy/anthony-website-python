@@ -18,14 +18,15 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			title: 'Founder & AI Product Engineer',
 			start: 'Jun 2025',
 			end: null,
-			description: 'Building a WhatsApp commerce platform that turns conversational traffic into repeat revenue.',
+			description: 'Building a WhatsApp commerce platform that turns conversational traffic into repeat revenue. chatagent.so is a Meta Technology Partner.',
 			achievements: [
 				'Shipped AI agents that handle product discovery, Q&A, ordering, and reordering inside WhatsApp.',
 				'Built product knowledge and intent systems using catalogs, FAQs, and customer behavior signals.',
 				'Developed analytics infrastructure for retention, repeat orders, and lifecycle marketing.',
 				'Designed backend services connecting WhatsApp, storefronts, customer data, and automation workflows.',
+				'Built as a Meta Technology Partner, leveraging Meta Marketing API, WhatsApp Business API, and Conversion API integrations.',
 			],
-			skills: ['AI Product', 'WhatsApp API', 'Customer Intent Systems', 'Retention', 'Commerce Automation'],
+			skills: ['AI Product', 'WhatsApp API', 'Customer Intent Systems', 'Retention', 'Commerce Automation', 'Meta Technology Partner'],
 		},
 		{
 			company: 'Pipeline',
@@ -33,9 +34,9 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			title: 'Co-Founder & Director',
 			start: 'Sep 2021',
 			end: 'May 2025',
-			description: 'Ran full business operations for a marketing and technology agency serving early-seed to Series B startups.',
+			description: 'Ran a B2B lead generation agency under chatagent.so, serving early-seed to Series B startups across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 			achievements: [
-				'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving early-seed to Series B startups.',
+				'Ran full business operations, P&L, and client delivery for a B2B lead generation agency under chatagent.so.',
 				'Developed proprietary CRM and marketing automation systems for B2B clients.',
 				'Served clients across property, coworking, hospitality, fintech, SaaS, telecommunications, cleaning services, and accounting outsourcing — including Griya Bukit Intan, COHIVE, Flow Office Space, OFON, Kota-Kota, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
 				'Led integrated campaigns, client retention, hiring, and team training end-to-end.',
@@ -167,9 +168,12 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 	],
 
 	certifications: [
+		'AI Python for Beginners — DeepLearning.AI',
 		'Project Management — Google Professional Certificates',
+		'Mobile App Retention & Management — Insider One',
+		'Maximizing Audiences for PPC Campaigns — CXL',
+		'Google Ads — CXL',
 	],
-
 	languages: [
 		'Indonesian — Native / Bilingual',
 		'English — Professional Working',
@@ -402,7 +406,7 @@ export const enterpriseClientPartnerResume = {
 	subtitle: 'Strategic enterprise relationships, AI solution selling, and long-term account growth for technical buyers',
 	summary: `I build and expand enterprise relationships where the product is technical and the buyer is a decision-maker. My background combines 5 years as a bootstrapped entrepreneur, B2B sales and account strategy, and hands-on AI/martech product building — so I can sit across from a founder, CMO, CTO, or VP of Operations and talk about business outcomes, not just features.
 
-At Pipeline I spent 5 years as Co-Founder & Director, bootstrapping the business by building direct relationships with owners and leaders at B2B companies across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing. I ran P&L, closed deals, and managed multi-stakeholder projects end-to-end. At Insider I advised enterprise clients on growth platforms and retention programs alongside marketing, product, and executive stakeholders. At ChatAgent.so I built an AI commerce product and led technical discovery with early B2B customers, prototyping solutions with FastAPI and Vite React before engineering handoff.
+At Pipeline I spent 5 years as Co-Founder & Director, bootstrapping the business by building direct relationships with founders, C-suite leaders, and business owners at B2B companies across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing. At Insider I advised enterprise clients on growth platforms and retention programs alongside marketing, product, and executive stakeholders. At ChatAgent.so I built an AI commerce product — my company is a Meta Technology Partner — and led technical discovery with early B2B customers, prototyping solutions with FastAPI and Vite React before engineering handoff.
 
 I am comfortable with ambiguous requirements, evolving AI product surfaces, and complex multi-stakeholder deal cycles. Indonesia-based, open to global remote roles and relocation.`,
 
@@ -411,18 +415,18 @@ I am comfortable with ambiguous requirements, evolving AI product surfaces, and 
 			...resume.work[0],
 			title: 'Founder & Enterprise Partner',
 			achievements: [
-				'Built ChatAgent.so, an AI WhatsApp commerce platform, and led technical discovery with early enterprise-style customers.',
+				'Built ChatAgent.so, an AI WhatsApp commerce platform; the company is a Meta Technology Partner, validating enterprise-grade WhatsApp and messaging infrastructure.',
 				'Prototyped FastAPI + Vite React solutions to validate use cases before engineering production builds.',
 				'Owned the full customer lifecycle: outbound engagement, discovery, proposal, onboarding, and expansion conversations.',
 				'Surfaced product feedback and market insights to inform roadmap and positioning.',
 			],
-			skills: ['AI Product', 'Technical Discovery', 'Enterprise Sales', 'FastAPI', 'Vite React', 'Customer Lifecycle'],
+			skills: ['AI Product', 'Technical Discovery', 'Enterprise Sales', 'Meta Technology Partner', 'FastAPI', 'Vite React', 'Customer Lifecycle'],
 		},
 		{
 			...resume.work[1],
 			title: 'Co-Founder & Client Partner',
 			achievements: [
-				'Bootstrapped a B2B services business for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+				'Bootstrapped a B2B lead generation agency under chatagent.so for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
 				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
 				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
