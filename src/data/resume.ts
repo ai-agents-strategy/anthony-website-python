@@ -335,9 +335,9 @@ export const technicalSalesSpecialistResume = {
 	subtitle: 'Technical demos, solution scoping, and revenue-focused buyer enablement for SaaS, martech, and AI products',
 	summary: `I help buyers understand complex products and make confident decisions. My background is not traditional sales — it's better. I have built marketing systems, run demand generation, advised enterprise clients on growth platforms, and shipped an AI commerce product. That means I can demo from the buyer's perspective, scope solutions technically, and translate product features into business outcomes.
 
-I am actively building my formal sales process muscle — discovery frameworks, qualification, proof-of-concepts, and enterprise deal cycles — and want a role where that is the job, not a side task. I work well with product, marketing, and engineering teams that need someone who can sell technically without sounding like a generic account executive.
+I also build. I can ship MVPs with FastAPI and Vite React and collaborate directly with product and engineering teams on feedback loops, feature scoping, and integration roadmaps. That makes me useful in technical sales roles where the seller is expected to prototype, validate, and enable — not just pitch.
 
-Indonesia-based, open to global remote roles and relocation.`,
+I am actively building my formal sales process muscle — discovery frameworks, qualification, proof-of-concepts, and enterprise deal cycles — and want a role where that is the job, not a side task. Indonesia-based, open to global remote roles and relocation.`,
 
 	work: [
 		{
@@ -347,8 +347,9 @@ Indonesia-based, open to global remote roles and relocation.`,
 				'Led technical discovery with early B2B customers for ChatAgent.so, an AI WhatsApp commerce platform.',
 				'Designed proof-of-concept workflows and demo environments to prove ROI before purchase.',
 				'Translated customer requirements into product specs and onboarding automations.',
+				'Built backend services and internal tools with FastAPI and Vite React to validate customer use cases quickly.',
 			],
-			skills: ['Technical Discovery', 'POC Design', 'Solution Scoping', 'WhatsApp API', 'AI Product Demos'],
+			skills: ['Technical Discovery', 'POC Design', 'Solution Scoping', 'WhatsApp API', 'AI Product Demos', 'FastAPI', 'Vite React'],
 		},
 		{
 			...resume.work[1],
@@ -389,5 +390,6 @@ Indonesia-based, open to global remote roles and relocation.`,
 		'Discovery Calls', 'B2B Qualification', 'MEDDIC', 'Sales Enablement',
 		'Martech / SaaS', 'CRM Implementation', 'Marketing Automation', 'Meta Marketing API',
 		'Conversion API', 'WhatsApp Commerce', 'AI Product', 'ROI Storytelling',
+		'FastAPI', 'Vite React', 'MVP Prototyping', 'Engineer Collaboration',
 	],
 };

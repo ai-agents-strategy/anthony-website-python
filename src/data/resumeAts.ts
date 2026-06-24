@@ -332,13 +332,14 @@ export const atsResumes: Record<string, AtsResume> = {
 	'technical-sales-specialist': {
 		targetTitle: 'Technical Sales Specialist',
 		...baseContact,
-		summary: `Technical sales specialist with a marketing and product background, experienced in bridging complex martech, SaaS, and AI solutions with buyer needs. Skilled at running discovery, building technical proof-of-concepts, delivering demos, and translating product capabilities into revenue outcomes. Background includes growth platform consulting, CRM implementation, marketing automation, and B2B demand generation. Open to global remote roles and relocation.`,
+		summary: `Technical sales specialist with a marketing and product background, experienced in bridging complex martech, SaaS, and AI solutions with buyer needs. Skilled at running discovery, building technical proof-of-concepts, delivering demos, and translating product capabilities into revenue outcomes. Can ship MVPs with FastAPI and Vite React and collaborate directly with product and engineering teams on validation and integration roadmaps. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Technical Sales', 'Solutions Consulting', 'Discovery Calls', 'Product Demos',
 			'Proof of Concept (POC)', 'Sales Enablement', 'B2B Sales Process', 'MEDDIC / MEDDPICC',
 			'Qualification', 'Sales Engineering', 'Martech / SaaS', 'CRM Implementation',
 			'Marketing Automation', 'WhatsApp Commerce', 'AI Product', 'ROI Storytelling',
 			'Cross-functional Sales', 'Customer Discovery', 'Technical Onboarding', 'Account Expansion',
+			'FastAPI', 'Vite React', 'MVP Prototyping', 'Engineer Collaboration',
 		],
 		experience: [
 			{
@@ -347,6 +348,7 @@ export const atsResumes: Record<string, AtsResume> = {
 					'Built AI-powered WhatsApp commerce platform and led technical discovery with early B2B customers.',
 					'Designed proof-of-concept workflows and demo environments to show ROI before purchase.',
 					'Translated customer requirements into product specs and onboarding automations.',
+					'Prototyped backend services and internal tools with FastAPI and Vite React to validate use cases quickly.',
 				],
 			},
 			{
