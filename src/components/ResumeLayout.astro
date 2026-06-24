@@ -1,0 +1,479 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { GITHUB_URL, LINKEDIN_URL, EMAIL } from '../consts';
+
+interface Props {
+	resume: {
+		name: string;
+		title: string;
+		subtitle: string;
+		location: string;
+		locationLink: string;
+		about: string;
+		summary: string;
+		work: Array<{
+			company: string;
+			link?: string;
+			title: string;
+			start: string;
+			end?: string | null;
+			description: string;
+			achievements: string[];
+			skills: string[];
+		}>;
+		education: Array<{
+			school: string;
+			degree: string;
+			start: string;
+			end?: string | null;
+		}>;
+		skills: string[];
+	};
+	pageTitle: string;
+	canonicalPath: string;
+}
+
+const { resume, pageTitle, canonicalPath } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title={pageTitle}
+			description={resume.about}
+		/>
+		<link rel="canonical" href={`https://anthony.id${canonicalPath}`} />
+		<style>
+			.resume-wrap {
+				max-width: 680px;
+				margin: 0 auto;
+				padding: 2.5em 1em 4em;
+			}
+
+			/* ── Header ── */
+			.cv-header {
+				display: flex;
+				align-items: flex-start;
+				justify-content: space-between;
+				gap: 2em;
+				margin-bottom: 2em;
+				padding-bottom: 1.5em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
+			.cv-header-info {
+				flex: 1;
+			}
+			.cv-name {
+				font-size: 1.8em;
+				font-weight: 700;
+				margin: 0 0 0.2em;
+				color: rgb(var(--black));
+			}
+			.cv-title {
+				font-size: 0.95em;
+				color: rgb(var(--gray));
+				margin: 0 0 0.6em;
+				font-family: monospace;
+			}
+			.cv-subtitle {
+				font-size: 0.9em;
+				color: rgb(var(--gray));
+				margin: 0 0 0.6em;
+				font-family: monospace;
+			}
+			.cv-location {
+				font-size: 0.85em;
+				color: rgb(var(--gray));
+				font-family: monospace;
+				margin: 0 0 1em;
+			}
+			.cv-location a {
+				color: rgb(var(--gray));
+				text-decoration: none;
+			}
+			.cv-location a:hover {
+				text-decoration: underline;
+			}
+			.cv-contact-links {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5em;
+			}
+			.cv-contact-links a {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.3em;
+				font-size: 0.82em;
+				font-family: monospace;
+				color: rgb(var(--gray-dark));
+				text-decoration: none;
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 5px;
+				padding: 0.25em 0.6em;
+				transition: border-color 0.15s, color 0.15s;
+			}
+			.cv-contact-links a:hover {
+				border-color: var(--accent);
+				color: var(--accent);
+			}
+
+			/* ── Print-only contact line ── */
+			.print-contact {
+				display: none;
+				font-size: 0.8em;
+				font-family: monospace;
+				color: rgb(var(--gray));
+				gap: 0.5em;
+				flex-wrap: wrap;
+				margin-top: 0.5em;
+			}
+			.print-contact a {
+				color: rgb(var(--gray));
+			}
+			.print-contact span {
+				color: rgb(var(--gray-light));
+			}
+
+			/* ── Sections ── */
+			.cv-section {
+				margin-bottom: 2em;
+			}
+			.cv-section-title {
+				font-size: 0.85em;
+				text-transform: uppercase;
+				letter-spacing: 0.08em;
+				color: rgb(var(--gray));
+				margin: 0 0 1em;
+				padding-bottom: 0.4em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
+
+			/* ── Summary ── */
+			.cv-summary {
+				font-size: 0.92em;
+				font-family: monospace;
+				color: rgb(var(--gray-dark));
+				line-height: 1.65;
+				margin: 0;
+				white-space: pre-line;
+			}
+
+			/* ── Work items ── */
+			.work-item {
+				margin-bottom: 1.6em;
+			}
+			.work-item:last-child {
+				margin-bottom: 0;
+			}
+			.work-header {
+				display: flex;
+				flex-direction: column;
+				gap: 0.1em;
+				margin-bottom: 0.2em;
+			}
+			@media (min-width: 480px) {
+				.work-header {
+					flex-direction: row;
+					align-items: baseline;
+					justify-content: space-between;
+					gap: 1em;
+				}
+			}
+			.work-company {
+				font-size: 1em;
+				font-weight: 700;
+				color: rgb(var(--black));
+				margin: 0;
+			}
+			.work-company a {
+				color: inherit;
+				text-decoration: none;
+			}
+			.work-company a:hover {
+				color: var(--accent);
+			}
+			.work-dates {
+				font-size: 0.82em;
+				font-family: monospace;
+				color: rgb(var(--gray));
+				white-space: nowrap;
+				flex-shrink: 0;
+			}
+			.work-title {
+				font-size: 0.88em;
+				font-family: monospace;
+				font-weight: 600;
+				color: rgb(var(--gray-dark));
+				margin: 0 0 0.5em;
+			}
+			.work-desc {
+				font-size: 0.88em;
+				font-family: monospace;
+				color: rgb(var(--gray));
+				margin: 0 0 0.5em;
+				line-height: 1.6;
+			}
+			.work-achievements {
+				list-style: disc;
+				padding-left: 1.2em;
+				margin: 0 0 0.6em;
+				font-size: 0.88em;
+				font-family: monospace;
+				color: rgb(var(--gray-dark));
+				line-height: 1.65;
+			}
+			.work-achievements li {
+				margin-bottom: 0.25em;
+			}
+			.work-skills {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.35em;
+				margin-top: 0.5em;
+			}
+			.skill-tag {
+				font-size: 0.75em;
+				font-family: monospace;
+				background: rgb(var(--gray-light));
+				color: rgb(var(--gray-dark));
+				border-radius: 4px;
+				padding: 0.15em 0.5em;
+			}
+
+			/* ── Education ── */
+			.edu-item {
+				display: flex;
+				flex-direction: column;
+				gap: 0.1em;
+			}
+			@media (min-width: 480px) {
+				.edu-item {
+					flex-direction: row;
+					align-items: baseline;
+					justify-content: space-between;
+					gap: 1em;
+				}
+			}
+			.edu-school {
+				font-size: 1em;
+				font-weight: 700;
+				color: rgb(var(--black));
+				margin: 0 0 0.2em;
+			}
+			.edu-degree {
+				font-size: 0.88em;
+				font-family: monospace;
+				color: rgb(var(--gray));
+			}
+			.edu-dates {
+				font-size: 0.82em;
+				font-family: monospace;
+				color: rgb(var(--gray));
+				white-space: nowrap;
+				flex-shrink: 0;
+			}
+			.edu-info {
+				flex: 1;
+			}
+
+			/* ── Skills ── */
+			.skills-list {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.4em;
+				list-style: none;
+				padding: 0;
+				margin: 0;
+			}
+			.skills-list li .skill-tag {
+				font-size: 0.82em;
+			}
+
+			/* ── Variant picker ── */
+			.variant-picker {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5em;
+				margin-bottom: 1.5em;
+				padding-bottom: 1em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
+			.variant-picker a {
+				display: inline-flex;
+				align-items: center;
+				font-size: 0.8em;
+				font-family: monospace;
+				color: rgb(var(--gray-dark));
+				text-decoration: none;
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 5px;
+				padding: 0.3em 0.7em;
+				transition: border-color 0.15s, color 0.15s, background 0.15s;
+			}
+			.variant-picker a:hover,
+			.variant-picker a[aria-current="true"] {
+				border-color: var(--accent);
+				color: var(--accent);
+				background: rgba(var(--accent-rgb), 0.06);
+			}
+
+			/* ── Print bar ── */
+			.print-bar {
+				position: fixed;
+				bottom: 0;
+				left: 0;
+				right: 0;
+				background: white;
+				border-top: 1px solid rgb(var(--gray-light));
+				padding: 0.6em;
+				text-align: center;
+				font-size: 0.85em;
+				color: rgb(var(--gray));
+				display: none;
+			}
+			@media (min-width: 960px) {
+				.print-bar { display: block; }
+			}
+			kbd {
+				font-family: monospace;
+				font-size: 0.85em;
+				border: 1px solid rgb(var(--gray-light));
+				background: rgb(var(--gray-light));
+				border-radius: 3px;
+				padding: 0.1em 0.4em;
+			}
+
+			/* ── Print styles ── */
+			@media print {
+				.print-bar { display: none !important; }
+				.print-contact { display: flex !important; }
+				.cv-contact-links { display: none !important; }
+				.variant-picker { display: none !important; }
+				.resume-wrap { padding: 0; }
+				.cv-section { margin-bottom: 1.2em; }
+				.work-item { margin-bottom: 1em; }
+				body { font-size: 14px; background: white; }
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="resume-wrap">
+
+				<!-- Variant picker -->
+				<nav class="variant-picker" aria-label="Resume versions">
+					<a href="/resume" aria-current={canonicalPath === '/resume' ? 'true' : undefined}>Technical Lead</a>
+					<a href="/resume/marketing-manager" aria-current={canonicalPath === '/resume/marketing-manager' ? 'true' : undefined}>Marketing Manager</a>
+					<a href="/resume/head-of-marketing" aria-current={canonicalPath === '/resume/head-of-marketing' ? 'true' : undefined}>Head of Marketing</a>
+				</nav>
+
+				<!-- Header -->
+				<header class="cv-header">
+					<div class="cv-header-info">
+						<h1 class="cv-name">{resume.name}</h1>
+						<p class="cv-title">{resume.title}</p>
+						<p class="cv-subtitle">{resume.subtitle}</p>
+						<p class="cv-location">
+							<a href={resume.locationLink} target="_blank" rel="noopener noreferrer">
+								{resume.location}
+							</a>
+						</p>
+						<div class="cv-contact-links">
+							<a href={`mailto:${EMAIL}`}>
+								<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+								{EMAIL}
+							</a>
+							<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+								<svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+								GitHub
+							</a>
+							<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+								<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+								LinkedIn
+							</a>
+						</div>
+						<!-- Print-only contact -->
+						<div class="print-contact">
+							<a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+							<span>|</span>
+							<a href={GITHUB_URL}>{GITHUB_URL}</a>
+							<span>|</span>
+							<a href={LINKEDIN_URL}>{LINKEDIN_URL}</a>
+						</div>
+					</div>
+				</header>
+
+				<!-- About -->
+				<section class="cv-section" aria-labelledby="section-about">
+					<h2 class="cv-section-title" id="section-about">About</h2>
+					<p class="cv-summary">{resume.summary}</p>
+				</section>
+
+				<!-- Work Experience -->
+				<section class="cv-section" aria-labelledby="section-work">
+					<h2 class="cv-section-title" id="section-work">Work Experience</h2>
+					{resume.work.map((job) => (
+						<article class="work-item">
+							<div class="work-header">
+								<h3 class="work-company">
+									{job.link ? (
+										<a href={job.link} target="_blank" rel="noopener noreferrer">{job.company}</a>
+									) : (
+										job.company
+									)}
+								</h3>
+								<span class="work-dates">{job.start} – {job.end ?? 'Present'}</span>
+							</div>
+							<p class="work-title">{job.title}</p>
+							<p class="work-desc">{job.description}</p>
+							{job.achievements.length > 0 && (
+								<ul class="work-achievements">
+									{job.achievements.map((a) => <li>{a}</li>)}
+								</ul>
+							)}
+							{job.skills.length > 0 && (
+								<div class="work-skills">
+									{job.skills.map((s) => <span class="skill-tag">{s}</span>)}
+								</div>
+							)}
+						</article>
+					))}
+				</section>
+
+				<!-- Education -->
+				<section class="cv-section" aria-labelledby="section-edu">
+					<h2 class="cv-section-title" id="section-edu">Education</h2>
+					{resume.education.map((edu) => (
+						<div class="edu-item">
+							<div class="edu-info">
+								<h3 class="edu-school">{edu.school}</h3>
+								<p class="edu-degree">{edu.degree}</p>
+							</div>
+							<span class="edu-dates">{edu.start} – {edu.end ?? 'Present'}</span>
+						</div>
+					))}
+				</section>
+
+				<!-- Skills -->
+				<section class="cv-section" aria-labelledby="section-skills">
+					<h2 class="cv-section-title" id="section-skills">Skills</h2>
+					<ul class="skills-list">
+						{resume.skills.map((s) => (
+							<li><span class="skill-tag">{s}</span></li>
+						))}
+	003c/ul>
+				</section>
+
+			</div>
+		</main>
+		<Footer />
+
+		<p class="print-bar">
+			Press <kbd>Ctrl + P</kbd> to print / save as PDF
+		</p>
+	</body>
+</html>
