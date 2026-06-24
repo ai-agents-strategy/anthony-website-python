@@ -200,29 +200,34 @@ export const atsResumes: Record<string, AtsResume> = {
 	'growth-marketing-manager': {
 		targetTitle: 'Growth Marketing Manager',
 		...baseContact,
-		summary: `Growth marketing manager with 10+ years of experience driving demand generation, funnel optimization, and revenue growth across B2B and B2C. Expertise spans paid acquisition, retention, lifecycle marketing, conversion rate optimization, marketing automation, and attribution modeling. Proven results include 144% ROI on B2B lead generation, full-funnel AAARRR execution, and building automated reporting systems. Open to global remote roles and relocation.`,
+		summary: `Growth Marketing Manager with 10+ years of experience driving demand generation, funnel optimization, and revenue growth across B2B and B2C. I work directly with founders, owners, and C-level leaders to align marketing investment with business outcomes — translating growth goals into channel strategy, automation, and measurable revenue.
+
+Expertise spans paid acquisition, retention, lifecycle marketing, conversion rate optimization, marketing automation, and attribution modeling. Proven results include 144% ROI on B2B lead generation, full-funnel AAARRR execution, and building automated reporting systems. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Growth Marketing', 'Demand Generation', 'Funnel Optimization', 'Conversion Rate Optimization',
 			'Paid Acquisition', 'Performance Marketing', 'Lifecycle Marketing', 'Retention',
 			'Marketing Automation', 'Lead Scoring', 'Attribution Modeling', 'A/B Testing',
 			'Meta Ads', 'Google Ads', 'CAC / LTV', 'ROAS Optimization', 'WhatsApp Commerce',
 			'CRM', 'GA4', 'Meta Pixel', 'Conversion API', 'Python', 'Automated Reporting',
+			'Founder Collaboration', 'Owner-Level Engagement', 'Executive Communication', 'Strategic Planning',
 		],
 		experience: [
 			{
 				...baseExperience[0],
 				bullets: [
-					'Building AI-powered WhatsApp commerce platform focused on conversion rate optimization and repeat purchase growth.',
-					'Designed customer intent detection and automated follow-up workflows to improve funnel velocity.',
-					'Built retention analytics and lifecycle marketing reporting infrastructure.',
+					'Partner with business owners and founders to define growth goals and translate them into WhatsApp commerce, conversion, and retention strategies.',
+					'Design customer intent detection and automated follow-up workflows to improve funnel velocity and repeat purchase growth.',
+					'Build retention analytics and lifecycle marketing reporting infrastructure that aligns leadership, sales, and product teams.',
 				],
 			},
 			{
 				...baseExperience[1],
 				bullets: [
-					'Drove demand generation and funnel optimization for B2B startup clients end-to-end.',
-					'Built proprietary CRM and marketing automation systems to improve lead conversion.',
-					'Managed campaign ROI and client retention across integrated marketing programs.',
+					'Worked directly with founders and business owners to design demand generation, funnel optimization, and retention strategies for B2B clients.',
+					'Built internal company database and lead enrichment process to identify qualified leads by industry, location, and company size.',
+					'Built proprietary CRM and marketing automation systems to improve lead conversion, client retention, and repeat revenue.',
+					'Managed campaign ROI and owner-level reporting across integrated marketing programs.',
+					'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
 				],
 			},
 			baseExperience[3],

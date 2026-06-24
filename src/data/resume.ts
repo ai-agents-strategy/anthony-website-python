@@ -638,46 +638,47 @@ export const growthManagerResume = {
 	...resume,
 	title: 'Growth Manager',
 	subtitle: 'Revenue experiments, funnel optimization, and retention systems for B2B and consumer products',
-	summary: `I run growth as a system of experiments. My background spans B2B sales, paid acquisition, product-led growth, retention programs, and AI-powered commerce — so I don't just optimize ads, I look at the full funnel: activation, conversion, repeat revenue, and churn reduction.
+	summary: `I run growth as a system of experiments aligned with business-owner outcomes. My background spans B2B sales, paid acquisition, product-led growth, retention programs, and AI-powered commerce — so I don't just optimize ads, I look at the full funnel and work directly with founders, owners, and C-level leaders to decide where to invest.
 
-I have built automated reporting and attribution systems, shipped AI products, managed end-to-end demand generation, and advised enterprise clients on personalization and retention. I work best with teams that want fast feedback loops, clear metrics, and someone who can both strategize and ship.
+	I have built automated reporting and attribution systems, shipped AI products, managed end-to-end demand generation, and advised enterprise clients on personalization and retention. I work best with teams that want fast feedback loops, clear metrics, and someone who can both strategize with leadership and ship alongside operators.
 
-Indonesia-based, open to global remote roles and relocation.`,
+	Indonesia-based, open to global remote roles and relocation.`,
 
 	work: [
-		{
-			...resume.work[0],
-			title: 'Founder & Growth Lead',
-			achievements: [
-				'Shipped ChatAgent.so, an AI WhatsApp commerce platform focused on conversion and repeat orders.',
-				'Built growth infrastructure including customer intent signals, retention analytics, and lifecycle marketing automation.',
-				'Prototyped backend tools with FastAPI and Vite React to validate customer use cases quickly.',
-			],
-			skills: ['Product-Led Growth', 'Retention', 'Lifecycle Marketing', 'WhatsApp API', 'FastAPI', 'Vite React'],
-		},
-		{
-			company: 'WhyRank',
-			link: '',
-			title: 'Founder',
-			start: '2024',
-			end: null,
-			description: 'Built an internal SEO strategist platform using knowledge graph models to map topical authority and content coverage gaps.',
-			achievements: [
-				'Developed graph-based content coverage scoring to prioritize SEO experiments.',
-				'Built knowledge graph models to identify topical authority gaps and content opportunities.',
-			],
-			skills: ['SEO Growth', 'Knowledge Graph', 'Topical Authority', 'Content Strategy'],
-		},
-		{
-			...resume.work[1],
-			title: 'Growth Lead',
-			achievements: [
-				'Ran growth marketing and retention systems for B2B clients across fintech, SaaS, property, and facility services.',
-				'Built proprietary CRM and marketing automation products to improve client retention and repeat revenue.',
-				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
-			],
-			skills: ['Growth Strategy', 'CRM', 'Marketing Automation', 'Retention', 'Multi-industry Growth'],
-		},
+	{
+		...resume.work[0],
+		title: 'Founder & Growth Lead',
+		achievements: [
+			'Partner with business owners and founders to define growth goals and translate them into WhatsApp commerce, conversion, and retention strategies.',
+			'Built growth infrastructure including customer intent signals, retention analytics, and lifecycle marketing automation.',
+			'Prototyped backend tools with FastAPI and Vite React to validate customer use cases quickly.',
+		],
+		skills: ['Product-Led Growth', 'Retention', 'Lifecycle Marketing', 'WhatsApp API', 'FastAPI', 'Vite React', 'Founder Collaboration'],
+	},
+	{
+		company: 'WhyRank',
+		link: '',
+		title: 'Founder',
+		start: '2024',
+		end: null,
+		description: 'Built an internal SEO strategist platform using knowledge graph models to map topical authority and content coverage gaps.',
+		achievements: [
+			'Developed graph-based content coverage scoring to prioritize SEO experiments.',
+			'Built knowledge graph models to identify topical authority gaps and content opportunities.',
+		],
+		skills: ['SEO Growth', 'Knowledge Graph', 'Topical Authority', 'Content Strategy'],
+	},
+	{
+		...resume.work[1],
+		title: 'Growth Lead',
+		achievements: [
+			'Worked directly with founders and business owners to design demand generation, funnel optimization, and retention strategies for B2B clients.',
+			'Built internal company database and lead enrichment process to identify qualified leads by industry, location, and company size.',
+			'Built proprietary CRM and marketing automation products to improve client retention and repeat revenue.',
+			'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+		],
+		skills: ['Growth Strategy', 'CRM', 'Marketing Automation', 'Retention', 'Multi-industry Growth', 'Lead Enrichment', 'Owner-Level Engagement'],
+	},
 		{
 			...resume.work[3],
 			title: 'Head of Marketing',
