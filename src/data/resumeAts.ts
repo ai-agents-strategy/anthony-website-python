@@ -5,6 +5,7 @@ export interface AtsResume {
 	email: string;
 	linkedin: string;
 	phone?: string;
+	address?: string;
 	summary: string;
 	coreCompetencies: string[];
 	experience: Array<{
@@ -200,6 +201,8 @@ export const atsResumes: Record<string, AtsResume> = {
 	'growth-marketing-manager': {
 		targetTitle: 'Growth Marketing Manager',
 		...baseContact,
+		phone: '+62 821-2000-0339',
+		address: 'Villa Bogor Indah 6, Sukaraja, Kab. Bogor, Jawa Barat - Indonesia',
 		summary: `Growth Marketing Manager with 10+ years of experience driving demand generation, funnel optimization, and revenue growth across B2B and B2C. I work directly with founders, owners, and C-level leaders to align marketing investment with business outcomes — translating growth goals into channel strategy, automation, and measurable revenue.
 
 Expertise spans paid acquisition, retention, lifecycle marketing, conversion rate optimization, marketing automation, and attribution modeling. Proven results include 144% ROI on B2B lead generation, full-funnel AAARRR execution, and building automated reporting systems. Open to global remote roles and relocation.`,

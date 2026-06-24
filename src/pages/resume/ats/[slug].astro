@@ -89,6 +89,12 @@ const title = `${resume.name} — ${resume.targetTitle} (ATS Resume)`;
     <p class="target-title">{resume.targetTitle}</p>
     <p class="contact">
       {resume.location} · <a href={`mailto:${resume.email}`}>{resume.email}</a> · <a href={resume.linkedin}>LinkedIn</a>
+    	{resume.phone && (
+    		<> · WhatsApp: <a href={`https://wa.me/${resume.phone.replace(/\D/g, '')}`}>{resume.phone}</a></>
+    	)}
+    	{resume.address && (
+    		<> · {resume.address}</>
+    	)}
     </p>
 
     <!-- Summary -->
