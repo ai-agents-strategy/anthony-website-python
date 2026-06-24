@@ -36,7 +36,7 @@ Sections:
 
 ## /ats
 
-`/ats` is a directory hub that lists companies, clients, and industry verticals connected to Anthony's work. Each card links to a detail page (`/ats/:slug`). Currently a navigation index; detail pages can be added later.
+`/ats` is a role-first navigation hub. It lists resume variants (Product Marketing Manager, Growth Manager, Digital Marketing Manager, Technical Sales, etc.) with a one-line pitch and relevant work proof. Each card links to both the visual resume and the ATS-optimized plain-text version.
 
 Entities listed:
 - Flow Office Space
