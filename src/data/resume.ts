@@ -37,7 +37,7 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			achievements: [
 				'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving early-seed to Series B startups.',
 				'Developed proprietary CRM and marketing automation systems for B2B clients.',
-				'Served clients across logistics, property, hospitality, fintech, and SaaS — including Griya Bukit Intan, COHIVE, Kota-Kota, Peakflo, and Lion Logistik.',
+				'Served clients across property, coworking, hospitality, fintech, SaaS, cleaning services, and accounting outsourcing — including Griya Bukit Intan, COHIVE, Flow Office Space, Kota-Kota, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
 				'Led integrated campaigns, client retention, hiring, and team training end-to-end.',
 				'Navigated tech-winter crisis response including pivots and team restructuring.',
 				'Handled P&L, business development, client retention, and financial management.',
@@ -213,7 +213,7 @@ Currently focused on Meta advertising, Conversion API, automated reporting, and 
 			achievements: [
 				'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving early-seed to Series B startups.',
 				'Developed proprietary CRM and marketing automation systems for B2B clients.',
-				'Served clients across logistics, property, hospitality, fintech, and SaaS — including Griya Bukit Intan, COHIVE, Kota-Kota, Peakflo, and Lion Logistik.',
+				'Served clients across property, coworking, hospitality, fintech, SaaS, cleaning services, and accounting outsourcing — including Griya Bukit Intan, COHIVE, Flow Office Space, Kota-Kota, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
 				'Led integrated campaigns, client retention, hiring, and team training end-to-end.',
 			],
 			skills: ['B2B Marketing', 'CRM', 'Marketing Automation', 'Client Delivery', 'Multi-industry Marketing'],
