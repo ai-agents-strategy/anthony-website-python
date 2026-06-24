@@ -1,0 +1,408 @@
+export interface AtsResume {
+	targetTitle: string;
+	name: string;
+	location: string;
+	email: string;
+	linkedin: string;
+	phone?: string;
+	summary: string;
+	coreCompetencies: string[];
+	experience: Array<{
+		company: string;
+		title: string;
+		location?: string;
+		start: string;
+		end: string;
+		bullets: string[];
+	}>;
+	education: Array<{
+		school: string;
+		degree: string;
+		location?: string;
+		start: string;
+		end: string;
+	}>;
+	certifications: string[];
+	languages: string[];
+}
+
+const baseContact = {
+	name: 'Anthony Christmantoro',
+	location: 'Jakarta, Indonesia',
+	email: 'christmantoro@gmail.com',
+	linkedin: 'https://linkedin.com/in/anthony-christmantoro',
+};
+
+const baseExperience = [
+	{
+		company: 'ChatAgent',
+		title: 'AI Product Lead',
+		location: 'Jakarta, Indonesia',
+		start: 'June 2025',
+		end: 'Present',
+		bullets: [
+			'Building AI-powered WhatsApp commerce platform to increase conversion rates and repeat orders for online brands.',
+			'Designed product knowledge systems, customer intent detection, and automated follow-up workflows end-to-end.',
+			'Built analytics infrastructure for retention, customer lifetime value, and lifecycle marketing reporting.',
+		],
+	},
+	{
+		company: 'Pipeline',
+		title: 'Director of Marketing',
+		location: 'Jakarta, Indonesia',
+		start: 'September 2021',
+		end: 'Present',
+		bullets: [
+			'Ran full business operations, P&L, and client delivery for a marketing and technology agency serving startups.',
+			'Developed proprietary CRM and marketing automation systems for B2B clients.',
+			'Managed integrated campaigns, client retention, hiring, and team training end-to-end.',
+		],
+	},
+	{
+		company: 'Solopreneurs AI',
+		title: 'Product Lead',
+		location: 'Jakarta, Indonesia',
+		start: 'November 2022',
+		end: 'February 2024',
+		bullets: [
+			'Led platform development for AI-powered content creation and solopreneur client acquisition.',
+			'Built early community and feedback loops to drive product iteration.',
+		],
+	},
+	{
+		company: 'EmpatKali (Afterpay Group)',
+		title: 'Head of Marketing',
+		location: 'Jakarta, Indonesia',
+		start: 'March 2021',
+		end: 'September 2021',
+		bullets: [
+			'Led full-funnel marketing strategy using AAARRR Pirate Metrics framework across awareness, acquisition, activation, retention, referral, and revenue.',
+			'Collaborated with Finance on sales forecasts and marketing investment planning.',
+			'Implemented App Store Optimization and merchant co-marketing programs end-to-end.',
+		],
+	},
+	{
+		company: 'Insider',
+		title: 'Strategic Account Manager',
+		location: 'Jakarta, Indonesia',
+		start: 'May 2020',
+		end: 'March 2021',
+		bullets: [
+			'Managed enterprise and growth accounts across mobile app personalization, web personalization, email, and push notifications.',
+			'Drove AARR framework execution: acquisition, activation, revenue, and retention.',
+			'Improved CTR, conversion rate, average order value, and lead volume for Southeast Asia clients.',
+		],
+	},
+	{
+		company: 'TADA',
+		title: 'Digital Marketing Manager',
+		location: 'Jakarta, Indonesia',
+		start: 'September 2018',
+		end: 'May 2020',
+		bullets: [
+			'Planned and executed B2B lead generation strategies across Google Ads, LinkedIn Ads, Facebook Ads, and Quora Ads.',
+			'Revamped website and rebuilt lead generation funnel; achieved 144% ROI on B2B campaigns.',
+			'Built data visualization reporting systems and managed ROAS and ROI visibility.',
+		],
+	},
+	{
+		company: 'Nipindo Group',
+		title: 'Head of Digital Marketing',
+		location: 'Greater Jakarta Area, Indonesia',
+		start: 'October 2016',
+		end: 'September 2018',
+		bullets: [
+			'Created digital marketing strategies for hospitality and property industries.',
+			'Launched new restaurant brand and achieved sales targets for 17 consecutive months.',
+			'Managed Google Ads, Facebook Ads, Instagram Ads, SEM, SEO, and video production end-to-end.',
+		],
+	},
+	{
+		company: 'PT Media Bernas Jogja',
+		title: 'Marketing Specialist',
+		location: 'Yogyakarta, Indonesia',
+		start: 'September 2015',
+		end: 'August 2016',
+		bullets: [
+			'Created omni-channel marketing strategies across paid, owned, and earned media.',
+			'Built educational writing community on Facebook and blogs.',
+		],
+	},
+	{
+		company: 'Pelatih Indonesia',
+		title: 'Junior Marketing Coach',
+		location: 'Yogyakarta, Indonesia',
+		start: 'June 2014',
+		end: 'August 2015',
+		bullets: [
+			'Coached entrepreneurs across six Indonesian provinces in marketing strategy.',
+			'Received testimonials from participants who achieved business growth after applying strategies.',
+		],
+	},
+	{
+		company: 'Cika Energi Utama',
+		title: 'Sales & Marketing Specialist',
+		location: 'Bandung, Indonesia',
+		start: 'June 2013',
+		end: 'June 2014',
+		bullets: [
+			'Acquired new leads through offline marketing and canvassing.',
+			'Led company logo rebranding and implemented new branding system.',
+		],
+	},
+];
+
+const baseEducation = [
+	{
+		school: 'Universitas Komputer Indonesia (UNIKOM)',
+		degree: 'Bachelor of Arts (BA), Design and Visual Communications',
+		location: 'Bandung, Indonesia',
+		start: '2009',
+		end: '2013',
+	},
+];
+
+const baseCertifications = [
+	'Project Management — Google Professional Certificates',
+];
+
+const baseLanguages = [
+	'English — Professional Working Proficiency',
+	'Indonesian — Native / Bilingual Proficiency',
+];
+
+export const atsResumes: Record<string, AtsResume> = {
+	'technical-marketing-lead': {
+		targetTitle: 'Technical Marketing Lead',
+		...baseContact,
+		summary: `Technical marketer and product builder with 10+ years of experience across B2B sales, digital marketing, growth platforms, and AI commerce. Combines marketing strategy with hands-on execution in marketing automation, revenue attribution, CRM workflows, and advertising API infrastructure. Proven track record building systems that reduce manual work, connect fragmented data, and scale revenue for lean teams.`,
+		coreCompetencies: [
+			'Technical Marketing', 'Marketing Automation', 'Revenue Attribution', 'Meta Marketing API',
+			'Conversion API (CAPI)', 'WhatsApp Business API', 'AI Commerce', 'CRM Pipeline Management',
+			'Python', 'Automated Reporting', 'SEO/GEO Strategy', 'AARR / AAARRR Framework',
+			'B2B Lead Generation', 'Paid Media', 'Campaign Analytics', 'Product Development',
+		],
+		experience: baseExperience,
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'growth-marketing-manager': {
+		targetTitle: 'Growth Marketing Manager',
+		...baseContact,
+		summary: `Growth marketing manager with 10+ years of experience driving demand generation, funnel optimization, and revenue growth across B2B and B2C. Expertise spans paid acquisition, retention, lifecycle marketing, conversion rate optimization, marketing automation, and attribution modeling. Proven results include 144% ROI on B2B lead generation, full-funnel AAARRR execution, and building automated reporting systems.`,
+		coreCompetencies: [
+			'Growth Marketing', 'Demand Generation', 'Funnel Optimization', 'Conversion Rate Optimization',
+			'Paid Acquisition', 'Performance Marketing', 'Lifecycle Marketing', 'Retention',
+			'Marketing Automation', 'Lead Scoring', 'Attribution Modeling', 'A/B Testing',
+			'Meta Ads', 'Google Ads', 'CAC / LTV', 'ROAS Optimization', 'WhatsApp Commerce',
+			'CRM', 'GA4', 'Meta Pixel', 'Conversion API', 'Python', 'Automated Reporting',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Building AI-powered WhatsApp commerce platform focused on conversion rate optimization and repeat purchase growth.',
+					'Designed customer intent detection and automated follow-up workflows to improve funnel velocity.',
+					'Built retention analytics and lifecycle marketing reporting infrastructure.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Drove demand generation and funnel optimization for B2B startup clients end-to-end.',
+					'Built proprietary CRM and marketing automation systems to improve lead conversion.',
+					'Managed campaign ROI and client retention across integrated marketing programs.',
+				],
+			},
+			baseExperience[3],
+			{
+				...baseExperience[4],
+				bullets: [
+					'Drove growth strategies across acquisition, activation, revenue, and retention (AARR framework).',
+					'Improved CTR, conversion rate, average order value, and lead volume for enterprise clients.',
+					'Advised on personalization, customer journeys, and retention programs.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Executed B2B demand generation across Google Ads, LinkedIn Ads, Facebook Ads, and Quora Ads.',
+					'Rebuilt lead generation funnel and website; achieved 144% ROI on B2B campaigns.',
+					'Managed ROAS, ROI visibility, and automated reporting for leadership.',
+				],
+			},
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'marketing-operations-manager': {
+		targetTitle: 'Marketing Operations Manager',
+		...baseContact,
+		summary: `Marketing operations specialist with 10+ years of experience building and optimizing marketing systems, automation workflows, and attribution infrastructure. Deep expertise in CRM pipeline management, marketing automation, advertising APIs, conversion tracking, data visualization, and reporting. Proven ability to reduce manual reporting from hours to seconds, implement real-time event tracking, and enable data-driven budget decisions across B2B and B2C teams.`,
+		coreCompetencies: [
+			'Marketing Operations', 'Marketing Automation', 'CRM Administration', 'Lead Routing',
+			'Lead Scoring', 'Attribution Modeling', 'Marketing Analytics', 'Reporting Dashboards',
+			'Meta Marketing API', 'Conversion API (CAPI)', 'Meta Pixel', 'GA4',
+			'Python', 'pandas', 'Streamlit', 'FastAPI', 'PostgreSQL', 'n8n / Zapier',
+			'Data Visualization', 'ETL Workflows', 'Campaign Operations', 'Process Optimization',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Built backend services and automation workflows connecting WhatsApp, storefronts, and customer data.',
+					'Designed analytics infrastructure for retention, repeat orders, and lifecycle marketing reporting.',
+					'Implemented customer intent detection and segmentation systems for automated engagement.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Developed proprietary CRM and marketing automation systems for B2B clients.',
+					'Managed campaign operations, client reporting, and data-driven optimization processes end-to-end.',
+					'Built internal tools to improve lead tracking and client communication workflows.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Managed paid media operations across Google, LinkedIn, Facebook, and Quora with ROAS/ROI reporting.',
+					'Automated weekly reporting with Python — reduced manual work from 3 hours to 90 seconds.',
+					'Built data visualization reporting systems to improve marketing decision speed.',
+				],
+			},
+			baseExperience[3],
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'strategic-account-manager': {
+		targetTitle: 'Strategic Account Manager',
+		...baseContact,
+		summary: `Strategic account manager with 10+ years of experience driving revenue retention, expansion, and cross-functional success for B2B clients across martech, SaaS, fintech, and agency environments. Proven ability to translate complex marketing and technology solutions into business outcomes, manage executive relationships, and align product capabilities with customer goals. Background includes growth platform consulting, CRM implementation, marketing automation, and AI commerce.`,
+		coreCompetencies: [
+			'Strategic Account Management', 'Enterprise Client Success', 'Revenue Retention', 'Upsell / Cross-sell',
+			'QBR / Business Reviews', 'Stakeholder Management', 'Customer Journey Optimization', 'Personalization',
+			'Retention Strategy', 'Churn Reduction', 'AARR Framework', 'CRM Management',
+			'Martech / SaaS Consulting', 'ROI Consulting', 'Sales & Marketing Alignment', 'Executive Communication',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Building AI commerce platform and engaging early customers on ROI and adoption strategy.',
+					'Designing customer success workflows and onboarding automation for WhatsApp commerce users.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Managed senior client relationships, QBRs, and retention for B2B startup accounts.',
+					'Oversaw cross-functional delivery and aligned marketing and technology outcomes with business goals.',
+					'Developed CRM and automation systems tailored to client retention needs.',
+				],
+			},
+			{
+				...baseExperience[4],
+				bullets: [
+					'Strategic account manager for enterprise and growth clients using Insider Growth Management Platform.',
+					'Advised on mobile/web personalization, email, push notifications, and customer journey orchestration.',
+					'Drove AARR framework execution and improved CTR, conversion rate, AOV, and lead volume.',
+				],
+			},
+			baseExperience[3],
+			baseExperience[5],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'marketing-manager': {
+		targetTitle: 'Marketing Manager',
+		...baseContact,
+		summary: `Marketing manager with 10+ years of experience executing full-funnel campaigns across paid media, CRM, content, and automation. Proven ability to manage multi-channel demand generation, optimize ROAS, build reporting systems, and align marketing with revenue outcomes. Background spans B2B sales, fintech BNPL marketing, martech consulting, and agency operations.`,
+		coreCompetencies: [
+			'Digital Marketing', 'Campaign Management', 'Paid Media', 'B2B Lead Generation',
+			'Content Strategy', 'SEO / SEM', 'Email Marketing', 'Marketing Automation',
+			'CRM Pipeline', 'Revenue Attribution', 'ROAS / ROI', 'GA4', 'Meta Pixel',
+			'Google Ads', 'LinkedIn Ads', 'Facebook Ads', 'Conversion API', 'Analytics Dashboards',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Building WhatsApp commerce platform focused on increasing repeat orders through automated follow-ups.',
+					'Developing customer segmentation and lifecycle marketing workflows end-to-end.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Managed integrated marketing campaigns and client delivery for startup clients.',
+					'Built proprietary CRM and marketing automation systems for B2B lead management.',
+				],
+			},
+			baseExperience[3],
+			baseExperience[4],
+			baseExperience[5],
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
+	'head-of-marketing': {
+		targetTitle: 'Head of Marketing / Head of Growth',
+		...baseContact,
+		summary: `Senior marketing leader with 10+ years of experience building revenue systems, leading cross-functional teams, and scaling marketing operations across B2B, fintech, SaaS, and agency environments. Combines strategic vision with technical execution in attribution, automation, CRM, paid media, and AI commerce. Proven P&L ownership, team leadership, and ability to align marketing with revenue outcomes.`,
+		coreCompetencies: [
+			'Marketing Strategy', 'Head of Growth', 'Revenue Attribution', 'Marketing Operations',
+			'Demand Generation', 'Funnel Optimization', 'Team Leadership', 'P&L Management',
+			'Budget Ownership', 'Martech Stack', 'Attribution Modeling', 'Marketing Automation',
+			'Meta Marketing API', 'Conversion API', 'WhatsApp Commerce', 'AI Product', 'CRM Strategy',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Founded and shipped AI-powered WhatsApp commerce platform to increase repeat orders and customer lifetime value.',
+					'Led product, engineering, and analytics infrastructure for conversational commerce.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Ran full business operations, P&L, and client delivery as agency director.',
+					'Built proprietary CRM and marketing automation products for B2B clients.',
+					'Led teams through tech-winter pivots, restructuring, and retention programs.',
+				],
+			},
+			baseExperience[3],
+			baseExperience[4],
+			baseExperience[5],
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+};
+
+export const atsVariants = [
+	{ slug: 'technical-marketing-lead', label: 'Technical Marketing Lead' },
+	{ slug: 'growth-marketing-manager', label: 'Growth Marketing Manager' },
+	{ slug: 'marketing-operations-manager', label: 'Marketing Operations Manager' },
+	{ slug: 'strategic-account-manager', label: 'Strategic Account Manager' },
+	{ slug: 'marketing-manager', label: 'Marketing Manager' },
+	{ slug: 'head-of-marketing', label: 'Head of Marketing / Head of Growth' },
+];

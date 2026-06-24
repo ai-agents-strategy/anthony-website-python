@@ -1,0 +1,139 @@
+---
+import { atsResumes, atsVariants } from '../../../data/resumeAts';
+
+export function getStaticPaths() {
+  return atsVariants.map((v) => ({ params: { slug: v.slug } }));
+}
+
+const { slug } = Astro.params;
+const resume = atsResumes[slug];
+
+if (!resume) {
+  throw new Error(`Unknown ATS resume variant: ${slug}`);
+}
+
+const title = `${resume.name} — ${resume.targetTitle} (ATS Resume)`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+        line-height: 1.5;
+        color: #1a1a1a;
+        background: #fff;
+      }
+      h1 { font-size: 1.6rem; margin: 0 0 0.2rem; }
+      h2 { font-size: 1.1rem; margin: 1.4rem 0 0.5rem; border-bottom: 1px solid #ddd; padding-bottom: 0.2rem; }
+      h3 { font-size: 1rem; margin: 1rem 0 0.1rem; }
+      .target-title { font-size: 1.05rem; color: #444; margin: 0 0 0.5rem; }
+      .contact { color: #555; font-size: 0.9rem; margin: 0 0 1rem; }
+      .contact a { color: #555; }
+      .summary { margin-bottom: 1rem; }
+      .section { margin-bottom: 1.2rem; }
+      .job-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.2rem; }
+      .company { font-weight: 700; }
+      .title { color: #444; margin-bottom: 0.3rem; }
+      .dates { font-size: 0.85rem; color: #666; white-space: nowrap; }
+      ul { margin: 0.3rem 0 0.8rem; padding-left: 1.2rem; }
+      li { margin-bottom: 0.25rem; }
+      .skills { line-height: 1.7; }
+      .variant-nav { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.85rem; }
+      .variant-nav a { margin-right: 0.8rem; color: #2f855a; }
+      @media print {
+        body { padding: 0; }
+        .variant-nav { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <h1>{resume.name}</h1>
+    <p class="target-title">{resume.targetTitle}</p>
+    <p class="contact">
+      {resume.location} · <a href={`mailto:${resume.email}`}>{resume.email}</a> · <a href={resume.linkedin}>LinkedIn</a>
+    </p>
+
+    <!-- Summary -->
+    <section class="section">
+      <h2>Professional Summary</h2>
+      <p class="summary">{resume.summary}</p>
+    </section>
+
+    <!-- Core Competencies -->
+    <section class="section">
+      <h2>Core Competencies</h2>
+      <p class="skills">{resume.coreCompetencies.join(' · ')}</p>
+    </section>
+
+    <!-- Experience -->
+    <section class="section">
+      <h2>Professional Experience</h2>
+      {resume.experience.map((job) => (
+        <div class="job">
+          <div class="job-header">
+            <span class="company">{job.company}{job.location ? ` — ${job.location}` : ''}</span>
+            <span class="dates">{job.start} – {job.end}</span>
+          </div>
+          <p class="title">{job.title}</p>
+          <ul>
+            {job.bullets.map((b) => (
+              <li>{b}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+      <h2>Education</h2>
+      {resume.education.map((edu) => (
+        <div class="job">
+          <div class="job-header">
+            <span class="company">{edu.school}{edu.location ? ` — ${edu.location}` : ''}</span>
+            <span class="dates">{edu.start} – {edu.end}</span>
+          </div>
+          <p class="title">{edu.degree}</p>
+        </div>
+      ))}
+    </section>
+
+    <!-- Certifications -->
+    <section class="section">
+      <h2>Certifications</h2>
+      <ul>
+        {resume.certifications.map((c) => <li>{c}</li>)}
+      </ul>
+    </section>
+
+    <!-- Languages -->
+    <section class="section">
+      <h2>Languages</h2>
+      <ul>
+        {resume.languages.map((l) => <li>{l}</li>)}
+      </ul>
+    </section>
+
+    <nav class="variant-nav" aria-label="Other ATS resume versions">
+      <strong>Other versions:</strong>
+      {atsVariants
+        .filter((v) => v.slug !== slug)
+        .map((v, i, arr) => (
+          <>
+            <a href={`/resume/ats/${v.slug}`}>{v.label}</a>
+            {i < arr.length - 1 && ' '}
+          </>
+        ))}
+    </nav>
+  </body>
+</html>

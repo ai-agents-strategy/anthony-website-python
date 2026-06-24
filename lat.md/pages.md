@@ -51,6 +51,20 @@ Both variants reuse `src/components/ResumeLayout.astro` and pull from role-speci
 
 Resume data includes full work history, education, certifications, languages, and skills. Work history is condensed per role variant to emphasize relevant experience.
 
+### ATS-friendly resumes
+
+- `/resume/ats` — hub listing all ATS-optimized versions.
+- `/resume/ats/technical-marketing-lead`
+- `/resume/ats/growth-marketing-manager`
+- `/resume/ats/marketing-operations-manager`
+- `/resume/ats/strategic-account-manager`
+- `/resume/ats/marketing-manager`
+- `/resume/ats/head-of-marketing`
+
+ATS variants use role-specific job titles that reflect the actual scope of entrepreneurial/agency work (e.g., "Director of Marketing", "AI Product Lead", "Digital Marketing Manager") while remaining factually accurate. Pages are plain HTML with standard sections, no tables/images/icons, optimized for copy-paste into ATS forms.
+
+Data lives in `src/data/resumeAts.ts`; layout in `src/pages/resume/ats/[slug].astro` and the hub in `src/pages/resume/ats/index.astro`.
+
 ## /rss.xml
 
 `src/pages/rss.xml.js` — RSS feed of all non-draft posts. Uses `@astrojs/rss`. Items link to `/writing/[slug]/`.

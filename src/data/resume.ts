@@ -9,7 +9,7 @@ export const resume = {
 
 My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL marketing (EmpatKali), and running my own agency and product studio. That mix is why I don't just run campaigns — I build the infrastructure behind them: Meta Marketing API, Conversion API, CRM pipelines, automated reporting, WhatsApp commerce, and AI-powered customer engagement.
 
-Currently building ChatAgent.so, a WhatsApp commerce platform that helps businesses increase conversion and repeat orders through AI agents. Indonesia-based, working with global teams.`,
+Currently building ChatAgent.so, a WhatsApp commerce platform that helps businesses increase conversion and repeat orders. Indonesia-based, working with global teams.`,
 
 	work: [
 		{
@@ -185,29 +185,32 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 export const marketingManagerResume = {
 	...resume,
 	title: 'Marketing Manager',
-	subtitle: 'Full-funnel execution across paid media, CRM, automation, and revenue attribution',
+	subtitle: 'Revenue-focused marketing execution across paid, organic, CRM, and automation',
 	summary: `I run marketing operations that connect campaigns to revenue. My background spans B2B sales, paid media, CRM workflows, marketing automation, and AI commerce — so I don't just launch campaigns, I build the systems that measure and improve them.
 
 I reduce manual work and replace it with repeatable systems: automated reporting, attribution pipelines, CRM workflows, and WhatsApp commerce automation. I work well with lean teams that need someone who can execute today and build infrastructure for tomorrow.
 
-Currently building ChatAgent.so while advising teams on Meta advertising, Conversion API, and customer retention systems.`,
+Currently focused on Meta advertising, Conversion API, automated reporting, and customer retention systems for Indonesian and global teams.`,
 
 	work: [
 		{
 			...resume.work[0],
+			title: 'AI Product Lead',
 			achievements: [
-				'Building WhatsApp commerce platform that increases repeat orders through automated follow-ups and customer segmentation.',
-				'Designing product knowledge and customer intent systems to improve conversion inside chat.',
-				'Building analytics infrastructure for retention, repeat orders, and lifecycle marketing.',
+				'Built ChatAgent.so — WhatsApp commerce platform that increases repeat orders through automated follow-ups and customer segmentation.',
+				'Built Meta Advertising Analysis Copilot for budget optimization and attribution gap detection across ad accounts.',
+				'Maintain Meta Marketing API and Conversion API (CAPI) integrations for real-time event tracking.',
+				'Automated SEO/GEO content workflows and marketing reporting with Python-based tooling.',
 			],
-			skills: ['WhatsApp Commerce', 'AI Product', 'Customer Intent', 'Retention', 'Lifecycle Marketing'],
+			skills: ['Meta Marketing API', 'CAPI', 'Attribution Modeling', 'WhatsApp API', 'Python', 'Automated Reporting', 'SEO/GEO'],
 		},
 		{
 			...resume.work[1],
+			title: 'Director of Marketing',
 			achievements: [
-				'Delivered integrated marketing campaigns for early-seed to Series B startups.',
-				'Built proprietary CRM and marketing automation systems for B2B clients.',
-				'Managed client delivery, project execution, and team training end-to-end.',
+				'Ran end-to-end marketing operations for a B2B agency serving early-seed to Series B startups.',
+				'Built proprietary CRM and marketing automation systems for client lead management.',
+				'Managed integrated campaigns, client delivery, and team training across accounts.',
 			],
 			skills: ['B2B Marketing', 'CRM', 'Marketing Automation', 'Client Delivery'],
 		},
@@ -230,6 +233,7 @@ Currently building ChatAgent.so while advising teams on Meta advertising, Conver
 		},
 		{
 			...resume.work[5],
+			title: 'Digital Marketing Manager',
 			achievements: [
 				'Revamped usetada.com and rebuilt the B2B lead generation funnel.',
 				'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
@@ -263,16 +267,16 @@ Currently building ChatAgent.so, an AI commerce platform, while advising scaling
 	work: [
 		{
 			...resume.work[0],
-			title: 'Founder & AI Product Engineer',
+			title: 'Founder & Head of Product Marketing',
 			achievements: [
 				'Founded and shipped ChatAgent.so — AI commerce platform that increases repeat orders and customer lifetime value.',
 				'Built product, engineering, and analytics systems for WhatsApp storefronts and lifecycle marketing.',
 			],
-			skills: ['Product Strategy', 'AI Commerce', 'Retention Systems', 'Lifecycle Marketing'],
+			skills: ['Product Strategy', 'Marketing Data Infrastructure', 'Attribution Modeling', 'Meta Marketing API', 'CAPI', 'WhatsApp API', 'Python'],
 		},
 		{
 			...resume.work[1],
-			title: 'Co-Founder & Director',
+			title: 'Co-Founder & Director of Marketing',
 			achievements: [
 				'Ran full business operations, P&L, and client delivery for a marketing and technology agency.',
 				'Built proprietary CRM and automation products for B2B clients.',
@@ -300,7 +304,7 @@ Currently building ChatAgent.so, an AI commerce platform, while advising scaling
 		},
 		{
 			...resume.work[5],
-			title: 'Digital Marketing Specialist',
+			title: 'Digital Marketing Manager',
 			achievements: [
 				'Rebuilt B2B lead generation funnel and website for a customer retention platform.',
 				'Achieved 144% ROI on paid media across Google, LinkedIn, Facebook, and Quora.',
