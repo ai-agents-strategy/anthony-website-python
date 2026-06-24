@@ -34,15 +34,7 @@ Sections:
 
 `src/pages/contact.astro` — three contact cards: email, GitHub, LinkedIn. No form — direct links for v1.
 
-## /case-studies
-
-`src/pages/case-studies/index.astro` — placeholder. Describes format, points to writing section. Phase 2 work.
-
-## /resume
-
-`src/pages/resume.astro` — single-page CV. Sections: header, About, Work Experience, Education, Skills. Data in `src/data/resume.ts` — edit there to update content. Print-friendly with Ctrl+P bar. Nav link in site header.
-
-### ATS Directory
+## /ats
 
 `/ats` is a directory hub that lists companies, clients, and industry verticals connected to Anthony's work. Each card links to a detail page (`/ats/:slug`). Currently a navigation index; detail pages can be added later.
 
@@ -55,20 +47,23 @@ Entities listed:
 
 Data lives inline in `src/pages/ats.astro`.
 
----
+## /case-studies
+
+`src/pages/case-studies/index.astro` — placeholder. Describes format, points to writing section. Phase 2 work.
 
 ## /resume
 
-`src/pages/resume.astro` — single-page CV. Sections: header, About, Work Experience, Education, Skills. Data in `src/data/resume.ts` — edit there to update content. Print-friendly with Ctrl + P. Now uses a reusable `ResumeLayout.astro` component that supports role-specific variants.
+Single-page CV plus role-specific and ATS-optimized variants. Data in `src/data/resume.ts` and `src/data/resumeAts.ts`. Print-friendly.
 
-### Role-specific resume variants
+### Visual resumes
 
-- `/resume/marketing-manager` — execution-focused: campaigns, attribution, automation, CRM.
-- `/resume/head-of-marketing` — leadership-focused: revenue systems, team management, P&L.
+- `/resume` — Technical Marketing Lead
+- `/resume/marketing-manager` — execution-focused
+- `/resume/head-of-marketing` — leadership-focused
 
 ### ATS-friendly resumes
 
-- `/resume/ats` — hub listing all ATS-optimized versions.
+- `/resume/ats` — hub listing all ATS-optimized versions
 - `/resume/ats/technical-marketing-lead`
 - `/resume/ats/growth-marketing-manager`
 - `/resume/ats/marketing-operations-manager`
@@ -76,9 +71,7 @@ Data lives inline in `src/pages/ats.astro`.
 - `/resume/ats/marketing-manager`
 - `/resume/ats/head-of-marketing`
 
-ATS variants use role-specific job titles that remain factually accurate. Pages are plain HTML with standard sections, optimized for ATS forms. Each page includes a Download PDF button.
-
-Data lives in `src/data/resumeAts.ts`; layout in `src/pages/resume/ats/[slug].astro` and the hub in `src/pages/resume/ats/index.astro`.
+ATS pages are plain HTML, standard sections, no tables/images/icons. Each includes a Download PDF button.
 
 ## /rss.xml
 
