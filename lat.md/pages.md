@@ -57,11 +57,15 @@ Single-page CV plus role-specific and ATS-optimized variants. Data in `src/data/
 
 ### Visual resumes
 
+Human-facing resume pages with clean layout and a Download PDF button.
+
 - `/resume` — Technical Marketing Lead
 - `/resume/marketing-manager` — execution-focused
 - `/resume/head-of-marketing` — leadership-focused
 
 ### ATS-friendly resumes
+
+Parser-friendly plain HTML pages for copy-paste into job applications.
 
 - `/resume/ats` — hub listing all ATS-optimized versions
 - `/resume/ats/technical-marketing-lead`
