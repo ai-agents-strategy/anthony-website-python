@@ -1,144 +1,320 @@
 export const resume = {
 	name: 'Anthony Christmantoro',
 	title: 'Technical Marketing Lead',
-	subtitle: 'Marketing automation that scales revenue for lean teams',
-	location: 'Indonesia',
-	locationLink: 'https://www.google.com/maps/place/Indonesia',
-	about: 'Meta Technology Partner helping founders scale revenue through marketing automation, revenue attribution, and AI-powered commerce. Background in B2B sales and digital marketing turned into Python-powered execution.',
-	summary: `I help founders and lean teams build marketing systems that scale revenue without expanding headcount.
+	subtitle: 'Marketing systems, attribution, and AI-powered commerce for revenue growth',
+	location: 'Jakarta, Indonesia',
+	locationLink: 'https://www.google.com/maps/place/Jakarta,+Indonesia',
+	about: 'Marketing operator turned product builder. 10+ years across B2B sales, digital marketing, growth platforms, and AI commerce. I build systems that connect campaigns to revenue, reduce manual work, and increase repeat orders.',
+	summary: `I help teams scale revenue without scaling headcount by building marketing systems that automate repetitive work and surface the data that actually drives decisions.
 
-Most teams are stuck between two bad options: hire a full marketing department they can't afford, or stay dependent on agencies and spreadsheets. I build the third option — automated marketing systems that replace repetitive work, connect fragmented data, and make budget decisions faster.
+My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL marketing (EmpatKali), and running my own agency and product studio. That mix is why I don't just run campaigns — I build the infrastructure behind them: Meta Marketing API, Conversion API, CRM pipelines, automated reporting, WhatsApp commerce, and AI-powered customer engagement.
 
-Current focus: Meta advertising attribution, WhatsApp commerce automation, automated marketing reporting, and SEO/GEO strategy tools. Indonesia-based, working with global teams.
+Currently building ChatAgent.so, a WhatsApp commerce platform that helps businesses increase conversion and repeat orders through AI agents. Indonesia-based, working with global teams.`,
 
-Previously ran B2B sales and digital marketing operations across Indonesian accounts, managing pipeline and revenue attribution. The frustration of manual reporting and broken attribution drove the shift to building systems instead of buying tools.`,
 	work: [
 		{
-			company: 'Independent / Product Builder',
-			link: 'https://anthony.id',
-			title: 'Technical Marketing Lead',
-			start: '2024',
+			company: 'ChatAgent',
+			link: 'https://chatagent.so',
+			title: 'Founder & AI Product Engineer',
+			start: 'Jun 2025',
 			end: null,
-			description: 'Building marketing technology products and advising scaling teams on data infrastructure, attribution, and automation.',
+			description: 'Building a WhatsApp commerce platform that turns conversational traffic into repeat revenue.',
 			achievements: [
-				'Built and shipped ChatAgent.so — WhatsApp AI commerce platform increasing repeat orders through automated follow-ups and relationship commerce.',
-				'Developed WhyRank — SEO/GEO strategist platform for content optimization and search intelligence.',
-				'Built Meta Advertising Analysis Copilot — automated attribution gap detection and budget optimization across multiple ad accounts.',
-				'Maintain direct Meta Marketing API integrations and Conversion API (CAPI) pipelines for real-time event tracking and deduplication.',
+				'Shipped AI agents that handle product discovery, Q&A, ordering, and reordering inside WhatsApp.',
+				'Built product knowledge and intent systems using catalogs, FAQs, and customer behavior signals.',
+				'Developed analytics infrastructure for retention, repeat orders, and lifecycle marketing.',
+				'Designed backend services connecting WhatsApp, storefronts, customer data, and automation workflows.',
 			],
-			skills: ['Meta Marketing API', 'CAPI', 'Attribution Modeling', 'Python', 'WhatsApp API', 'SEO/GEO', 'FastAPI', 'PostgreSQL'],
+			skills: ['AI Product', 'WhatsApp API', 'Customer Intent Systems', 'Retention', 'Commerce Automation'],
 		},
 		{
-			company: 'B2B Sales & Digital Marketing',
+			company: 'Pipeline',
+			link: '',
+			title: 'Co-Founder & Director',
+			start: 'Sep 2021',
+			end: null,
+			description: 'Ran full business operations for a marketing and technology agency serving early-seed to Series B startups.',
+			achievements: [
+				'Managed client delivery, project management, hiring, and team training end-to-end.',
+				'Developed proprietary CRM and marketing automation systems for B2B clients.',
+				'Led integrated campaigns for Griya Bukit Intan, Kota-Kota, Nantiaja, COHIVE, and Peakflo.',
+				'Navigated tech-winter crisis response including pivots and team restructuring.',
+				'Handled P&L, business development, client retention, and financial management.',
+			],
+			skills: ['Agency Operations', 'B2B Marketing', 'CRM Development', 'P&L', 'Client Retention'],
+		},
+		{
+			company: 'Solopreneurs AI',
+			link: '',
+			title: 'Co-Founder',
+			start: 'Nov 2022',
+			end: 'Feb 2024',
+			description: 'Built foundational AI systems for automated content creation and solopreneur client acquisition.',
+			achievements: [
+				'Led initial platform development and UX architecture for AI-powered content and branding tools.',
+				'Built an early community of solopreneurs and established feedback loops for product iteration.',
+			],
+			skills: ['AI Content Systems', 'UX Architecture', 'Community Building', 'Product Iteration'],
+		},
+		{
+			company: 'EmpatKali',
+			link: '',
+			title: 'Head of Marketing',
+			start: 'Mar 2021',
+			end: 'Sep 2021',
+			description: 'Led marketing for an Indonesian BNPL platform (part of Afterpay Group) focused on financial wellness.',
+			achievements: [
+				'Redesigned marketing funnel strategy using AAARRR Pirate Metrics across awareness, acquisition, activation, retention, referral, and revenue.',
+				'Collaborated with Finance on sales forecasts and marketing investment planning.',
+				'Led co-marketing with e-commerce merchants and implemented App Store Optimization (ASO).',
+				'Built marketing automation, analytics integration, and content strategies for qualified leads.',
+			],
+			skills: ['BNPL Marketing', 'AAARRR Funnel', 'ASO', 'Co-marketing', 'Marketing Automation'],
+		},
+		{
+			company: 'Insider',
+			link: 'https://useinsider.com',
+			title: 'Strategic Account Manager',
+			start: 'May 2020',
+			end: 'Mar 2021',
+			description: 'Advised enterprise and growth clients on mobile/web personalization, email, push, and retention strategies.',
+			achievements: [
+				'Drove MOFU and BOFU strategies across acquisition, activation, revenue, and retention (AARR framework).',
+				'Improved CTR, conversion rate, AOV, and lead volume for clients across Southeast Asia.',
+				'Worked with brands using Insider’s AI-driven predictive segmentation and journey orchestration.',
+			],
+			skills: ['Growth Management Platform', 'Personalization', 'Retention', 'AARR Framework', 'Account Strategy'],
+		},
+		{
+			company: 'TADA',
+			link: 'https://usetada.com',
+			title: 'Digital Marketing Specialist',
+			start: 'Sep 2018',
+			end: 'May 2020',
+			description: 'Ran B2B lead generation and digital demand generation for a customer retention platform.',
+			achievements: [
+				'Revamped usetada.com and rebuilt the B2B lead generation funnel.',
+				'Achieved 144% ROI on B2B lead generation campaigns across Google, LinkedIn, Facebook, and Quora.',
+				'Built data visualization reporting systems and improved ROAS/ROI visibility.',
+				'Managed email marketing automation, landing pages, and performance optimization.',
+			],
+			skills: ['B2B Lead Gen', 'Paid Media', 'ROAS/ROI', 'Email Automation', 'Landing Pages'],
+		},
+		{
+			company: 'Nipindo Group',
+			link: '',
+			title: 'Head of Digital Marketing',
+			start: 'Oct 2016',
+			end: 'Sep 2018',
+			description: 'Led digital marketing for hospitality and property businesses in Greater Jakarta.',
+			achievements: [
+				'Launched and established a new restaurant brand from zero.',
+				'Achieved sales targets for 17 consecutive months through digital-first strategy.',
+				'Managed Google Ads, Facebook/Instagram Ads, SEM, SEO, and promotional video production.',
+			],
+			skills: ['Digital Strategy', 'SEM', 'SEO', 'Paid Social', 'Brand Launch'],
+		},
+		{
+			company: 'PT Media Bernas Jogja',
+			link: '',
+			title: 'Marketing Specialist',
+			start: 'Sep 2015',
+			end: 'Aug 2016',
+			description: 'Created omni-channel marketing strategies across paid, owned, and earned media.',
+			achievements: [
+				'Built "Kamis Menulis", an educational writing community on Facebook and blogs.',
+			],
+			skills: ['Community Building', 'Content Marketing', 'Omni-channel Strategy'],
+		},
+		{
+			company: 'Pelatih Indonesia',
+			link: '',
+			title: 'Junior Marketing Coach',
+			start: 'Jun 2014',
+			end: 'Aug 2015',
+			description: 'Coached entrepreneurs across six Indonesian provinces in marketing strategy, sponsored by Bank Indonesia.',
+			achievements: [
+				'Delivered training programs in West Sumatra, South Sumatra, West Java, Central Java, Yogyakarta, and East Nusa Tenggara.',
+				'Received testimonials from participants who grew their businesses after applying taught strategies.',
+			],
+			skills: ['Training', 'Coaching', 'Entrepreneurship', 'Marketing Strategy'],
+		},
+		{
+			company: 'Cika Energi Utama',
 			link: '',
 			title: 'Sales & Marketing Specialist',
-			start: '2019',
-			end: '2024',
-			description: 'Ran end-to-end digital marketing campaigns and B2B sales operations across Indonesian accounts.',
+			start: 'Jun 2013',
+			end: 'Jun 2014',
+			description: 'Acquired leads through offline marketing and canvassing, and led a full company rebrand.',
 			achievements: [
-				'Managed campaigns across paid and organic channels with full responsibility for pipeline and revenue attribution.',
-				'Built and maintained CRM pipelines; reported on funnel metrics and revenue to leadership weekly.',
-				'Identified reporting bottleneck and automated weekly reporting with Python — reduced from 3 hours to 90 seconds.',
-				'Developed deep understanding of attribution challenges in Indonesian market — fragmented tracking, manual reporting culture.',
+				'Redesigned and implemented a new company logo and branding system.',
+				'Built relationships with existing clients and developed market expansion strategies.',
 			],
-			skills: ['B2B Sales', 'Digital Marketing', 'CRM', 'Campaign Management', 'Revenue Attribution', 'Python'],
+			skills: ['B2B Sales', 'Offline Marketing', 'Branding', 'Market Expansion'],
 		},
 	],
+
 	education: [
 		{
-			school: 'University (Indonesia)',
-			degree: "Bachelor's degree",
-			start: '2015',
-			end: '2019',
+			school: 'Universitas Komputer Indonesia (UNIKOM)',
+			degree: 'Bachelor of Arts (BA), Design and Visual Communications',
+			start: '2009',
+			end: '2013',
 		},
 	],
+
+	certifications: [
+		'Project Management — Google Professional Certificates',
+	],
+
+	languages: [
+		'Indonesian — Native / Bilingual',
+		'English — Professional Working',
+	],
+
 	skills: [
-		'Technical Marketing Lead', 'Meta Technology Partner', 'Marketing Data Infrastructure',
-		'Attribution Modeling', 'Conversion API', 'Meta Marketing API', 'Automated Reporting',
-		'Python', 'pandas', 'Streamlit', 'FastAPI', 'GA4', 'Meta Pixel',
-		'Campaign Analytics', 'Marketing Mix Modeling', 'B2B Sales',
-		'WhatsApp Business API', 'SEO/GEO Strategy', 'Astro', 'Tailwind CSS',
+		'Technical Marketing', 'Meta Technology Partner', 'Marketing Automation',
+		'Revenue Attribution', 'Conversion API', 'Meta Marketing API', 'Google Ads',
+		'B2B Lead Generation', 'CRM Pipeline', 'WhatsApp Commerce', 'AI Product',
+		'Python', 'Automated Reporting', 'SEO/GEO', 'AARR / AAARRR Framework',
+		'App Store Optimization', 'Co-marketing', 'P&L Management', 'Team Leadership',
 	],
 };
 
+// Marketing Manager variant: execution-focused, recent roles emphasized.
 export const marketingManagerResume = {
 	...resume,
 	title: 'Marketing Manager',
-	subtitle: 'Revenue-focused marketing execution across paid, organic, CRM, and automation',
-	summary: `I run marketing operations that connect campaigns to revenue. My background spans B2B sales, digital marketing execution, and marketing automation — so I don't just launch campaigns, I build the systems that measure and improve them.
+	subtitle: 'Full-funnel execution across paid media, CRM, automation, and revenue attribution',
+	summary: `I run marketing operations that connect campaigns to revenue. My background spans B2B sales, paid media, CRM workflows, marketing automation, and AI commerce — so I don't just launch campaigns, I build the systems that measure and improve them.
 
-At my core, I reduce manual work and replace it with repeatable systems: automated reporting, attribution pipelines, CRM workflows, and WhatsApp commerce automation. I work well with lean teams that need someone who can execute today and build infrastructure for tomorrow.
+I reduce manual work and replace it with repeatable systems: automated reporting, attribution pipelines, CRM workflows, and WhatsApp commerce automation. I work well with lean teams that need someone who can execute today and build infrastructure for tomorrow.
 
-Currently focused on Meta advertising, Conversion API, automated reporting, and customer retention systems for Indonesian and global teams.`,
+Currently building ChatAgent.so while advising teams on Meta advertising, Conversion API, and customer retention systems.`,
+
 	work: [
 		{
 			...resume.work[0],
-			title: 'Technical Marketing Lead',
 			achievements: [
-				'Built ChatAgent.so — WhatsApp commerce platform that increases repeat orders through automated follow-ups and customer segmentation.',
-				'Built Meta Advertising Analysis Copilot for budget optimization and attribution gap detection across ad accounts.',
-				'Maintain Meta Marketing API and Conversion API (CAPI) integrations for real-time event tracking.',
-				'Automated SEO/GEO content workflows and marketing reporting with Python-based tooling.',
+				'Building WhatsApp commerce platform that increases repeat orders through automated follow-ups and customer segmentation.',
+				'Designing product knowledge and customer intent systems to improve conversion inside chat.',
+				'Building analytics infrastructure for retention, repeat orders, and lifecycle marketing.',
 			],
-			skills: ['Meta Marketing API', 'CAPI', 'Attribution Modeling', 'WhatsApp API', 'Python', 'Automated Reporting', 'SEO/GEO'],
+			skills: ['WhatsApp Commerce', 'AI Product', 'Customer Intent', 'Retention', 'Lifecycle Marketing'],
 		},
 		{
 			...resume.work[1],
 			achievements: [
-				'Ran campaigns across paid and organic channels with ownership of pipeline and revenue attribution.',
-				'Built CRM pipelines and weekly funnel reports for leadership decisions.',
-				'Automated weekly reporting with Python, cutting 3 hours of manual work down to 90 seconds.',
-				'Worked across Indonesian B2B accounts, bridging sales and marketing around revenue outcomes.',
+				'Delivered integrated marketing campaigns for early-seed to Series B startups.',
+				'Built proprietary CRM and marketing automation systems for B2B clients.',
+				'Managed client delivery, project execution, and team training end-to-end.',
 			],
-			skills: ['B2B Sales', 'Campaign Management', 'CRM', 'Revenue Attribution', 'Digital Marketing', 'Python'],
+			skills: ['B2B Marketing', 'CRM', 'Marketing Automation', 'Client Delivery'],
 		},
+		{
+			...resume.work[3],
+			achievements: [
+				'Redesigned marketing funnel using AAARRR Pirate Metrics framework.',
+				'Led merchant co-marketing and implemented App Store Optimization.',
+				'Built marketing automation and analytics integration for lead qualification.',
+			],
+			skills: ['Funnel Strategy', 'ASO', 'Co-marketing', 'Marketing Automation'],
+		},
+		{
+			...resume.work[4],
+			achievements: [
+				'Drove MOFU/BOFU strategies across acquisition, activation, revenue, and retention.',
+				'Improved CTR, conversion rate, AOV, and lead volume for Southeast Asia clients.',
+			],
+			skills: ['Personalization', 'Retention', 'AARR Framework', 'Account Strategy'],
+		},
+		{
+			...resume.work[5],
+			achievements: [
+				'Revamped usetada.com and rebuilt the B2B lead generation funnel.',
+				'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+				'Built data visualization reporting and improved ROAS/ROI visibility.',
+			],
+			skills: ['B2B Lead Gen', 'Paid Media', 'ROAS/ROI', 'Email Automation'],
+		},
+		resume.work[6],
+		resume.work[8],
 	],
+
 	skills: [
-		'Meta Advertising', 'Conversion API', 'Meta Marketing API', 'Campaign Execution',
-		'CRM Pipeline Management', 'Revenue Attribution', 'Marketing Automation',
-		'Python', 'Automated Reporting', 'WhatsApp Business API', 'GA4', 'Meta Pixel',
-		'B2B Sales', 'SEO/GEO', 'Content Operations', 'Astro', 'Tailwind CSS',
+		'Meta Advertising', 'Google Ads', 'Conversion API', 'Meta Marketing API',
+		'B2B Lead Generation', 'CRM Pipeline', 'Marketing Automation', 'Revenue Attribution',
+		'WhatsApp Commerce', 'Automated Reporting', 'SEO/GEO', 'AARR / AAARRR Framework',
+		'Paid Social', 'Email Marketing', 'Landing Pages', 'Account Management',
 	],
 };
 
+// Head of Marketing variant: leadership and systems-focused.
 export const headOfMarketingResume = {
 	...resume,
 	title: 'Head of Marketing / Head of Growth',
-	subtitle: 'Revenue systems, attribution infrastructure, and lean-team marketing leadership',
+	subtitle: 'Revenue systems, marketing leadership, and lean-team growth infrastructure',
 	summary: `I lead marketing as a revenue function — not a creative cost center. My approach combines strategy, systems, and execution: I build the data infrastructure that makes budget decisions obvious, the automation that reduces headcount dependency, and the workflows that turn one-time buyers into repeat revenue.
 
-I have shipped products (ChatAgent.so, WhyRank, Meta Ad Copilot), managed B2B sales pipelines, and run multi-channel campaigns. That mix lets me lead marketers, align with sales, and hold the line on what actually drives revenue.
+Over 10 years I have shipped products, managed agencies, led marketing for a BNPL platform, advised enterprise clients on growth platforms, and run multi-channel demand generation. That mix lets me lead marketers, align with sales, and hold the line on what actually drives revenue.
 
-Indonesia-based, experienced working with global teams. Current focus: performance attribution, WhatsApp commerce, and repeatable growth systems.`,
+Currently building ChatAgent.so, an AI commerce platform, while advising scaling teams on attribution and automation. Indonesia-based, experienced with global teams.`,
+
 	work: [
 		{
 			...resume.work[0],
-			title: 'Technical Marketing Lead / Founder',
+			title: 'Founder & AI Product Engineer',
 			achievements: [
-				'Founded and shipped ChatAgent.so — AI commerce platform that increases repeat orders and customer lifetime value through WhatsApp automation.',
-				'Built WhyRank and Meta Advertising Analysis Copilot — data products for SEO/GEO strategy and paid media attribution.',
-				'Own direct Meta Marketing API and Conversion API integrations for real-time measurement infrastructure.',
-				'Advise scaling teams on marketing data architecture, attribution modeling, and automation strategy.',
+				'Founded and shipped ChatAgent.so — AI commerce platform that increases repeat orders and customer lifetime value.',
+				'Built product, engineering, and analytics systems for WhatsApp storefronts and lifecycle marketing.',
 			],
-			skills: ['Product Strategy', 'Marketing Data Infrastructure', 'Attribution Modeling', 'Meta Marketing API', 'CAPI', 'WhatsApp API', 'Python'],
+			skills: ['Product Strategy', 'AI Commerce', 'Retention Systems', 'Lifecycle Marketing'],
 		},
 		{
 			...resume.work[1],
-			title: 'Sales & Marketing Lead',
+			title: 'Co-Founder & Director',
 			achievements: [
-				'Led digital marketing and B2B sales operations with direct pipeline and revenue accountability.',
-				'Built reporting discipline and CRM pipeline rigor across Indonesian accounts.',
-				'Automated manual reporting processes, saving hours per week and improving decision speed.',
-				'Developed the attribution and automation expertise that now drives product work.',
+				'Ran full business operations, P&L, and client delivery for a marketing and technology agency.',
+				'Built proprietary CRM and automation products for B2B clients.',
+				'Led teams through tech-winter pivots and restructuring.',
 			],
-			skills: ['B2B Sales Leadership', 'Pipeline Management', 'Revenue Attribution', 'Digital Marketing', 'CRM', 'Automation'],
+			skills: ['Agency Leadership', 'P&L', 'Product Development', 'Team Management'],
 		},
+		{
+			...resume.work[3],
+			title: 'Head of Marketing',
+			achievements: [
+				'Led full-funnel strategy for an Indonesian BNPL platform using AAARRR framework.',
+				'Built marketing automation, analytics, and merchant co-marketing programs.',
+			],
+			skills: ['Marketing Leadership', 'Funnel Strategy', 'Automation', 'Analytics'],
+		},
+		{
+			...resume.work[4],
+			title: 'Strategic Account Manager',
+			achievements: [
+				'Advised enterprise and growth clients on personalization, retention, and revenue optimization.',
+				'Improved core metrics including CTR, conversion, AOV, and lead volume.',
+			],
+			skills: ['Growth Strategy', 'Personalization', 'Retention', 'Client Advisory'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Rebuilt B2B lead generation funnel and website for a customer retention platform.',
+				'Achieved 144% ROI on paid media across Google, LinkedIn, Facebook, and Quora.',
+			],
+			skills: ['Demand Generation', 'Paid Media', 'ROAS/ROI', 'Funnel Optimization'],
+		},
+		resume.work[6],
+		resume.work[8],
 	],
+
 	skills: [
-		'Head of Marketing', 'Head of Growth', 'Marketing Strategy',
-		'Revenue Attribution', 'Marketing Mix Modeling', 'Marketing Data Infrastructure',
-		'Meta Marketing API', 'Conversion API', 'WhatsApp Business API',
-		'Automation & Systems', 'Python', 'Team Leadership', 'Cross-functional Execution',
-		'B2B Sales', 'SEO/GEO Strategy', 'Product Thinking', 'Astro', 'Tailwind CSS',
+		'Head of Marketing', 'Head of Growth', 'Marketing Strategy', 'Revenue Attribution',
+		'Marketing Automation', 'Team Leadership', 'P&L Management', 'Product Thinking',
+		'Meta Marketing API', 'Conversion API', 'WhatsApp Commerce', 'AI Product',
+		'CRM Pipeline', 'B2B Lead Generation', 'AARR / AAARRR Framework', 'Cross-functional Execution',
 	],
 };

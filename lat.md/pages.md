@@ -42,6 +42,15 @@ Sections:
 
 `src/pages/resume.astro` — single-page CV. Sections: header, About, Work Experience, Education, Skills. Data in `src/data/resume.ts` — edit there to update content. Print-friendly with Ctrl+P bar. Nav link in site header.
 
+### Role-specific resume variants
+
+- `/resume/marketing-manager` — execution-focused: campaigns, attribution, automation, CRM.
+- `/resume/head-of-marketing` — leadership-focused: revenue systems, team alignment, product thinking.
+
+Both variants reuse `src/components/ResumeLayout.astro` and pull from role-specific exports in `src/data/resume.ts` (`marketingManagerResume`, `headOfMarketingResume`). A variant picker on each page links between versions; it is hidden when printing.
+
+Resume data includes full work history, education, certifications, languages, and skills. Work history is condensed per role variant to emphasize relevant experience.
+
 ## /rss.xml
 
 `src/pages/rss.xml.js` — RSS feed of all non-draft posts. Uses `@astrojs/rss`. Items link to `/writing/[slug]/`.
