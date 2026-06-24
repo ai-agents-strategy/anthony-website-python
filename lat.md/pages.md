@@ -61,7 +61,7 @@ Resume data includes full work history, education, certifications, languages, an
 - `/resume/ats/marketing-manager`
 - `/resume/ats/head-of-marketing`
 
-ATS variants use role-specific job titles that reflect the actual scope of entrepreneurial/agency work (e.g., "Director of Marketing", "AI Product Lead", "Digital Marketing Manager") while remaining factually accurate. Pages are plain HTML with standard sections, no tables/images/icons, optimized for copy-paste into ATS forms.
+ATS variants use role-specific job titles that reflect the actual scope of entrepreneurial/agency work while remaining factually accurate. Pages are plain HTML with standard sections, no tables/images/icons, optimized for copy-paste into ATS forms.
 
 Data lives in `src/data/resumeAts.ts`; layout in `src/pages/resume/ats/[slug].astro` and the hub in `src/pages/resume/ats/index.astro`.
 
