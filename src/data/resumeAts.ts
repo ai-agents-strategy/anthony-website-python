@@ -418,6 +418,51 @@ export const atsResumes: Record<string, AtsResume> = {
 		languages: baseLanguages,
 	},
 
+	'enterprise-client-partner': {
+		targetTitle: 'Enterprise Client Partner (Enterprise AI)',
+		...baseContact,
+		summary: `Enterprise client partner with a background in B2B sales, strategic account management, and AI/martech product building. Experienced in owning relationships with technical buyers from initial discovery through long-term strategic partnership.
+
+Built and expanded B2B client relationships across property, fintech, SaaS, telecommunications, cleaning services, and accounting outsourcing. Ran P&L, pipeline visibility, and multi-stakeholder delivery at Pipeline. Advised enterprise clients on growth platforms and retention programs at Insider. Built ChatAgent.so, an AI WhatsApp commerce product, and led technical discovery with early B2B customers.
+
+Comfortable with ambiguous technical requirements, evolving AI product surfaces, and complex enterprise deal cycles. Indonesia-based, open to global remote roles and relocation.`,
+		coreCompetencies: [
+			'Enterprise Client Partnerships', 'Technical Discovery', 'Solution Selling', 'Outbound Prospecting',
+			'Multi-stakeholder Deal Cycles', 'Account Expansion', 'P&L Ownership', 'B2B Sales',
+			'AI Product', 'AI Agents', 'Martech / SaaS', 'Personalization', 'Retention',
+			'CRM Implementation', 'Marketing Automation', 'WhatsApp Commerce', 'FastAPI', 'Vite React',
+			'Cross-functional Leadership', 'Product Feedback Loops', 'ROI Storytelling',
+		],
+		experience: [
+			baseExperience[0],
+			baseExperience[1],
+			{
+				...baseExperience[4],
+				bullets: [
+					'Managed enterprise and growth accounts across mobile app personalization, web personalization, email, and push notifications.',
+					'Led conversations with marketing, product, and executive stakeholders to align platform value with business outcomes.',
+					'Drove expansion metrics: conversion rate, average order value, lead volume, and retention across Southeast Asia accounts.',
+					'Role ended during post-funding restructure that included senior leadership changes.',
+				],
+			},
+			{
+				...baseExperience[3],
+				bullets: [
+					'Led marketing for EmpatKali, an Indonesian BNPL platform under Afterpay Group, using AAARRR Pirate Metrics framework.',
+					'Navigated OJK BNPL regulatory changes and joined the pivot to Nantiaja, funded by Xendit.',
+					'Continued as outsourced marketing team lead for Xendit for ~1.5 years while building my own company.',
+					'Implemented App Store Optimization and merchant co-marketing programs end-to-end.',
+				],
+			},
+			baseExperience[5],
+			baseExperience[6],
+			baseExperience[8],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
 	'head-of-marketing': {
 		targetTitle: 'Head of Marketing / Head of Growth',
 		...baseContact,
@@ -638,6 +683,7 @@ export const atsResumes: Record<string, AtsResume> = {
 };
 
 export const atsVariants = [
+	{ slug: 'enterprise-client-partner', label: 'Enterprise Client Partner (Enterprise AI)' },
 	{ slug: 'technical-marketing-lead', label: 'Technical Marketing Lead' },
 	{ slug: 'growth-marketing-manager', label: 'Growth Marketing Manager' },
 	{ slug: 'marketing-operations-manager', label: 'Marketing Operations Manager' },

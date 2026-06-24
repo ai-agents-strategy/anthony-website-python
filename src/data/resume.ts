@@ -395,6 +395,83 @@ I am actively building my formal sales process muscle — discovery frameworks, 
 	],
 };
 
+// Enterprise Client Partner variant: AI/enterprise account growth, technical discovery, and strategic partnerships.
+export const enterpriseClientPartnerResume = {
+	...resume,
+	title: 'Enterprise Client Partner',
+	subtitle: 'Strategic enterprise relationships, AI solution selling, and long-term account growth for technical buyers',
+	summary: `I build and expand enterprise relationships where the product is technical and the buyer needs proof. My background spans B2B account strategy, founder-led sales, martech/AI product building, and running a services business — so I can lead discovery with engineering teams, shape deal structures, and own the full account lifecycle.
+
+At Pipeline I led P&L, closed B2B clients, and managed multi-stakeholder projects across property, fintech, SaaS, telecommunications, and facility services. At Insider I advised enterprise clients on growth platforms, personalization, and retention programs. At ChatAgent.so I built an AI commerce product, ran technical discovery with early B2B customers, and prototyped solutions with FastAPI and Vite React before production handoff.
+
+I am comfortable with ambiguous requirements, evolving AI product surfaces, and complex multi-stakeholder deals. Indonesia-based, open to global remote roles and relocation.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'Founder & Enterprise Partner',
+			achievements: [
+				'Built ChatAgent.so, an AI WhatsApp commerce platform, and led technical discovery with early enterprise-style customers.',
+				'Prototyped FastAPI + Vite React solutions to validate use cases before engineering production builds.',
+				'Owned the full customer lifecycle: outbound engagement, discovery, proposal, onboarding, and expansion conversations.',
+				'Surfaced product feedback and market insights to inform roadmap and positioning.',
+			],
+			skills: ['AI Product', 'Technical Discovery', 'Enterprise Sales', 'FastAPI', 'Vite React', 'Customer Lifecycle'],
+		},
+		{
+			...resume.work[1],
+			title: 'Co-Founder & Client Partner',
+			achievements: [
+				'Ran full P&L and closed B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
+				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
+				'Developed proprietary CRM and automation systems to support client acquisition, retention, and expansion.',
+				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+			],
+			skills: ['Enterprise Relationships', 'P&L Ownership', 'B2B Sales', 'Pipeline Management', 'CRM Development'],
+		},
+		{
+			...resume.work[4],
+			title: 'Strategic Account Manager',
+			achievements: [
+				'Advised enterprise and growth clients on AI-driven personalization, journey orchestration, and retention strategies.',
+				'Led conversations with marketing, product, and executive stakeholders to align growth platform value with business outcomes.',
+				'Drove expansion metrics: conversion rate, AOV, lead volume, and retention across Southeast Asia accounts.',
+			],
+			skills: ['Enterprise Account Strategy', 'Personalization', 'Retention', 'Cross-functional Collaboration', 'ROI Storytelling'],
+		},
+		{
+			...resume.work[3],
+			title: 'Fintech Marketing Lead',
+			achievements: [
+				'Led marketing for EmpatKali, a BNPL platform under Afterpay Group, through OJK regulatory changes and pivot to Nantiaja (Xendit-funded).',
+				'Continued as outsourced marketing team lead for Xendit for ~1.5 years while building my own company.',
+				'Built merchant co-marketing, App Store Optimization, and acquisition automation for fintech user growth.',
+			],
+			skills: ['Fintech Marketing', 'Regulatory Adaptation', 'Merchant Co-marketing', 'ASO', 'Acquisition Automation'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Owned full B2B demand generation and reporting for a customer retention SaaS platform.',
+				'Achieved 144% ROI on paid media across Google, LinkedIn, Facebook, and Quora.',
+				'Built landing pages and email automation to support lead-to-customer conversion.',
+			],
+			skills: ['B2B Demand Generation', 'Paid Media', 'ROI Reporting', 'Email Automation', 'Landing Pages'],
+		},
+		resume.work[6],
+		resume.work[8],
+	],
+
+	skills: [
+		'Enterprise Client Partnerships', 'Technical Discovery', 'Solution Selling', 'Outbound Prospecting',
+		'Multi-stakeholder Deal Cycles', 'Account Expansion', 'P&L Ownership', 'B2B Sales',
+		'AI Product', 'AI Agents', 'Martech / SaaS', 'Personalization', 'Retention',
+		'CRM Implementation', 'Marketing Automation', 'WhatsApp Commerce', 'FastAPI', 'Vite React',
+		'Cross-functional Leadership', 'Product Feedback Loops', 'ROI Storytelling',
+	],
+};
+
 // Product Marketing Manager variant: positioning, demos, and technical buyer enablement.
 export const productMarketingManagerResume = {
 	...resume,

@@ -413,10 +413,11 @@ const { resume, pageTitle, canonicalPath } = Astro.props;
 					<a href="/resume/head-of-marketing" aria-current={canonicalPath === '/resume/head-of-marketing' ? 'true' : undefined}>Head of Mkt</a>
 					<a href="/resume/product-marketing-manager" aria-current={canonicalPath === '/resume/product-marketing-manager' ? 'true' : undefined}>PMM</a>
 					<a href="/resume/growth-manager" aria-current={canonicalPath === '/resume/growth-manager' ? 'true' : undefined}>Growth</a>
-					<a href="/resume/digital-marketing-manager" aria-current={canonicalPath === '/resume/digital-marketing-manager' ? 'true' : undefined}>Digital Mkt Mgr</a>
+					<a href="/resume/digital-marketing-manager" aria-current={canonicalPath === '/resume/digital-marketing-manager' ? 'true' : undefined}>Digital Mkt</a>
 					<a href="/resume/technical-sales-specialist" aria-current={canonicalPath === '/resume/technical-sales-specialist' ? 'true' : undefined}>Tech Sales</a>
-					<a href="/resume/ats" class="ats-link">ATS Versions</a>
-				</nav>
+					<a href="/resume/enterprise-client-partner" aria-current={canonicalPath === '/resume/enterprise-client-partner' ? 'true' : undefined}>Enterprise Partner</a>
+					<a href="/resume/ats" aria-current={canonicalPath.startsWith('/resume/ats') ? 'true' : undefined}>ATS Versions</a>
+					</nav>
 				<!-- Header -->
 				<header class="cv-header">
 					<div class="cv-header-info">

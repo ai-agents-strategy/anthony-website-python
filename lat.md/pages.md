@@ -66,26 +66,26 @@ Human-facing resume pages with clean layout and a Download PDF button.
 - `/resume` — Technical Marketing Lead
 - `/resume/marketing-manager` — execution-focused
 - `/resume/head-of-marketing` — leadership-focused
-- `/resume/product-marketing-manager` — positioning, demos, sales enablement
-- `/resume/growth-manager` — experiments, funnel optimization, retention
+- `/resume/product-marketing-manager` — positioning and launch
+- `/resume/growth-manager` — experiments and retention
 - `/resume/digital-marketing-manager` — full-funnel digital execution
-- `/resume/technical-sales-specialist` — technical sales and solution scoping
+- `/resume/technical-sales-specialist` — demos, POCs, solution scoping
+- `/resume/enterprise-client-partner` — enterprise AI account growth and strategic partnerships
 
 ### ATS-friendly resumes
 
-Plain HTML, single-column, keyword-heavy versions for application forms.
-
+- `/resume/ats` — hub listing all variants
+- `/resume/ats/enterprise-client-partner` — plain-text Enterprise Client Partner CV
 - `/resume/ats/technical-marketing-lead`
-- `/resume/ats/growth-marketing-manager`
-- `/resume/ats/marketing-operations-manager`
-- `/resume/ats/strategic-account-manager`
-- `/resume/ats/technical-sales-specialist`
 - `/resume/ats/marketing-manager`
 - `/resume/ats/head-of-marketing`
 - `/resume/ats/product-marketing-manager`
 - `/resume/ats/growth-manager`
 - `/resume/ats/digital-marketing-manager`
-- `/resume/ats/head-of-marketing`
+- `/resume/ats/technical-sales-specialist`
+- `/resume/ats/growth-marketing-manager`
+- `/resume/ats/marketing-operations-manager`
+- `/resume/ats/strategic-account-manager`
 
 ATS pages are plain HTML, standard sections, no tables/images/icons. Each includes a Download PDF button.
 
