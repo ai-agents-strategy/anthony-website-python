@@ -348,7 +348,7 @@ export const atsResumes: Record<string, AtsResume> = {
 					'Built AI-powered WhatsApp commerce platform and led technical discovery with early B2B customers.',
 					'Designed proof-of-concept workflows and demo environments to show ROI before purchase.',
 					'Translated customer requirements into product specs and onboarding automations.',
-					'Prototyped backend services and internal tools with FastAPI and Vite React to validate use cases quickly.',
+					'Prototyped backend services and internal tools with FastAPI and Vite React to validate use cases before handing production builds to the engineering team.',
 				],
 			},
 			{
