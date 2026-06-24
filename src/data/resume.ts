@@ -2,12 +2,12 @@ export const resume = {
 	name: 'Anthony Christmantoro',
 	title: 'Technical Marketing Lead',
 	subtitle: 'Marketing systems, attribution, and AI-powered commerce for revenue growth',
-	location: 'Jakarta, Indonesia',
+	location: 'Jakarta, Indonesia (Open to remote work and relocation)',
 	locationLink: 'https://www.google.com/maps/place/Jakarta,+Indonesia',
-	about: 'Marketing operator turned product builder. 10+ years across B2B sales, digital marketing, growth platforms, and AI commerce. I build systems that connect campaigns to revenue, reduce manual work, and increase repeat orders.',
-	summary: `I help teams scale revenue without scaling headcount by building marketing systems that automate repetitive work and surface the data that actually drives decisions.
+	about: 'Marketing operator turned product builder. 10+ years across B2B sales, digital marketing, growth platforms, and AI commerce. Open to global remote roles and relocation.',
+	summary: `I help teams scale revenue without scaling headcount by building marketing systems that automate repetitive work and surface the data that actually drives decisions. Open to global remote roles and relocation.
 
-My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL marketing (EmpatKali), and running my own agency and product studio. That mix is why I don't just run campaigns — I build the infrastructure behind them: Meta Marketing API, Conversion API, CRM pipelines, automated reporting, WhatsApp commerce, and AI-powered customer engagement.
+My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL marketing (EmpatKali), and running my own agency and AI product studio. That mix is why I don't just run campaigns — I build the infrastructure behind them: Meta Marketing API, Conversion API, CRM pipelines, automated reporting, WhatsApp commerce, and AI-powered customer engagement.
 
 Currently building ChatAgent.so, a WhatsApp commerce platform that helps businesses increase conversion and repeat orders. Indonesia-based, working with global teams.`,
 
@@ -49,12 +49,13 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 			title: 'Co-Founder',
 			start: 'Nov 2022',
 			end: 'Feb 2024',
-			description: 'Built foundational AI systems for automated content creation and solopreneur client acquisition.',
+			description: 'Co-founded an AI copywriting platform similar to Copy.ai, focused on automated content creation and solopreneur client acquisition.',
 			achievements: [
-				'Led initial platform development and UX architecture for AI-powered content and branding tools.',
+				'Built foundational AI copywriting tools for automated content creation, branding, and marketing asset generation.',
+				'Led initial platform development and UX architecture for AI-powered content and client acquisition tools.',
 				'Built an early community of solopreneurs and established feedback loops for product iteration.',
 			],
-			skills: ['AI Content Systems', 'UX Architecture', 'Community Building', 'Product Iteration'],
+			skills: ['AI Copywriting Platform', 'AI Content Systems', 'UX Architecture', 'Community Building', 'Product Iteration'],
 		},
 		{
 			company: 'EmpatKali',

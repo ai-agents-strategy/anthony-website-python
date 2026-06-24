@@ -28,7 +28,7 @@ export interface AtsResume {
 
 const baseContact = {
 	name: 'Anthony Christmantoro',
-	location: 'Jakarta, Indonesia',
+	location: 'Jakarta, Indonesia (Open to remote work and relocation)',
 	email: 'christmantoro@gmail.com',
 	linkedin: 'https://linkedin.com/in/anthony-christmantoro',
 };
@@ -65,8 +65,9 @@ const baseExperience = [
 		start: 'November 2022',
 		end: 'February 2024',
 		bullets: [
-			'Led platform development for AI-powered content creation and solopreneur client acquisition.',
-			'Built early community and feedback loops to drive product iteration.',
+			'Co-founded and built an AI copywriting platform similar to Copy.ai for automated content creation and branding.',
+			'Led platform development and UX architecture for AI-powered content generation and client acquisition tools.',
+			'Built an early community of solopreneurs and established feedback loops for product iteration.',
 		],
 	},
 	{
@@ -175,7 +176,7 @@ export const atsResumes: Record<string, AtsResume> = {
 	'technical-marketing-lead': {
 		targetTitle: 'Technical Marketing Lead',
 		...baseContact,
-		summary: `Technical marketer and product builder with 10+ years of experience across B2B sales, digital marketing, growth platforms, and AI commerce. Combines marketing strategy with hands-on execution in marketing automation, revenue attribution, CRM workflows, and advertising API infrastructure. Proven track record building systems that reduce manual work, connect fragmented data, and scale revenue for lean teams.`,
+		summary: `Technical marketer and product builder with 10+ years of experience across B2B sales, digital marketing, growth platforms, and AI commerce. Combines marketing strategy with hands-on execution in marketing automation, revenue attribution, CRM workflows, and advertising API infrastructure. Proven track record building systems that reduce manual work, connect fragmented data, and scale revenue for lean teams. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Technical Marketing', 'Marketing Automation', 'Revenue Attribution', 'Meta Marketing API',
 			'Conversion API (CAPI)', 'WhatsApp Business API', 'AI Commerce', 'CRM Pipeline Management',
@@ -191,7 +192,7 @@ export const atsResumes: Record<string, AtsResume> = {
 	'growth-marketing-manager': {
 		targetTitle: 'Growth Marketing Manager',
 		...baseContact,
-		summary: `Growth marketing manager with 10+ years of experience driving demand generation, funnel optimization, and revenue growth across B2B and B2C. Expertise spans paid acquisition, retention, lifecycle marketing, conversion rate optimization, marketing automation, and attribution modeling. Proven results include 144% ROI on B2B lead generation, full-funnel AAARRR execution, and building automated reporting systems.`,
+		summary: `Growth marketing manager with 10+ years of experience driving demand generation, funnel optimization, and revenue growth across B2B and B2C. Expertise spans paid acquisition, retention, lifecycle marketing, conversion rate optimization, marketing automation, and attribution modeling. Proven results include 144% ROI on B2B lead generation, full-funnel AAARRR execution, and building automated reporting systems. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Growth Marketing', 'Demand Generation', 'Funnel Optimization', 'Conversion Rate Optimization',
 			'Paid Acquisition', 'Performance Marketing', 'Lifecycle Marketing', 'Retention',
@@ -243,7 +244,7 @@ export const atsResumes: Record<string, AtsResume> = {
 	'marketing-operations-manager': {
 		targetTitle: 'Marketing Operations Manager',
 		...baseContact,
-		summary: `Marketing operations specialist with 10+ years of experience building and optimizing marketing systems, automation workflows, and attribution infrastructure. Deep expertise in CRM pipeline management, marketing automation, advertising APIs, conversion tracking, data visualization, and reporting. Proven ability to reduce manual reporting from hours to seconds, implement real-time event tracking, and enable data-driven budget decisions across B2B and B2C teams.`,
+		summary: `Marketing operations specialist with 10+ years of experience building and optimizing marketing systems, automation workflows, and attribution infrastructure. Deep expertise in CRM pipeline management, marketing automation, advertising APIs, conversion tracking, data visualization, and reporting. Proven ability to reduce manual reporting from hours to seconds, implement real-time event tracking, and enable data-driven budget decisions across B2B and B2C teams. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Marketing Operations', 'Marketing Automation', 'CRM Administration', 'Lead Routing',
 			'Lead Scoring', 'Attribution Modeling', 'Marketing Analytics', 'Reporting Dashboards',
@@ -287,7 +288,7 @@ export const atsResumes: Record<string, AtsResume> = {
 	'strategic-account-manager': {
 		targetTitle: 'Strategic Account Manager',
 		...baseContact,
-		summary: `Strategic account manager with 10+ years of experience driving revenue retention, expansion, and cross-functional success for B2B clients across martech, SaaS, fintech, and agency environments. Proven ability to translate complex marketing and technology solutions into business outcomes, manage executive relationships, and align product capabilities with customer goals. Background includes growth platform consulting, CRM implementation, marketing automation, and AI commerce.`,
+		summary: `Strategic account manager with 10+ years of experience driving revenue retention, expansion, and cross-functional success for B2B clients across martech, SaaS, fintech, and agency environments. Proven ability to translate complex marketing and technology solutions into business outcomes, manage executive relationships, and align product capabilities with customer goals. Background includes growth platform consulting, CRM implementation, marketing automation, and AI commerce. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Strategic Account Management', 'Enterprise Client Success', 'Revenue Retention', 'Upsell / Cross-sell',
 			'QBR / Business Reviews', 'Stakeholder Management', 'Customer Journey Optimization', 'Personalization',
@@ -329,7 +330,7 @@ export const atsResumes: Record<string, AtsResume> = {
 	'marketing-manager': {
 		targetTitle: 'Marketing Manager',
 		...baseContact,
-		summary: `Marketing manager with 10+ years of experience executing full-funnel campaigns across paid media, CRM, content, and automation. Proven ability to manage multi-channel demand generation, optimize ROAS, build reporting systems, and align marketing with revenue outcomes. Background spans B2B sales, fintech BNPL marketing, martech consulting, and agency operations.`,
+		summary: `Marketing manager with 10+ years of experience executing full-funnel campaigns across paid media, CRM, content, and automation. Proven ability to manage multi-channel demand generation, optimize ROAS, build reporting systems, and align marketing with revenue outcomes. Background spans B2B sales, fintech BNPL marketing, martech consulting, and agency operations. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Digital Marketing', 'Campaign Management', 'Paid Media', 'B2B Lead Generation',
 			'Content Strategy', 'SEO / SEM', 'Email Marketing', 'Marketing Automation',
@@ -364,7 +365,7 @@ export const atsResumes: Record<string, AtsResume> = {
 	'head-of-marketing': {
 		targetTitle: 'Head of Marketing / Head of Growth',
 		...baseContact,
-		summary: `Senior marketing leader with 10+ years of experience building revenue systems, leading cross-functional teams, and scaling marketing operations across B2B, fintech, SaaS, and agency environments. Combines strategic vision with technical execution in attribution, automation, CRM, paid media, and AI commerce. Proven P&L ownership, team leadership, and ability to align marketing with revenue outcomes.`,
+		summary: `Senior marketing leader with 10+ years of experience building revenue systems, leading cross-functional teams, and scaling marketing operations across B2B, fintech, SaaS, and agency environments. Combines strategic vision with technical execution in attribution, automation, CRM, paid media, and AI commerce. Proven P&L ownership, team leadership, and ability to align marketing with revenue outcomes. Open to global remote roles and relocation.`,
 		coreCompetencies: [
 			'Marketing Strategy', 'Head of Growth', 'Revenue Attribution', 'Marketing Operations',
 			'Demand Generation', 'Funnel Optimization', 'Team Leadership', 'P&L Management',
