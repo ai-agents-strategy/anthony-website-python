@@ -41,6 +41,49 @@ After scraping:
 6. Document the new URLs in `lat.md/pages.md`.
 7. Run `npm run build`, then `lat check`, then commit and push.
 
+## SQLite application tracker
+
+Track applications in `data/job-applications.db` using `scripts/job-tracker.py`.
+
+Add an application:
+
+```bash
+python scripts/job-tracker.py add \
+  --company "micro1" \
+  --role "Enterprise Client Partner" \
+  --url "https://jobs.micro1.ai/post/..." \
+  --source "referral" \
+  --resume "enterprise-client-partner" \
+  --contact-name "Hiring Team" \
+  --notes "JD scraped on 2026-06-24"
+```
+
+List all applications:
+
+```bash
+python scripts/job-tracker.py list
+```
+
+Show follow-ups due today or earlier:
+
+```bash
+python scripts/job-tracker.py followup
+```
+
+Update a status:
+
+```bash
+python scripts/job-tracker.py update --id 1 --status interview
+```
+
+Show statistics:
+
+```bash
+python scripts/job-tracker.py stats
+```
+
+The database file is ignored by Git and lives in `data/job-applications.db`.
+
 ## Compensation handling
 
 Do not publish a salary target on the public resume pages. Keep compensation flexible and discuss only in direct conversations with recruiters. Anchor to the role's posted range rather than a personal floor when the role is clearly above it.

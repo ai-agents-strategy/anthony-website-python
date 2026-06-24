@@ -27,3 +27,6 @@ pnpm-debug.log*
 
 # firecrawl scraping artifacts
 .firecrawl/
+
+# job application sqlite database
+data/*.db
