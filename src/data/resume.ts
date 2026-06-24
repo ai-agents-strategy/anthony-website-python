@@ -327,3 +327,67 @@ Currently building ChatAgent.so, an AI commerce platform, while advising scaling
 		'CRM Pipeline', 'B2B Lead Generation', 'AARR / AAARRR Framework', 'Cross-functional Execution',
 	],
 };
+
+// Technical Sales Specialist variant: discovery, demos, POC, and solution selling.
+export const technicalSalesSpecialistResume = {
+	...resume,
+	title: 'Technical Sales Specialist',
+	subtitle: 'Technical demos, solution scoping, and revenue-focused buyer enablement for SaaS, martech, and AI products',
+	summary: `I help buyers understand complex products and make confident decisions. My background is not traditional sales — it's better. I have built marketing systems, run demand generation, advised enterprise clients on growth platforms, and shipped an AI commerce product. That means I can demo from the buyer's perspective, scope solutions technically, and translate product features into business outcomes.
+
+I am actively building my formal sales process muscle — discovery frameworks, qualification, proof-of-concepts, and enterprise deal cycles — and want a role where that is the job, not a side task. I work well with product, marketing, and engineering teams that need someone who can sell technically without sounding like a generic account executive.
+
+Indonesia-based, open to global remote roles and relocation.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'Founder & Technical Sales Lead',
+			achievements: [
+				'Led technical discovery with early B2B customers for ChatAgent.so, an AI WhatsApp commerce platform.',
+				'Designed proof-of-concept workflows and demo environments to prove ROI before purchase.',
+				'Translated customer requirements into product specs and onboarding automations.',
+			],
+			skills: ['Technical Discovery', 'POC Design', 'Solution Scoping', 'WhatsApp API', 'AI Product Demos'],
+		},
+		{
+			...resume.work[1],
+			title: 'Solutions Consultant',
+			achievements: [
+				'Ran client discovery, solution scoping, and technical onboarding for B2B accounts.',
+				'Built CRM and marketing automation systems tailored to customer retention goals.',
+				'Presented integrated campaign solutions and ROI models to decision-makers.',
+			],
+			skills: ['B2B Discovery', 'CRM Implementation', 'Automation Consulting', 'ROI Storytelling'],
+		},
+		{
+			...resume.work[4],
+			title: 'Strategic Account Manager / Solutions Consultant',
+			achievements: [
+				'Served as technical advisor for enterprise clients on Insider Growth Management Platform.',
+				'Led discovery workshops on personalization, customer journeys, and retention programs.',
+				'Collaborated with sales and product teams to scope solutions and prove business value.',
+			],
+			skills: ['Solutions Consulting', 'Personalization', 'Customer Journeys', 'Enterprise Discovery'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Rebuilt B2B lead generation funnel and improved ROAS/ROI visibility for leadership.',
+				'Managed end-to-end campaign execution across Google, LinkedIn, Facebook, and Quora.',
+				'Developed technical reporting systems that connected ad spend to pipeline outcomes.',
+			],
+			skills: ['B2B Demand Generation', 'Paid Media', 'Attribution Reporting', 'Solo Marketing Owner'],
+		},
+		resume.work[3],
+		resume.work[6],
+	],
+
+	skills: [
+		'Technical Sales', 'Solution Scoping', 'Product Demos', 'Proof of Concept',
+		'Discovery Calls', 'B2B Qualification', 'MEDDIC', 'Sales Enablement',
+		'Martech / SaaS', 'CRM Implementation', 'Marketing Automation', 'Meta Marketing API',
+		'Conversion API', 'WhatsApp Commerce', 'AI Product', 'ROI Storytelling',
+	],
+};

@@ -329,6 +329,57 @@ export const atsResumes: Record<string, AtsResume> = {
 		languages: baseLanguages,
 	},
 
+	'technical-sales-specialist': {
+		targetTitle: 'Technical Sales Specialist',
+		...baseContact,
+		summary: `Technical sales specialist with a marketing and product background, experienced in bridging complex martech, SaaS, and AI solutions with buyer needs. Skilled at running discovery, building technical proof-of-concepts, delivering demos, and translating product capabilities into revenue outcomes. Background includes growth platform consulting, CRM implementation, marketing automation, and B2B demand generation. Open to global remote roles and relocation.`,
+		coreCompetencies: [
+			'Technical Sales', 'Solutions Consulting', 'Discovery Calls', 'Product Demos',
+			'Proof of Concept (POC)', 'Sales Enablement', 'B2B Sales Process', 'MEDDIC / MEDDPICC',
+			'Qualification', 'Sales Engineering', 'Martech / SaaS', 'CRM Implementation',
+			'Marketing Automation', 'WhatsApp Commerce', 'AI Product', 'ROI Storytelling',
+			'Cross-functional Sales', 'Customer Discovery', 'Technical Onboarding', 'Account Expansion',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Built AI-powered WhatsApp commerce platform and led technical discovery with early B2B customers.',
+					'Designed proof-of-concept workflows and demo environments to show ROI before purchase.',
+					'Translated customer requirements into product specs and onboarding automations.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Ran client discovery, solution scoping, and technical onboarding for B2B startup accounts.',
+					'Developed CRM and marketing automation systems tailored to customer retention and conversion goals.',
+					'Presented integrated campaign solutions and ROI models to decision-makers.',
+				],
+			},
+			{
+				...baseExperience[4],
+				bullets: [
+					'Served as strategic technical advisor for enterprise clients on Insider Growth Management Platform.',
+					'Led discovery workshops on personalization, customer journeys, and retention programs.',
+					'Collaborated with sales and product teams to scope solutions and prove ROI.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Rebuilt B2B lead generation funnel and improved ROAS/ROI visibility for leadership.',
+					'Managed end-to-end campaign execution across Google, LinkedIn, Facebook, and Quora.',
+					'Developed technical reporting systems that connected ad spend to pipeline outcomes.',
+				],
+			},
+			baseExperience[3],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
 	'marketing-manager': {
 		targetTitle: 'Marketing Manager',
 		...baseContact,
@@ -406,6 +457,7 @@ export const atsVariants = [
 	{ slug: 'growth-marketing-manager', label: 'Growth Marketing Manager' },
 	{ slug: 'marketing-operations-manager', label: 'Marketing Operations Manager' },
 	{ slug: 'strategic-account-manager', label: 'Strategic Account Manager' },
+	{ slug: 'technical-sales-specialist', label: 'Technical Sales Specialist' },
 	{ slug: 'marketing-manager', label: 'Marketing Manager' },
 	{ slug: 'head-of-marketing', label: 'Head of Marketing / Head of Growth' },
 ];
