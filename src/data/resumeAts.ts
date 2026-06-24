@@ -444,6 +444,7 @@ Comfortable with ambiguous technical requirements, evolving AI product surfaces,
 				...baseExperience[1],
 				bullets: [
 					'Co-founded and bootstrapped a B2B lead generation agency under chatagent.so for 5 years, building direct relationships with founders, C-suite leaders, and business owners.',
+					'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
 					'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 					'Led multi-stakeholder projects from discovery through delivery with clear pipeline visibility and strategic reporting.',
 					'Ran full P&L, managed client retention, and built proprietary CRM and automation systems to support account growth.',
@@ -509,6 +510,7 @@ Fluent in Bahasa Indonesia and English. Comfortable in technical architecture co
 				...baseExperience[1],
 				bullets: [
 					'Co-founded and bootstrapped a B2B lead generation agency under chatagent.so for 5 years, building direct relationships with founders, C-suite leaders, and business owners.',
+					'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
 					'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 					'Led multi-stakeholder projects from discovery through delivery with clear pipeline visibility and strategic reporting.',
 					'Ran full P&L, managed client retention, and built proprietary CRM and automation systems to support account growth.',

@@ -428,6 +428,7 @@ I am comfortable with ambiguous requirements, evolving AI product surfaces, and 
 			title: 'Co-Founder & Client Partner',
 			achievements: [
 				'Bootstrapped a B2B lead generation agency under chatagent.so for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
 				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
 				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
@@ -508,6 +509,7 @@ I am fluent in Bahasa Indonesia and English, comfortable in technical architectu
 			title: 'Co-Founder & Client Partner',
 			achievements: [
 				'Bootstrapped a B2B lead generation agency under chatagent.so for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
 				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
 				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
