@@ -428,7 +428,7 @@ I am comfortable with ambiguous requirements, evolving AI product surfaces, and 
 			title: 'Co-Founder & Client Partner',
 			achievements: [
 				'Bootstrapped a B2B lead generation agency under chatagent.so for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
-				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
+				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections, supporting prospecting and pipeline development.',
 				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
 				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
@@ -484,22 +484,23 @@ export const enterpriseTechnicalSalesSpecialistResume = {
 	...resume,
 	title: 'Enterprise Technical Sales Specialist',
 	subtitle: 'Enterprise sales and technical solutioning for Meta Business Messaging, WhatsApp commerce, and AI-powered customer engagement',
-	summary: `I sell and solution complex messaging and AI products to enterprise clients. My background combines 8+ years of B2B sales, account strategy, and hands-on product building — so I can prospect C-suite stakeholders, run technical discovery, whiteboard CRM/ERP integrations, and close deals that span business, customer experience, and engineering teams.
+	summary: `Enterprise technical sales specialist with 10+ years of B2B and enterprise sales experience, including direct sales, consultative solutioning, technical discovery, and account expansion. I sell and architect complex messaging and AI solutions for enterprise clients, bridging business and technical conversations across C-level, marketing, customer experience, and engineering stakeholders.
 
-At chatagent.so I bootstrapped a Meta Technology Partner company that helps businesses sell and support customers over WhatsApp. I own the full partner lifecycle: prospecting, offline meetings, product demos, architecture workshops, onboarding, and ongoing customer success, working with two freelance engineers to deliver integrations across WhatsApp Business API, Meta Marketing API, and Conversion API. At Insider I advised enterprise clients on personalization, retention, and growth platforms, working with marketing, product, and executive stakeholders. At Pipeline I spent 5 years as Co-Founder & Director building direct relationships with founders, C-suite leaders, and business owners across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.
+At chatagent.so I bootstrapped a Meta Technology Partner company that helps businesses sell and support customers over WhatsApp. I own the full enterprise sales cycle: prospecting, offline meetings, product demos, architecture workshops, onboarding, and expansion, working with two freelance engineers to deliver integrations across WhatsApp Business API, Meta Marketing API, and Conversion API. At Insider I advised enterprise clients on personalization, retention, and growth platforms alongside marketing, product, and executive stakeholders. At Pipeline I spent 5 years as Co-Founder & Director building direct relationships with founders, C-suite leaders, and business owners across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.
 
-I am fluent in Bahasa Indonesia and English, comfortable in technical architecture conversations, and experienced in coordinating cross-functional teams to land and expand enterprise accounts. Indonesia-based, open to roles in Jakarta and global remote opportunities.`,
+Fluent in Bahasa Indonesia and English. Comfortable whiteboarding technical architecture and customer engagement platforms in multi-stakeholder deals. Indonesia-based, open to roles in Jakarta and global remote opportunities.`,
 
 	work: [
 		{
 			...resume.work[0],
 			title: 'Founder & Enterprise Technical Sales Lead',
 			achievements: [
+				'10+ years of enterprise and B2B sales experience spanning direct sales, consultative solutioning, technical discovery, and account expansion.',
 				'Bootstrapped chatagent.so as a Meta Technology Partner, selling WhatsApp commerce and AI automation solutions to D2C brands and B2B sales teams.',
-				'Own the full enterprise partner lifecycle: prospecting, discovery meetings, product demos, architecture workshops, proposals, onboarding, and success.',
-				'Conduct offline meetings with decision-makers to map WhatsApp messaging, catalog automation, and follow-up workflows to their business needs.',
-				'Whiteboard technical solutions across WhatsApp Business API, CRM/ERP integrations, and customer engagement platforms with client engineering and operations teams.',
-				'Translate customer requirements into specs and coordinate two freelance frontend and backend engineers to ship integrations and onboarding flows.',
+				'Own the full enterprise sales cycle: prospecting, discovery meetings, product demos, architecture workshops, proposals, onboarding, and expansion.',
+				'Conduct offline meetings with C-level and VP decision-makers to map WhatsApp Business Messaging, catalog automation, and follow-up workflows to business needs.',
+				'Whiteboard technical solutions and customer engagement architecture across WhatsApp Business API, Meta Marketing API, Conversion API, CRM/ERP integrations, and automation platforms.',
+				'Translate customer requirements into technical specs and coordinate two freelance frontend and backend engineers to ship integrations and onboarding flows.',
 				'Drive AI agent use cases that automate product discovery, Q&A, ordering, and reordering inside WhatsApp.',
 			],
 			skills: ['Meta Technology Partner', 'WhatsApp Business API', 'Enterprise Sales', 'Technical Discovery', 'Product Demos', 'Solution Architecture', 'Customer Onboarding', 'AI Agents', 'CRM/ERP Integrations'],
@@ -509,7 +510,7 @@ I am fluent in Bahasa Indonesia and English, comfortable in technical architectu
 			title: 'Co-Founder & Client Partner',
 			achievements: [
 				'Bootstrapped a B2B lead generation agency under chatagent.so for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
-				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections.',
+				'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections, supporting prospecting and pipeline development.',
 				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
 				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
@@ -542,10 +543,12 @@ I am fluent in Bahasa Indonesia and English, comfortable in technical architectu
 	],
 
 	skills: [
-		'Enterprise Sales', 'Technical Solutioning', 'Meta Business Messaging', 'WhatsApp Business API', 'Meta Marketing API', 'Conversion API',
-		'AI Agents', 'Product Demos', 'Architecture Workshops', 'CRM/ERP Integrations', 'Customer Onboarding',
-		'C-level Engagement', 'Cross-functional Leadership', 'Pipeline Development', 'ROI Storytelling',
-		'Bahasa Indonesia', 'English', 'P&L Ownership', 'Bootstrapped Sales', 'Agency Operations',
+		'Enterprise Sales', 'B2B Sales', 'Direct Sales', 'Consultative Selling', 'Technical Solutioning', 'SaaS Sales',
+		'Meta Business Messaging', 'WhatsApp Business API', 'Meta Marketing API', 'Conversion API',
+		'AI Agents', 'Product Demos', 'Architecture Workshops', 'Technical Solutions Architecture', 'CRM/ERP Integrations',
+		'Customer Onboarding', 'C-level Engagement', 'Executive Engagement', 'Cross-functional Leadership',
+		'Pipeline Development', 'Prospecting', 'ROI Storytelling', 'P&L Ownership', 'Bootstrapped Sales',
+		'Bahasa Indonesia', 'English',
 	],
 };
 
