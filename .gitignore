@@ -24,3 +24,6 @@ pnpm-debug.log*
 .idea/
 .claude
 .mcp.json
+
+# firecrawl scraping artifacts
+.firecrawl/

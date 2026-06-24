@@ -7,3 +7,4 @@ This directory defines the high-level concepts, business logic, and architecture
 - [[positioning]] — public identity, audience, messaging, and what to avoid
 - [[content-style]] — writing rules for blog posts and site copy
 - [[seo-technical]] — technical SEO audit findings and fix tracker
+- [[job-hunt-tooling]] — tools and workflows for scraping job descriptions and tailoring resumes
