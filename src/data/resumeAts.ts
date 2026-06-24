@@ -492,16 +492,16 @@ Fluent in Bahasa Indonesia and English. Comfortable in technical architecture co
 			'Enterprise Sales', 'Technical Solutioning', 'SaaS Sales', 'Consultative Selling', 'Meta Business Messaging', 'WhatsApp Business API',
 			'Meta Marketing API', 'Conversion API', 'AI Agents', 'Product Demos', 'Architecture Workshops', 'Technical Solutions Architecture',
 			'CRM / ERP Integrations', 'Customer Onboarding', 'C-level Engagement', 'Executive Engagement', 'Cross-functional Leadership',
-			'Pipeline Development', 'Prospecting', 'ROI Storytelling', 'Bahasa Indonesia', 'English', 'P&L Ownership', 'Bootstrapped Sales',
+			'Pipeline Development', 'B2B Lead Generation', 'Prospecting', 'ROI Storytelling', 'Bahasa Indonesia', 'English', 'P&L Ownership', 'Bootstrapped Sales',
 		],
 		experience: [
 			{
 				...baseExperience[0],
 				bullets: [
-					'10+ years of enterprise and B2B sales experience spanning direct sales, consultative solutioning, technical discovery, and account expansion.',
+					'10+ years of enterprise and B2B sales experience spanning consultative solutioning, technical discovery, solution design, and account expansion.',
 					'Bootstrapped chatagent.so as a Meta Technology Partner, selling WhatsApp commerce and AI automation solutions to D2C brands and B2B sales teams.',
-					'Own the full enterprise sales cycle: prospecting, discovery meetings, product demos, architecture workshops, proposals, onboarding, and expansion.',
-					'Conduct offline meetings with C-level and VP decision-makers to map WhatsApp Business Messaging, catalog automation, and follow-up workflows to business needs.',
+					'Own the enterprise solutioning process: technical discovery, product demos, architecture workshops, solution design, onboarding, and expansion.',
+					'Engage strategic accounts through warm introductions, technical discovery, and partnership conversations with C-level and VP decision-makers.',
 					'Whiteboard technical solutions and customer engagement architecture across WhatsApp Business API, Meta Marketing API, Conversion API, CRM/ERP integrations, and automation platforms.',
 					'Translate customer requirements into technical specs and coordinate two freelance frontend and backend engineers to ship integrations and onboarding flows.',
 					'Drive AI agent use cases that automate product discovery, Q&A, ordering, and reordering inside WhatsApp.',
@@ -511,7 +511,7 @@ Fluent in Bahasa Indonesia and English. Comfortable in technical architecture co
 				...baseExperience[1],
 				bullets: [
 					'Co-founded and bootstrapped a B2B lead generation agency under chatagent.so for 5 years, building direct relationships with founders, C-suite leaders, and business owners.',
-					'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections, supporting prospecting and pipeline development.',
+					'Built internal company database and lead enrichment process to map qualified leads by industry, location, and company-size intersections, supporting B2B lead generation and prospecting.',
 					'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
 					'Led multi-stakeholder projects from discovery through delivery with clear pipeline visibility and strategic reporting.',
 					'Ran full P&L, managed client retention, and built proprietary CRM and automation systems to support account growth.',
