@@ -477,6 +477,68 @@ Comfortable with ambiguous technical requirements, evolving AI product surfaces,
 		languages: baseLanguages,
 	},
 
+	'enterprise-technical-sales-specialist': {
+		targetTitle: 'Enterprise Technical Sales Specialist',
+		...baseContact,
+		summary: `Enterprise technical sales specialist with 8+ years of B2B sales, account strategy, and hands-on product building. Proven at prospecting C-suite stakeholders, running technical discovery, whiteboarding CRM/ERP integrations, and closing complex deals across business, customer experience, and engineering teams.
+
+Bootstrapped chatagent.so as a Meta Technology Partner, selling WhatsApp commerce and AI automation solutions to D2C brands and B2B sales teams. Own the full partner lifecycle: prospecting, offline meetings, product demos, architecture workshops, onboarding, and customer success, coordinating two freelance engineers to deliver integrations across WhatsApp Business API, Meta Marketing API, and Conversion API.
+
+At Insider, advised enterprise clients on personalization, retention, and growth platforms alongside marketing, product, and executive stakeholders. At Pipeline, spent 5 years as Co-Founder & Director building direct relationships with founders, C-suite leaders, and business owners across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.
+
+Fluent in Bahasa Indonesia and English. Comfortable in technical architecture conversations and coordinating cross-functional teams to land and expand enterprise accounts. Indonesia-based, open to Jakarta roles and global remote opportunities.`,
+		coreCompetencies: [
+			'Enterprise Sales', 'Technical Solutioning', 'Meta Business Messaging', 'WhatsApp Business API',
+			'Meta Marketing API', 'Conversion API', 'AI Agents', 'Product Demos', 'Architecture Workshops',
+			'CRM / ERP Integrations', 'Customer Onboarding', 'C-level Engagement', 'Cross-functional Leadership',
+			'Pipeline Development', 'ROI Storytelling', 'Bahasa Indonesia', 'English', 'P&L Ownership', 'Bootstrapped Sales',
+		],
+		experience: [
+			{
+				...baseExperience[0],
+				bullets: [
+					'Bootstrapped chatagent.so as a Meta Technology Partner, selling WhatsApp commerce and AI automation solutions to D2C brands and B2B sales teams.',
+					'Own the full enterprise partner lifecycle: prospecting, discovery meetings, product demos, architecture workshops, proposals, onboarding, and success.',
+					'Conduct offline meetings with decision-makers to map WhatsApp messaging, catalog automation, and follow-up workflows to business needs.',
+					'Whiteboard technical solutions across WhatsApp Business API, CRM/ERP integrations, and customer engagement platforms with client engineering and operations teams.',
+					'Translate customer requirements into specs and coordinate two freelance frontend and backend engineers to ship integrations and onboarding flows.',
+					'Drive AI agent use cases that automate product discovery, Q&A, ordering, and reordering inside WhatsApp.',
+				],
+			},
+			{
+				...baseExperience[1],
+				bullets: [
+					'Co-founded and bootstrapped a B2B lead generation agency under chatagent.so for 5 years, building direct relationships with founders, C-suite leaders, and business owners.',
+					'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
+					'Led multi-stakeholder projects from discovery through delivery with clear pipeline visibility and strategic reporting.',
+					'Ran full P&L, managed client retention, and built proprietary CRM and automation systems to support account growth.',
+					'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+				],
+			},
+			{
+				...baseExperience[4],
+				bullets: [
+					'Managed enterprise and growth accounts across mobile app personalization, web personalization, email, and push notifications.',
+					'Led conversations with marketing, product, and executive stakeholders to align platform value with business outcomes.',
+					'Drove expansion metrics: conversion rate, average order value, lead volume, and retention across Southeast Asia accounts.',
+					'Role ended during post-funding restructure that included senior leadership changes.',
+				],
+			},
+			{
+				...baseExperience[5],
+				bullets: [
+					'Owned full-funnel digital marketing: strategy, paid media, website, landing pages, email automation, and reporting.',
+					'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+					'Built data visualization reporting systems and improved ROAS/ROI visibility for leadership.',
+				],
+			},
+			baseExperience[6],
+		],
+		education: baseEducation,
+		certifications: baseCertifications,
+		languages: baseLanguages,
+	},
+
 	'head-of-marketing': {
 		targetTitle: 'Head of Marketing / Head of Growth',
 		...baseContact,
@@ -697,6 +759,7 @@ Comfortable with ambiguous technical requirements, evolving AI product surfaces,
 };
 
 export const atsVariants = [
+	{ slug: 'enterprise-technical-sales-specialist', label: 'Enterprise Technical Sales Specialist' },
 	{ slug: 'enterprise-client-partner', label: 'Enterprise Client Partner (Enterprise AI)' },
 	{ slug: 'technical-marketing-lead', label: 'Technical Marketing Lead' },
 	{ slug: 'growth-marketing-manager', label: 'Growth Marketing Manager' },

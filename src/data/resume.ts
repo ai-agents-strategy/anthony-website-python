@@ -478,6 +478,75 @@ I am comfortable with ambiguous requirements, evolving AI product surfaces, and 
 	],
 };
 
+// Enterprise Technical Sales Specialist variant: Meta Business Messaging, AI solutioning, technical demos, and enterprise sales in APAC.
+export const enterpriseTechnicalSalesSpecialistResume = {
+	...resume,
+	title: 'Enterprise Technical Sales Specialist',
+	subtitle: 'Enterprise sales and technical solutioning for Meta Business Messaging, WhatsApp commerce, and AI-powered customer engagement',
+	summary: `I sell and solution complex messaging and AI products to enterprise clients. My background combines 8+ years of B2B sales, account strategy, and hands-on product building — so I can prospect C-suite stakeholders, run technical discovery, whiteboard CRM/ERP integrations, and close deals that span business, customer experience, and engineering teams.
+
+At chatagent.so I bootstrapped a Meta Technology Partner company that helps businesses sell and support customers over WhatsApp. I own the full partner lifecycle: prospecting, offline meetings, product demos, architecture workshops, onboarding, and ongoing customer success, working with two freelance engineers to deliver integrations across WhatsApp Business API, Meta Marketing API, and Conversion API. At Insider I advised enterprise clients on personalization, retention, and growth platforms, working with marketing, product, and executive stakeholders. At Pipeline I spent 5 years as Co-Founder & Director building direct relationships with founders, C-suite leaders, and business owners across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.
+
+I am fluent in Bahasa Indonesia and English, comfortable in technical architecture conversations, and experienced in coordinating cross-functional teams to land and expand enterprise accounts. Indonesia-based, open to roles in Jakarta and global remote opportunities.`,
+
+	work: [
+		{
+			...resume.work[0],
+			title: 'Founder & Enterprise Technical Sales Lead',
+			achievements: [
+				'Bootstrapped chatagent.so as a Meta Technology Partner, selling WhatsApp commerce and AI automation solutions to D2C brands and B2B sales teams.',
+				'Own the full enterprise partner lifecycle: prospecting, discovery meetings, product demos, architecture workshops, proposals, onboarding, and success.',
+				'Conduct offline meetings with decision-makers to map WhatsApp messaging, catalog automation, and follow-up workflows to their business needs.',
+				'Whiteboard technical solutions across WhatsApp Business API, CRM/ERP integrations, and customer engagement platforms with client engineering and operations teams.',
+				'Translate customer requirements into specs and coordinate two freelance frontend and backend engineers to ship integrations and onboarding flows.',
+				'Drive AI agent use cases that automate product discovery, Q&A, ordering, and reordering inside WhatsApp.',
+			],
+			skills: ['Meta Technology Partner', 'WhatsApp Business API', 'Enterprise Sales', 'Technical Discovery', 'Product Demos', 'Solution Architecture', 'Customer Onboarding', 'AI Agents', 'CRM/ERP Integrations'],
+		},
+		{
+			...resume.work[1],
+			title: 'Co-Founder & Client Partner',
+			achievements: [
+				'Bootstrapped a B2B lead generation agency under chatagent.so for 5 years by building direct relationships with founders, C-suite leaders, and business owners.',
+				'Closed and delivered B2B engagements across fintech, SaaS, property, telecommunications, cleaning services, and accounting outsourcing.',
+				'Led multi-stakeholder projects from discovery through delivery, maintaining clear pipeline visibility and strategic reporting.',
+				'Ran full P&L, managed client retention, and developed proprietary CRM and automation systems to support account growth.',
+				'Served clients including Flow Office Space, OFON, Peakflo, Tentram, Globa Virtuoso, and Lion Logistik.',
+			],
+			skills: ['Enterprise Relationships', 'Bootstrapped Sales', 'C-level Conversations', 'P&L Ownership', 'B2B Sales', 'Pipeline Management', 'CRM Development'],
+		},
+		{
+			...resume.work[4],
+			title: 'Strategic Account Manager',
+			achievements: [
+				'Advised enterprise and growth clients on AI-driven personalization, journey orchestration, and retention strategies.',
+				'Led conversations with marketing, product, and executive stakeholders to align growth platform value with business outcomes.',
+				'Drove expansion metrics: conversion rate, AOV, lead volume, and retention across Southeast Asia accounts.',
+			],
+			skills: ['Enterprise Account Strategy', 'Personalization', 'Retention', 'Cross-functional Collaboration', 'ROI Storytelling'],
+		},
+		{
+			...resume.work[5],
+			title: 'Digital Marketing Specialist',
+			achievements: [
+				'Owned full B2B demand generation and reporting for a customer retention SaaS platform.',
+				'Achieved 144% ROI on paid media across Google, LinkedIn, Facebook, and Quora.',
+				'Built landing pages and email automation to support lead-to-customer conversion.',
+			],
+			skills: ['B2B Demand Generation', 'Paid Media', 'ROI Reporting', 'Email Automation', 'Landing Pages'],
+		},
+		resume.work[6],
+		resume.work[8],
+	],
+
+	skills: [
+		'Enterprise Sales', 'Technical Solutioning', 'Meta Business Messaging', 'WhatsApp Business API', 'Meta Marketing API', 'Conversion API',
+		'AI Agents', 'Product Demos', 'Architecture Workshops', 'CRM/ERP Integrations', 'Customer Onboarding',
+		'C-level Engagement', 'Cross-functional Leadership', 'Pipeline Development', 'ROI Storytelling',
+		'Bahasa Indonesia', 'English', 'P&L Ownership', 'Bootstrapped Sales', 'Agency Operations',
+	],
+};
+
 // Product Marketing Manager variant: positioning, demos, and technical buyer enablement.
 export const productMarketingManagerResume = {
 	...resume,

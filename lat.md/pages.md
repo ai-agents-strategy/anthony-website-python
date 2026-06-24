@@ -71,10 +71,12 @@ Human-facing resume pages with clean layout and a Download PDF button.
 - `/resume/digital-marketing-manager` — full-funnel digital execution
 - `/resume/technical-sales-specialist` — demos, POCs, solution scoping
 - `/resume/enterprise-client-partner` — enterprise AI account growth and strategic partnerships
+- `/resume/enterprise-technical-sales-specialist` — Meta Business Messaging / APAC enterprise technical sales
 
 ### ATS-friendly resumes
 
 - `/resume/ats` — hub listing all variants
+- `/resume/ats/enterprise-technical-sales-specialist`
 - `/resume/ats/enterprise-client-partner` — plain-text Enterprise Client Partner CV
 - `/resume/ats/technical-marketing-lead`
 - `/resume/ats/marketing-manager`
