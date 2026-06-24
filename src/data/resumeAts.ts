@@ -96,14 +96,15 @@ const baseExperience = [
 	},
 	{
 		company: 'TADA',
-		title: 'Digital Marketing Manager',
+		title: 'Digital Marketing Specialist',
 		location: 'Jakarta, Indonesia',
 		start: 'September 2018',
 		end: 'May 2020',
 		bullets: [
-			'Planned and executed B2B lead generation strategies across Google Ads, LinkedIn Ads, Facebook Ads, and Quora Ads.',
-			'Revamped website and rebuilt lead generation funnel; achieved 144% ROI on B2B campaigns.',
-			'Built data visualization reporting systems and managed ROAS and ROI visibility.',
+			'Only digital marketing hire owning strategy, paid media, website, landing pages, email automation, and reporting end-to-end.',
+			'Revamped usetada.com and rebuilt the B2B lead generation funnel.',
+			'Achieved 144% ROI on B2B lead generation across Google, LinkedIn, Facebook, and Quora.',
+			'Built data visualization reporting systems and improved ROAS/ROI visibility for leadership.',
 		],
 	},
 	{
