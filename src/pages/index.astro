@@ -5,9 +5,9 @@ import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import HomeAbout from '../components/HomeAbout.astro';
 import HomeCapabilities from '../components/HomeCapabilities.astro';
+import HomeCaseStudies from '../components/HomeCaseStudies.astro';
 import HomeHero from '../components/HomeHero.astro';
 import HomePostList from '../components/HomePostList.astro';
-import HomeProjectList from '../components/HomeProjectList.astro';
 import { GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 const posts = (await getCollection('posts'))
@@ -15,8 +15,8 @@ const posts = (await getCollection('posts'))
 	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
 	.slice(0, 3);
 
-const projects = (await getCollection('projects'))
-	.filter((p) => p.data.featured)
+const caseStudies = (await getCollection('case-studies'))
+	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
 	.slice(0, 3);
 
 const personSchema = {
@@ -42,7 +42,7 @@ const personSchema = {
 		<main>
 			<HomeHero />
 			<HomeCapabilities />
-			<HomeProjectList projects={projects} />
+			<HomeCaseStudies caseStudies={caseStudies} />
 			<HomePostList posts={posts} />
 			<HomeAbout />
 		</main>

@@ -1,0 +1,97 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+	caseStudies: CollectionEntry<'case-studies'>[];
+}
+
+const { caseStudies } = Astro.props;
+---
+
+<section>
+	<div class="section-header">
+		<h2>Case Studies</h2>
+		<a href="/case-studies">All case studies &rarr;</a>
+	</div>
+	{caseStudies.length > 0 ? (
+		<ul class="case-list">
+			{caseStudies.map((cs) => (
+				<li class="case-card">
+					<h3><a href="/case-studies">{cs.data.title}</a></h3>
+					<p>{cs.data.description}</p>
+				</li>
+			))}
+		</ul>
+	) : (
+		<p class="coming-soon">
+			Before-and-after results from real campaigns — ad spend in, sales out. First case
+			studies are being written up now. Until then, see the <a href="/products">tools behind the work</a>.
+		</p>
+	)}
+</section>
+
+<style>
+	section {
+		margin-bottom: 3.5em;
+	}
+	.section-header {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		margin-bottom: 1.5em;
+		border-bottom: 1px solid rgb(var(--gray-light));
+		padding-bottom: 0.5em;
+	}
+	.section-header h2 {
+		font-size: 1.2em;
+		margin: 0;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		color: rgb(var(--gray));
+	}
+	.section-header a {
+		font-size: 0.9em;
+		color: var(--accent);
+		text-decoration: none;
+	}
+	.section-header a:hover {
+		text-decoration: underline;
+	}
+	.case-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 1.2em;
+	}
+	.case-card {
+		border: 1px solid rgb(var(--gray-light));
+		border-radius: 8px;
+		padding: 1.2em 1.4em;
+	}
+	.case-card h3 {
+		margin: 0 0 0.4em;
+		font-size: 1.05em;
+	}
+	.case-card h3 a {
+		color: rgb(var(--black));
+		text-decoration: none;
+	}
+	.case-card h3 a:hover {
+		color: var(--accent);
+	}
+	.case-card p {
+		margin: 0;
+		color: rgb(var(--gray));
+		font-size: 0.95em;
+	}
+	.coming-soon {
+		color: rgb(var(--gray));
+		line-height: 1.6;
+		max-width: 640px;
+	}
+	.coming-soon a {
+		color: var(--accent);
+	}
+</style>

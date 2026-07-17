@@ -9,13 +9,13 @@ All pages live in `src/pages/`. Static output — no SSR.
 Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead generation, revenue-first, business-owner language):
 1. **Hero** (`HomeHero`) — "Meta ads measured in revenue, not clicks." headline, lead about tracking every lead to the closed sale, two CTAs (primary: /products, secondary: /contact). Person JSON-LD schema in `index.astro` mirrors this (jobTitle: Meta Ads Lead Generation Expert).
 2. **Capabilities** (`HomeCapabilities`) — "How ad budget becomes revenue": four funnel steps (lead quality, tracked to sale, results back to Meta via CAPI, ROAS dashboard) plus why bottom-funnel tracking beats counting leads.
-3. **Projects** (`HomeProjectList`) — featured projects (`featured: true`), up to 3
+3. **Case Studies** (`HomeCaseStudies`) — latest 3 from `case-studies` collection, link to `/case-studies`. Collection is empty for now, so it renders a coming-soon paragraph ("ad spend in, sales out") pointing to `/products`. Cards link to `/case-studies` (no detail route yet).
 4. **Writing** (`HomePostList`) — latest 3 non-draft posts sorted by `publishedAt` desc, link to `/writing`
 5. **About snippet** (`HomeAbout`) — revenue-tracking origin story, Meta Technology Partner, link to `/about`
 
 ## /writing
 
-`src/pages/writing/index.astro` — all non-draft posts, sorted newest first. Shows title, description, date, tags.
+`src/pages/writing/index.astro` — all non-draft posts, sorted newest first. Shows title, description, date, tags. Page description: Meta ads, lead generation, tracking ad spend to revenue — systems mentioned second, per revenue-first language rule.
 
 `src/pages/writing/[...slug].astro` — post detail via `getStaticPaths` over `posts` collection. Renders `BlogPost` layout with post data + `<Content />`.
 
@@ -29,11 +29,15 @@ Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead ge
 
 ## /about
 
-`src/pages/about.astro` — inline page (no layout wrapper). Revenue-first story per [[positioning#Site Positioning]]: owners fly blind past the lead form → I track every lead to the closed sale. Tagline "I run Meta ads that answer one question: what did they earn?". Products list with revenue outcomes, "why this combination works" (runs ads + builds tracking, ROAS from closed sales not platform estimates), CTA box, links to GitHub, LinkedIn, email, writing.
+`src/pages/about.astro` — inline page (no layout wrapper). Revenue-first story per [[positioning#Site Positioning]]: owners fly blind past the lead form → I track every lead to the closed sale.
+
+Tagline "I run Meta ads that answer one question: what did they earn?". Products list with revenue outcomes, "why this combination works" (runs ads + builds tracking, ROAS from closed sales not platform estimates), CTA box, links to GitHub, LinkedIn, email, writing.
 
 ## /products
 
-`src/pages/products.astro` — product grid from `products` collection, grouped by category. Hero "Tools that connect ad spend to revenue" with Meta Technology Partner badge. Tech-note box keeps the stack (technical layer sits below the revenue promise). ROAS-framed contact box.
+`src/pages/products.astro` — product grid from `products` collection, grouped by category. Hero "Tools that connect ad spend to revenue" with Meta Technology Partner badge.
+
+Tech-note box keeps the stack (technical layer sits below the revenue promise). ROAS-framed contact box.
 
 ## /contact
 
@@ -58,7 +62,7 @@ Data lives inline in `src/pages/ats.astro`.
 
 ## /case-studies
 
-`src/pages/case-studies/index.astro` — placeholder. Describes format, points to writing section. Phase 2 work.
+`src/pages/case-studies/index.astro` — placeholder. Format promise: starting point, approach, revenue outcome ("ad spend in, sales out"). Points to products and writing. Phase 2 work.
 
 ## /resume
 
