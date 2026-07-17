@@ -29,11 +29,15 @@ Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead ge
 
 ## /about
 
-`src/pages/about.astro` — inline page (no layout wrapper). Story: sales/marketing → Python. Current focus list. Links to GitHub, LinkedIn, email, writing.
+`src/pages/about.astro` — inline page (no layout wrapper). Revenue-first story per [[positioning#Site Positioning]]: owners fly blind past the lead form → I track every lead to the closed sale. Tagline "I run Meta ads that answer one question: what did they earn?". Products list with revenue outcomes, "why this combination works" (runs ads + builds tracking, ROAS from closed sales not platform estimates), CTA box, links to GitHub, LinkedIn, email, writing.
+
+## /products
+
+`src/pages/products.astro` — product grid from `products` collection, grouped by category. Hero "Tools that connect ad spend to revenue" with Meta Technology Partner badge. Tech-note box keeps the stack (technical layer sits below the revenue promise). ROAS-framed contact box.
 
 ## /contact
 
-`src/pages/contact.astro` — three contact cards: email, GitHub, LinkedIn. No form — direct links for v1.
+`src/pages/contact.astro` — three contact cards: email, GitHub, LinkedIn. No form — direct links for v1. Copy frames the ask as "reports stop at leads and clicks → track to revenue".
 
 ## /ats
 
