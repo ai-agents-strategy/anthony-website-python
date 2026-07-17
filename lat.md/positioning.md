@@ -4,16 +4,17 @@ Public-facing identity and messaging for anthony.id. This positioning drives all
 
 ## Audience
 
-Primary: **founders of lean teams** who need to scale revenue without expanding headcount.
+Primary: **business owners and founders spending on Meta ads for lead generation** who want ad budget judged by revenue, not lead counts.
 
 Secondary: hiring managers at Series B-D international startups looking for bridge roles such as Growth Engineer, Head of MarTech, VP Marketing Tech, or Applied AI — GTM/Revenue Ops.
 
 ## Public identity
 
-- Title: **Technical Marketing Lead | Meta Technology Partner**
-- Tagline: **Marketing automation that scales revenue for lean teams.**
-- Promise: help founders build automated marketing systems so they can grow without hiring a bloated team.
-- Differentiator: ships products and systems, not just advice.
+- Title: **Meta Ads Lead Generation Expert | Meta Technology Partner**
+- Tagline: **Meta ads measured in revenue, not clicks.**
+- Promise: run lead generation tracked to the bottom of the funnel, so owners see the true ROAS of every campaign.
+- Differentiator: builds the tracking himself (Meta API, Conversions API, CRM, dashboards) and ships products, not just advice.
+- Language: **revenue-first, business-owner language.** Technical terms (CAPI, attribution) appear only as proof one level below the headline, always with a plain-language translation.
 
 "Fractional CMO" is used only in underground/client-selling contexts. It must not appear on the public website, LinkedIn, resume, or job applications.
 
@@ -23,8 +24,8 @@ The messaging hierarchy from outcome down to proof.
 
 | Layer | Statement |
 |-------|-----------|
-| Outcome | Scale revenue without expanding headcount. |
-| Mechanism | Automated marketing systems built around attribution, commerce, and search. |
+| Outcome | Know the true revenue return of every ad dollar. |
+| Mechanism | Meta lead generation with bottom-funnel tracking: ad → CRM/WhatsApp follow-up → closed sale → Conversions API back to Meta. |
 | Proof | Three proprietary products — ChatAgent.so, WhyRank, Meta Advertising Analysis Copilot. |
 | Credibility | Meta Technology Partner with direct API integrations. |
 | Personality | Builder, not advisor. Indonesia-based, global mindset. |
@@ -43,6 +44,8 @@ Phrases and positioning that weaken the founder-focused message.
 
 - "Fractional CMO"
 - "Python" as the headline promise (Python is the proof mechanism, not the customer promise)
+- Leads, clicks, CPL, or CTR as the headline metric — revenue is the headline; everything else is an intermediate step
+- "AI workflows" or "marketing automation" as the customer promise (mechanism, not promise)
 - Abstract capability language like "attribution to automation"
 - Heavy jargon without a business translation
 - Positioning that sounds like a generic agency or consulting shop

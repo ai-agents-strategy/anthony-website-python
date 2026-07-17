@@ -6,11 +6,12 @@ All pages live in `src/pages/`. Static output — no SSR.
 
 `src/pages/index.astro`
 
-Sections:
-1. **Hero** — "Python for Marketing" headline, subheadline from `SITE_DESCRIPTION`, two CTAs (primary: Writing, secondary: Open Source)
-2. **Writing** — latest 3 non-draft posts sorted by `publishedAt` desc, link to `/writing`
-3. **Open Source** — featured projects (`featured: true`), up to 3, link to `/open-source`
-4. **About snippet** — two-sentence bio, link to `/about`
+Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead generation, revenue-first, business-owner language):
+1. **Hero** (`HomeHero`) — "Meta ads measured in revenue, not clicks." headline, lead about tracking every lead to the closed sale, two CTAs (primary: /products, secondary: /contact). Person JSON-LD schema in `index.astro` mirrors this (jobTitle: Meta Ads Lead Generation Expert).
+2. **Capabilities** (`HomeCapabilities`) — "How ad budget becomes revenue": four funnel steps (lead quality, tracked to sale, results back to Meta via CAPI, ROAS dashboard) plus why bottom-funnel tracking beats counting leads.
+3. **Projects** (`HomeProjectList`) — featured projects (`featured: true`), up to 3
+4. **Writing** (`HomePostList`) — latest 3 non-draft posts sorted by `publishedAt` desc, link to `/writing`
+5. **About snippet** (`HomeAbout`) — revenue-tracking origin story, Meta Technology Partner, link to `/about`
 
 ## /writing
 
