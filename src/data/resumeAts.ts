@@ -173,6 +173,16 @@ const baseCertifications = [
 	'Mobile App Retention & Management — Insider One',
 	'Maximizing Audiences for PPC Campaigns — CXL',
 	'Google Ads — CXL',
+	'Google Ads Display Certification — Google Digital Academy',
+	'Google Ads Search Certification — Google',
+	'Google Analytics Individual Qualification — Google Digital Academy',
+	'Advanced Google Analytics — Google',
+	'Google Analytics for Beginners — Google',
+	'Google Ads Fundamentals — Google',
+	'Introduction to Data Studio — Google',
+	'Social Media Certified — HubSpot Academy',
+	'Inbound Certified — HubSpot Academy',
+	'Learning How to Learn — Coursera',
 ];
 
 const baseLanguages = [
@@ -611,7 +621,7 @@ Fluent in Bahasa Indonesia and English. Comfortable in technical architecture co
 				title: 'Founder',
 				location: 'Jakarta, Indonesia',
 				start: '2024',
-				end: null,
+				end: 'Present',
 				bullets: [
 					'Defined product concept, positioning, and use-case workflows for an internal SEO strategist platform.',
 					'Built knowledge graph engine to identify topical authority opportunities and content coverage gaps.',
@@ -675,7 +685,7 @@ Fluent in Bahasa Indonesia and English. Comfortable in technical architecture co
 				title: 'Founder',
 				location: 'Jakarta, Indonesia',
 				start: '2024',
-				end: null,
+				end: 'Present',
 				bullets: [
 					'Developed graph-based content coverage scoring to prioritize SEO experiments.',
 					'Built knowledge graph models to identify topical authority gaps and content opportunities.',

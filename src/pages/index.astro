@@ -8,6 +8,8 @@ import HomeCapabilities from '../components/HomeCapabilities.astro';
 import HomeCaseStudies from '../components/HomeCaseStudies.astro';
 import HomeHero from '../components/HomeHero.astro';
 import HomePostList from '../components/HomePostList.astro';
+import HomeProduct from '../components/HomeProduct.astro';
+import ogImage from '../assets/og-image.png';
 import { GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
 const posts = (await getCollection('posts'))
@@ -34,7 +36,7 @@ const personSchema = {
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} image={ogImage} />
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 	</head>
 	<body>
@@ -42,6 +44,7 @@ const personSchema = {
 		<main>
 			<HomeHero />
 			<HomeCapabilities />
+			<HomeProduct />
 			<HomeCaseStudies caseStudies={caseStudies} />
 			<HomePostList posts={posts} />
 			<HomeAbout />

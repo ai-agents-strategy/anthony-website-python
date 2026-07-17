@@ -2,9 +2,9 @@ export const resume = {
 	name: 'Anthony Christmantoro',
 	title: 'Technical Marketing Lead',
 	subtitle: 'Marketing systems, attribution, and AI-powered commerce for revenue growth',
-	location: 'Jakarta, Indonesia (Open to remote work and relocation)',
+	location: 'Jakarta, Indonesia',
 	locationLink: 'https://www.google.com/maps/place/Jakarta,+Indonesia',
-	about: 'Marketing operator turned product builder. 10+ years across B2B sales, digital marketing, growth platforms, and AI commerce. Open to global remote roles and relocation.',
+	about: 'Marketing operator turned product builder. 10+ years across B2B sales, digital marketing, growth platforms, and AI commerce.',
 	summary: `I help teams scale revenue without scaling headcount by building marketing systems that automate repetitive work and surface the data that actually drives decisions.
 
 My background spans B2B sales, digital marketing execution, growth platform consulting (Insider, TADA), BNPL fintech during Indonesia's OJK regulatory shift, and running my own agency and AI product studio. Several early roles were at startups affected by pandemic-era funding cycles and fintech regulation changes; each transition expanded my scope into larger-scale growth, martech, and B2B SaaS.
@@ -174,6 +174,16 @@ Currently building ChatAgent.so, a WhatsApp commerce platform that helps busines
 		'Mobile App Retention & Management — Insider One',
 		'Maximizing Audiences for PPC Campaigns — CXL',
 		'Google Ads — CXL',
+		'Google Ads Display Certification — Google Digital Academy',
+		'Google Ads Search Certification — Google',
+		'Google Analytics Individual Qualification — Google Digital Academy',
+		'Advanced Google Analytics — Google',
+		'Google Analytics for Beginners — Google',
+		'Google Ads Fundamentals — Google',
+		'Introduction to Data Studio — Google',
+		'Social Media Certified — HubSpot Academy',
+		'Inbound Certified — HubSpot Academy',
+		'Learning How to Learn — Coursera',
 	],
 	languages: [
 		'Indonesian — Native / Bilingual',
