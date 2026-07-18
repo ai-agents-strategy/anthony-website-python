@@ -83,7 +83,7 @@ If your marketing website needs to rank, load fast, and stay cheap to run, Astro
 
 You do not need to rewrite everything at once. You just need to prove that a lighter site performs better for your specific goals.
 
-For us, the bet paid off. The marketing site is faster, cheaper to host, and easier for search engines to understand. That is exactly what a bootstrapped team needs when paid ads are not an option.
+For us, the bet paid off. The marketing site is faster, cheaper to host, and easier for search engines to understand. That is exactly what a bootstrapped team needs when paid ads are not an option. For the SEO strategy that sits on top of this infrastructure, see [how we built WHYRANK to stop chasing keywords and start building topical authority](/writing/whyrank-keyword-rank-topical-authority/). And for the automated sitemap system that keeps search engines from missing new pages, see [how we stopped updating sitemaps by hand](/writing/seo-automation-visual-sitemap/).
 
 ---
 

@@ -10,7 +10,7 @@ If your Meta Ads Manager says ROAS is 5x but your accountant says the month was 
 
 The uncomfortable truth is that ROAS in Ads Manager is not a business metric. It is a platform metric. It is built to show Meta in the best possible light, which often means taking credit for sales that would have happened anyway, ignoring refunds, and counting revenue at the moment of the event instead of when the money actually arrives.
 
-Business owners know this instinctively. They look at the dashboard, see a big green number, then look at the bank account and feel something does not add up. They are right.
+Business owners know this instinctively. They look at the dashboard, see a big green number, then look at the bank account and feel something does not add up. They are right. The root cause is often that [the account is still optimized for cheap leads, not buyer behavior](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
 
 ## What ROAS actually measures in Ads Manager
 
@@ -98,7 +98,7 @@ Even with better internal tracking, Meta still matters because that is where the
 
 ## What to tell your team
 
-The next time someone reports ROAS, ask three questions.
+The next time someone reports ROAS, ask three questions. If you are in a monthly agency review, [these five questions](/writing/five-questions-meta-ads-agency-monthly/) will move the whole conversation to revenue.
 
 - "Is this event revenue or banked revenue?"
 - "Have we removed returns, refunds, and failed payments?"

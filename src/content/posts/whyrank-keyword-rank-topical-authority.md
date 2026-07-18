@@ -131,4 +131,4 @@ Then check how many of those ten questions have dedicated articles on your site.
 
 If the answer is fewer than six, you do not have an SEO problem. You have a **coverage problem**. And coverage is something you can fix deliberately, one article at a time.
 
-That is what WHYRANK is teaching us every day. Rank #1 is not luck. It is the visible tip of an invisible structure called topical authority.
+That is what WHYRANK is teaching us every day. Rank #1 is not luck. It is the visible tip of an invisible structure called topical authority. For the technical infrastructure that makes all of this crawlable and indexable, see [how we automated our visual sitemap](/writing/seo-automation-visual-sitemap/) — and for the site performance decisions that made our content rankable in the first place, see [why we moved ChatAgent from Next.js to Astro](/writing/why-we-moved-chatagent-from-nextjs-to-astro/).

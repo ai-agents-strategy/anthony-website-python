@@ -70,7 +70,7 @@ This is exactly how I think about [ChatAgent.so](https://www.chatagent.so). It i
 
 I now think of a healthy business as three layers stacked together.
 
-**Digital marketing finds demand.** It tells the right people that a solution exists, in the moment they care about the problem. But marketing cannot create demand out of nothing. It can only accelerate what is already there.
+**Digital marketing finds demand.** It tells the right people that a solution exists, in the moment they care about the problem. But marketing cannot create demand out of nothing. It can only accelerate what is already there. For the businesses I work with, [that means Meta ads measured by revenue per campaign, not cost per lead](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
 
 **Technology fulfills demand.** It handles the repetitive parts of delivery so the human side of the business can focus on judgment, relationships, and quality. Technology does not replace operations. It makes operations scalable.
 

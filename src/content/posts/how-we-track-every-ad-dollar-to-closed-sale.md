@@ -16,9 +16,9 @@ Here is the simplest version that works.
 
 ## Why this matters more than any dashboard
 
-Dashboards summarize. They smooth over the messy reality of how customers actually buy. A dashboard can tell you that a campaign produced a 4x ROAS. It cannot tell you that half those purchases were canceled, three were refunds, and the largest customer came back through a direct message two weeks after first clicking the ad.
+Dashboards summarize. They smooth over the messy reality of how customers actually buy. A dashboard can tell you that a campaign produced a [4x ROAS](/writing/real-reason-meta-ads-roas-looks-wrong/). It cannot tell you that half those purchases were canceled, three were refunds, and the largest customer came back through a direct message two weeks after first clicking the ad.
 
-The goal of source tracking is not to create a prettier report. It is to make the path from ad spend to revenue visible enough that you can make better decisions.
+The goal of source tracking is not to create a prettier report. It is to make the path from ad spend to revenue visible enough that you can make better decisions. Before building a tracking system, it helps to understand exactly why the ROAS number in Ads Manager often bears little resemblance to the number in your bank account — that gap is explained in [the real reason your Meta ads ROAS looks wrong](/writing/real-reason-meta-ads-roas-looks-wrong/).
 
 When the path is visible, you know:
 - Which campaigns produce customers, not just conversations
@@ -102,12 +102,14 @@ If you do not have this system yet, start small. Do not build a custom platform.
 
 The rule: every new lead gets a source, and the source is updated at qualification, quotation, and payment.
 
-Once the spreadsheet proves the value, move to a CRM. Once the CRM is consistent, connect it back to Meta through the Conversions API. Each layer adds accuracy, but the first layer adds most of the value.
+Once the spreadsheet proves the value, move to a CRM. Once the CRM is consistent, connect it back to Meta through the Conversions API. Each layer adds accuracy, but the first layer adds most of the value. The reporting side of this — [how to pull all that attributed revenue data into a clean weekly summary](/writing/automating-marketing-reports-with-python/) — is worth automating early.
+
+Once the attribution data is clean, the next step is making sure campaigns are optimized for revenue outcomes rather than lead volume. That campaign-level redesign is covered in [how to stop optimizing Meta ads for cheap leads](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
 
 ## The real ROI of attribution
 
 The return on investment is not just better reports. It is better decisions.
 
-You stop spending on campaigns that fill the funnel but empty the wallet. You start scaling campaigns that produce your best customers. You stop celebrating cost per lead and start celebrating revenue per ad dollar.
+You stop spending on campaigns that [fill the funnel but empty the wallet](/writing/stop-optimizing-meta-ads-for-cheap-leads/). You start scaling campaigns that [produce your best customers, not just cheap leads](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/). You stop celebrating cost per lead and start celebrating revenue per ad dollar.
 
 Most importantly, you stop guessing. You know which ad dollars came back as revenue. That changes how you run the whole business.

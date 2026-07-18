@@ -6,15 +6,15 @@ tags: ["python-for-marketing", "getting-started"]
 featured: true
 ---
 
-For most of my career, my tools were a CRM, a spreadsheet, and whatever marketing platform the company was paying for. I was good at the job. I understood pipelines, campaigns, and customer behavior. But every month, building the performance report took three to four hours of copy-pasting, reformatting, and praying that the formulas didn't break.
+For most of my career, my tools were a CRM, a spreadsheet, and whatever marketing platform the company was paying for. I was good at the job. I understood pipelines, campaigns, and customer behavior — though not yet [how to connect ad spend to the customers who actually paid](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/). But every month, building the performance report took three to four hours of copy-pasting, reformatting, and praying that the formulas didn't break.
 
-At some point I got tired of that. I started learning Python.
+At some point I got tired of that. I started learning Python. [Here is the full story of how that changed Monday mornings](/writing/how-i-reduced-weekly-reporting-from-3-hours-to-90-seconds/).
 
 ## What changed
 
 The first script I wrote did one thing: pulled a CSV from Google Sheets, cleaned the column names, and output a formatted summary table. It took me a week to write. It saved me about 90 minutes per week.
 
-That ratio felt absurd at the time — a week of learning to save 90 minutes? But I kept going, and the ratio flipped fast. By month three, I had replaced most of my manual reporting with scripts that ran in seconds. By month six, I was building things I didn't know were possible.
+That ratio felt absurd at the time — a week of learning to save 90 minutes? But I kept going, and the ratio flipped fast. By month three, I had replaced most of my manual reporting with scripts that ran in seconds. By month six, I was building things I didn't know were possible. The first real project was [automating the full marketing report — CRM, ads, and analytics merged into one output](/writing/automating-marketing-reports-with-python/).
 
 ## What Python is actually for (in marketing)
 

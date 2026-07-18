@@ -8,7 +8,7 @@ featured: false
 
 In 2021 I left a salary to build my own company.
 
-My bet was simple: digital marketing could generate demand, and demand would convert into revenue. That was true in theory. What I missed was the infrastructure between demand and revenue.
+My bet was simple: digital marketing could generate demand, and demand would convert into revenue. That was true in theory. What I missed was the infrastructure between demand and revenue — [the system that connects leads back to their ad source and tracks them through to payment](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
 
 Five years later I had a clean dataset to examine.
 
@@ -18,7 +18,7 @@ Five years later I had a clean dataset to examine.
 
 The gap was not creative quality. The gap was commercial velocity. Most leads were interested. Few were ready to decide. The funnel top was full. The funnel bottom was leaking.
 
-This is the kind of problem a marketing lead solves with more ads. A Head of Growth solves with better qualification.
+This is the kind of problem a marketing lead solves with more ads — [more ads optimized for the wrong metric](/writing/stop-optimizing-meta-ads-for-cheap-leads/). A Head of Growth solves with better qualification.
 
 ## The real metric: sales velocity, not lead volume
 
@@ -69,7 +69,7 @@ Rp 14 juta and 2.000 leads looks efficient on the surface. Underneath, it was a 
 
 Most conversations ended in inquiry, not decision. The funnel was generating demand for a product that a large share of that demand did not need urgently enough to buy.
 
-This is where CAC analysis becomes dangerous. If I divided total spend by customers acquired, the number might look acceptable. But if I divided spend by qualified opportunities that closed within 90 days, the picture changed completely.
+This is where CAC analysis becomes dangerous. If I divided total spend by customers acquired, the number might look acceptable. But if I divided spend by qualified opportunities that closed within 90 days, the picture changed completely. This is the difference that [CPQL and CAC](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/) make visible.
 
 Marketing metrics flatter you. Revenue metrics correct you.
 

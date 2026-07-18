@@ -60,9 +60,9 @@ The 2024 loss taught me three things I wish I had acted on earlier.
 
 **Hire slowly, fire quickly.** Bad-fit hires cost more than empty seats. The time spent managing around someone who does not fit the stage of the company drains energy from the people who do.
 
-**Build revenue before infrastructure.** It is tempting to set up the perfect systems before selling. But infrastructure without revenue is just overhead. Revenue tells you which systems are worth building.
+**Build revenue before infrastructure.** It is tempting to set up the perfect systems before selling. But infrastructure without revenue is just overhead. Revenue tells you which systems are worth building. I explored this further in [why technology is not the business — demand is](/writing/technology-is-not-the-business-demand-is/).
 
-These sound obvious. They were not obvious to me while I was inside the pressure of trying to make it work.
+These sound obvious. They were not obvious to me while I was inside the pressure of trying to make it work. For the data side of that story — five years, 2.000 leads, and what the numbers were hiding — [this growth audit goes into the details](/writing/lima-tahun-founder-2000-leads-conversion/).
 
 ## Who should start a company?
 

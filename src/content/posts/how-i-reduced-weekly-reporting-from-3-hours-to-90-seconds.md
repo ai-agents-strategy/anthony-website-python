@@ -94,7 +94,7 @@ Total time: **~10 minutes**, mostly spot-checking. The actual report generation 
 But the bigger change is not the time saved. It's what happens **after** the report is done.
 
 I now spend that recovered time on:
-- **Analysis:** Why did ROAS drop in Week 23?
+- **Analysis:** Why did [ROAS](/writing/real-reason-meta-ads-roas-looks-wrong/) drop in Week 23?
 - **Experimentation:** What if we shifted 20% of Meta budget to Google?
 - **Conversation:** Actually discussing the numbers with leadership instead of rushing through them
 
@@ -167,7 +167,7 @@ Each of these builds on the same principle: **reduce manual work, increase decis
 
 ## The Real Lesson
 
-I didn't learn Python to become a developer. I learned Python because I was tired of losing Monday mornings to a computer that could do the work for me.
+I didn't learn Python to become a developer. I learned Python because I was tired of losing Monday mornings to a computer that could do the work for me. If you're just getting started, [here's why I started learning Python for marketing](/writing/why-learning-python-for-marketing/) — and what shifted when I stopped thinking like an engineer.
 
 The best automation projects don't start with code. They start with **annoyance**.
 
@@ -177,6 +177,6 @@ The goal is not elegant code. The goal is **never doing that manual work again.*
 
 ---
 
-**The code:** [marketing-report-automation on GitHub](https://github.com/christmantoro/marketing-report-automation)
+**The code:** [marketing-report-automation on GitHub](https://github.com/christmantoro/marketing-report-automation) · **The technical walkthrough:** [Automating Marketing Reports with Python](/writing/automating-marketing-reports-with-python/)
 
 **Want the same result for your team?** I work with marketing teams to automate reporting, build analytics dashboards, and replace manual data work with Python-powered workflows. [Start a conversation →](/contact)

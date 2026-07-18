@@ -30,11 +30,11 @@ The real metric is not how many people entered the funnel. It is how many people
 
 There are three numbers every business owner should ask for before approving another month of spend.
 
-**Cost per qualified lead.** Not cost per conversation. Cost per lead that the sales team would actually want to follow up with. This requires a definition of qualified that is written down, not guessed.
+**[Cost per qualified lead](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/).** Not cost per conversation. Cost per lead that the sales team would actually want to follow up with. This requires a definition of qualified that is written down, not guessed.
 
 **Cost per sale.** How much ad spend does it take to produce one confirmed customer? This is the number that should sit next to your margin. If it costs more to acquire a customer than you earn from them, the campaign is broken, no matter how cheap the leads look.
 
-**Revenue per ad dollar.** This is ROAS without the confusion. Total revenue traced back to the campaign divided by total spend. Not estimated. Not modeled. Actually tracked from click to invoice.
+**Revenue per ad dollar.** This is ROAS without the confusion. Total revenue traced back to the campaign divided by total spend. Not estimated. Not modeled. [Actually tracked from click to invoice](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
 
 When these three numbers replace cost per lead in your reports, the conversation changes. You stop asking the agency to get more leads and start asking them to find better ones.
 
@@ -68,7 +68,7 @@ This is how a campaign becomes a revenue machine instead of a lead machine.
 
 ## What to ask your agency or team
 
-If someone else runs your ads, these questions will change the dynamic of your next meeting.
+If someone else runs your ads, [these five questions](/writing/five-questions-meta-ads-agency-monthly/) will change the dynamic of your next meeting.
 
 - "Which campaigns produced confirmed sales last month, and what was the revenue per campaign?"
 - "What percentage of our leads made it to quotation or sale?"
@@ -92,6 +92,6 @@ Open your last Meta report. Replace every mention of cost per lead with one of t
 
 If you cannot fill in those numbers, your account is optimized for activity, not outcomes.
 
-That is fixable. But the fix starts with the business owner deciding what the real goal is. Not more leads. More customers. Not lower cost per click. Higher return on ad spend measured in actual money.
+That is fixable. But the fix starts with the business owner deciding what the real goal is. Not more leads. More customers. Not lower cost per click. [Higher return on ad spend](/writing/real-reason-meta-ads-roas-looks-wrong/) measured in actual money.
 
 The businesses I work with that made this shift stopped arguing about the color of the creative and started arguing about which campaigns to scale. That is the conversation that produces growth.

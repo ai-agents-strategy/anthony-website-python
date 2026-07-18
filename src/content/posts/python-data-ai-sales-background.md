@@ -10,13 +10,13 @@ When I started learning Python, I tried to think like an engineer. I learned abo
 
 Eventually I stopped trying to think like an engineer. I started using Python the way I would use a spreadsheet — as a tool that solves a specific problem I already understand.
 
-That reframe changed everything.
+That reframe changed everything. If you want the before/after story of what this looked like in practice, [here's how the first script saved me 90 minutes a week](/writing/why-learning-python-for-marketing/).
 
 ## How salespeople think about data
 
 People who grew up in sales think about data in a specific way:
 
-- **Revenue is the north star.** Every metric connects back to it.
+- **Revenue is the north star.** Every metric connects back to it — though most ad dashboards [still report the wrong ones](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/).
 - **Pipeline is the unit of work.** Not tasks, not tickets — opportunities with probabilities and values.
 - **Time is the constraint.** Forecasting matters because we need to make decisions before we have complete information.
 - **Relationships have signal.** Who talked to whom, how often, and what happened next tells you more than most dashboards.
@@ -35,7 +35,7 @@ Python does that. And once you can do that, you start seeing more:
 - Which lead sources convert at higher rates over longer time windows
 - Where in the funnel deals stall and why
 
-These are questions a sales or marketing person already asks. Python just makes them faster to answer.
+These are questions a sales or marketing person already asks. Python just makes them faster to answer. The hardest one — [which campaigns produce paying customers, not just clicks](/writing/stop-optimizing-meta-ads-for-cheap-leads/) — requires connecting ad data to CRM to payment.
 
 ## Where AI fits
 

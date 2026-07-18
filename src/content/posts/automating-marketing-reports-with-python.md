@@ -10,7 +10,7 @@ Every week, the same ritual. Open the CRM export. Open the ads platform export. 
 
 Three hours. Every week. Without fail.
 
-I automated this with Python. Now it takes about four minutes to run the script, verify the output, and send the report. Here's how.
+I automated this with Python. Now it takes about four minutes to run the script, verify the output, and send the report. Here's how. If you want the more personal story of [why I started learning Python in the first place](/writing/why-learning-python-for-marketing/), that's the beginning.
 
 ## The core problem
 
@@ -72,9 +72,9 @@ Writing the script was not the hard part. The hard part was:
 
 The script writes a formatted Excel file with:
 
-- Weekly summary table (revenue, spend, ROAS, clicks)
+- Weekly summary table (revenue, spend, [ROAS](/writing/real-reason-meta-ads-roas-looks-wrong/), clicks)
 - Campaign breakdown
-- Source attribution summary
+- [Source attribution summary](/writing/how-we-track-every-ad-dollar-to-closed-sale/)
 - A simple chart showing spend vs revenue over time
 
 The whole thing runs in under 60 seconds. The output is ready to share without any manual formatting.

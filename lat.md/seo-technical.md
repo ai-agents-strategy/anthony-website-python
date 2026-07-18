@@ -46,9 +46,9 @@ Four posts were over limit and shortened (slugs/URLs unchanged): `stop-optimizin
 Status: **Done**. `BlogPost.astro` now passes `` `${title} — Anthony` `` to `BaseHead`, matching about/products/projects pages.
 
 ### Sitemap missing lastmod
-Status: **Open**. `@astrojs/sitemap` output in `dist/sitemap-0.xml` has no `lastmod` per URL.
+Status: **Done**. `astro.config.mjs` reads post frontmatter at build time via `node:fs` and maps each slug to its `updatedAt` or `publishedAt` date.
 
-Wire `serialize()` to use frontmatter `publishedAt`/`updatedAt` so crawlers get a freshness signal.
+The `serialize()` callback matches `/writing/[slug]/` URLs and injects `lastmod`. Non-post pages are returned unchanged.
 
 ### Non-post files in src/content/posts/
 Status: **Done**. `CLAUDE.md` (duplicate of root) and `lat.md/` (stray lat.md init) were inside `src/content/posts/`. The content glob `**/*.{md,mdx}` would pick them up, failing Zod schema validation and breaking the build. Both removed.
@@ -70,6 +70,11 @@ Page-level issues around indexable but low-value content.
 Status: **Done**. `src/pages/case-studies/index.astro` now passes `noindex` to `BaseHead`, and the sitemap `filter` in `astro.config.mjs` excludes it from `sitemap-index.xml`.
 
 Still linked from nav — left as-is, that's an IA decision rather than a technical SEO fix.
+
+### No internal linking between pillar posts
+Status: **Done**. Added cross-links across all four [[pages#Pages#/writing#Revenue-first pillar posts]].
+
+Each post links out to two related pillar posts at contextually relevant paragraphs — not as a trailing block. Every pillar post now receives inbound links from at least two others.
 
 ## Already solid (no action needed)
 

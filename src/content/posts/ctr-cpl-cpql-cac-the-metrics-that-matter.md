@@ -79,7 +79,7 @@ They test more hooks. They widen targeting. They lower the barrier to become a l
 
 But behind the dashboard, the sales team is drowning. They spend their days following up with people who downloaded a free PDF but have no real problem to solve. Conversion falls. Morale falls. The founder wonders why revenue is not growing even though "marketing is working."
 
-This is the hidden cost of incomplete metrics. You optimize what you measure. If you only measure the top of the funnel, you build a machine that fills it with noise.
+This is the hidden cost of incomplete metrics. You optimize what you measure. If you only measure the top of the funnel, you build a machine that fills it with noise. The fix is [redesigning the account around revenue from click to closed sale](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
 
 For a lean team, that is fatal. You cannot afford a sales person who spends half their week disqualifying leads that marketing should have filtered out at the start.
 
@@ -111,7 +111,7 @@ You stop celebrating cheap leads that never buy. You stop blaming creative when 
 
 You also stop asking your marketing team to "get more leads" and start asking them to "get more customers at a CAC that works."
 
-That shift changes everything. It aligns the team with revenue. It makes creative, media buying, landing pages, and sales all work toward the same number.
+That shift changes everything. It aligns the team with revenue. It makes creative, media buying, landing pages, and sales all work toward the same number. Closing the loop requires [connecting every lead back to its source through to the final payment](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
 
 ## A simple example
 
