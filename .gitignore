@@ -22,6 +22,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# obsidian vault settings
+.obsidian/
 .claude
 .mcp.json
 
