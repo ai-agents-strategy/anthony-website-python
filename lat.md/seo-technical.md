@@ -9,7 +9,12 @@ Issues that affect whether crawlers can find, fetch, and trust the site's pages.
 ### Missing robots.txt
 Status: **Done**. Added `public/robots.txt` with `Sitemap:` directive.
 
-Bing in particular only discovers the sitemap via `robots.txt`, not the `<link rel="sitemap">` tag most crawlers ignore. Fix: add `public/robots.txt` with `User-agent: *`, `Allow: /`, `Sitemap: https://anthony.id/sitemap-index.xml`.
+Bing in particular only discovers the sitemap via `robots.txt`, not the `<link rel="sitemap">` tag most crawlers ignore. Fix: add `public/robots.txt` with `User-agent: *`, `Allow: /`, `Sitemap: https://www.anthony.id/sitemap-index.xml`.
+
+### robots.txt Sitemap URL mismatch with site config
+Status: **Done**. `public/robots.txt` used `https://anthony.id/...` while `astro.config.mjs` declared `site: 'https://www.anthony.id'`.
+
+Updated `robots.txt` to `https://www.anthony.id/sitemap-index.xml` so the origin matches the canonical site value.
 
 ### Missing Person/Organization JSON-LD
 Status: **Done**. Added `Person` JSON-LD (name, jobTitle, sameAs GitHub/LinkedIn) to `src/pages/index.astro`.
@@ -25,9 +30,9 @@ Title, description, and social-card issues that affect SERP and share-card prese
 Status: **Done**. `BaseHead.astro` now accepts a `type` prop; `BlogPost.astro` passes `type="article"` plus `article:published_time`/`article:modified_time`.
 
 ### Same generic OG/Twitter image on every page
-Status: **Open**. `FallbackImage` in `src/components/BaseHead.astro` is `blog-placeholder-1.jpg`, used site-wide since no page passes a custom `image` prop.
+Status: **Partial**. `FallbackImage` in `src/components/BaseHead.astro` is now `og-image.png` (1200×630 branded PNG), replacing the old `blog-placeholder-1.jpg` placeholder.
 
-Every shared link looks identical. Needs per-page/post images or at minimum a branded 1200x630 default — needs design assets, not a code-only fix.
+The branded default satisfies the minimum bar. Full fix — per-post images — still needs design assets, not a code-only change.
 
 ### Homepage meta description too long
 Status: **Done**. `SITE_DESCRIPTION` in `src/consts.ts` trimmed to 148 chars.
