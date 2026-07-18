@@ -24,6 +24,9 @@ Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead ge
 Pillar content that explains Meta advertising as a revenue discipline rather than a traffic game. Each article targets business owners and decision-makers who pay for ads but need clearer ties to actual sales.
 
 - `/writing/stop-optimizing-meta-ads-for-cheap-leads` — Business-owner guide to redesigning Meta campaigns around cost per qualified lead, cost per sale, and revenue per ad dollar instead of vanity lead volume.
+- `/writing/real-reason-meta-ads-roas-looks-wrong` — Why platform ROAS diverges from bank-account ROAS, and how to build source tracking that survives every handoff.
+- `/writing/five-questions-meta-ads-agency-monthly` — Five monthly questions that move agency reviews from CTR and reach to revenue per campaign and lead-to-sale conversion.
+- `/writing/how-we-track-every-ad-dollar-to-closed-sale` — Practical four-checkpoint attribution system from first ad click to confirmed payment.
 
 ## /open-source
 
