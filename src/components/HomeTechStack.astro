@@ -1,0 +1,78 @@
+---
+const tools = [
+	{ name: 'Google Colab', category: 'Analysis' },
+	{ name: 'Python', category: 'Analysis' },
+	{ name: 'Looker Studio', category: 'Reporting' },
+	{ name: 'BigQuery', category: 'Data' },
+	{ name: 'GA4', category: 'Analytics' },
+	{ name: 'HubSpot', category: 'CRM' },
+	{ name: 'dbt', category: 'Data' },
+	{ name: 'Notion', category: 'Ops' },
+];
+---
+
+<section class="tech-stack">
+	<div class="section-header">
+		<h2>Tech Stack</h2>
+	</div>
+	<p class="intro">Tools I use day-to-day as a Technical Fractional CMO.</p>
+	<ul class="tools">
+		{tools.map((t) => (
+			<li>
+				<span class="tool-name">{t.name}</span>
+				<span class="tool-cat">{t.category}</span>
+			</li>
+		))}
+	</ul>
+</section>
+
+<style>
+	.tech-stack {
+		margin-bottom: 3em;
+	}
+	.section-header {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		margin-bottom: 1em;
+		border-bottom: 1px solid rgb(var(--gray-light));
+		padding-bottom: 0.5em;
+	}
+	.section-header h2 {
+		font-size: 1.2em;
+		margin: 0;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		color: rgb(var(--gray));
+	}
+	.intro {
+		color: rgb(var(--gray));
+		font-size: 0.95em;
+		margin-bottom: 1.2em;
+	}
+	.tools {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6em;
+	}
+	.tools li {
+		display: flex;
+		align-items: center;
+		gap: 0.4em;
+		background: rgb(var(--gray-light), 0.5);
+		border-radius: 6px;
+		padding: 0.4em 0.8em;
+		font-size: 0.9em;
+	}
+	.tool-name {
+		font-weight: 600;
+		color: rgb(var(--black));
+	}
+	.tool-cat {
+		color: rgb(var(--gray));
+		font-size: 0.8em;
+	}
+</style>
