@@ -1,63 +1,81 @@
 ---
 title: "Python and AI Through a Sales Lens"
-description: "Most Python content is written for engineers. Here's how I frame it for people who think in revenue, pipelines, and customer behavior."
+description: "Sales teams think in pipeline stages and win rates. Here is what happens when you apply that thinking to Meta ads data using Python and AI."
 publishedAt: 2026-06-14
-tags: ["python-for-marketing", "ai", "perspective"]
+updatedAt: 2026-07-18
+tags: ["meta ads", "attribution", "revenue tracking", "ai", "sales pipeline"]
 featured: false
 ---
 
-When I started learning Python, I tried to think like an engineer. I learned about classes, modules, and design patterns. I read about separation of concerns and clean architecture. None of it stuck, because I kept asking the same question: what does this have to do with closing deals and hitting targets?
+A salesperson does not look at a campaign report and ask "what was the CPM?"
 
-Eventually I stopped trying to think like an engineer. I started using Python the way I would use a spreadsheet — as a tool that solves a specific problem I already understand.
+They ask: where in the funnel are we losing them?
 
-That reframe changed everything. If you want the before/after story of what this looked like in practice, [here's how the first script saved me 90 minutes a week](/writing/why-learning-python-for-marketing/).
+That question changes everything. Impressions and clicks are the top of the funnel — awareness. The bottom is a signed contract or a paid invoice. Most Meta reporting lives at the top. Sales thinking starts at the bottom and works back.
 
-## How salespeople think about data
+After years in B2B sales before running Meta ads, this is still the lens I use. Python and AI are the tools that make it practical at scale. But the thinking comes from sales.
 
-People who grew up in sales think about data in a specific way:
+## What a sales pipeline has that Meta reporting doesn't
 
-- **Revenue is the north star.** Every metric connects back to it — though most ad dashboards [still report the wrong ones](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/).
-- **Pipeline is the unit of work.** Not tasks, not tickets — opportunities with probabilities and values.
-- **Time is the constraint.** Forecasting matters because we need to make decisions before we have complete information.
-- **Relationships have signal.** Who talked to whom, how often, and what happened next tells you more than most dashboards.
+A sales pipeline has stages. Every lead is somewhere: qualified, quoted, in negotiation, won, lost. The pipeline tells you not just how many leads you have, but where they are and why they moved or stalled.
 
-This is a coherent mental model. It's just not the mental model that most data tools were built for.
+Meta reporting has events. Impressions, clicks, leads, purchases. Each event is counted, not connected. A lead that entered and never qualified looks identical to a lead that entered and became a customer — until you look at what happened after the click.
 
-## Where Python fits
+The moment you connect event-level ad data with stage-level sales data, you stop asking "how many leads did we generate?" and start asking "where are we losing the leads we generate?"
 
-Python is useful to me because it can work with *my* data in *my* mental model.
+That shift produces better decisions than any creative test or bid adjustment.
 
-I don't need to restructure my thinking to fit the tool. I need a tool that can pull CRM data, calculate pipeline coverage, flag deals that haven't been touched in 14 days, and format everything into a table I can act on.
+## Building a Meta ads funnel with real stages
 
-Python does that. And once you can do that, you start seeing more:
+Here is the funnel I use for lead generation campaigns.
 
-- Which campaigns actually generate pipeline, not just leads
-- Which lead sources convert at higher rates over longer time windows
-- Where in the funnel deals stall and why
+1. **Ad click** — Meta's data. The campaign paid for this.
+2. **Conversation started** — WhatsApp chat opened, lead form submitted, or call initiated.
+3. **Qualified** — Sales confirmed the lead has the problem, the budget, and the timeline.
+4. **Quoted** — A proposal or price was sent.
+5. **Won** — Invoice paid.
 
-These are questions a sales or marketing person already asks. Python just makes them faster to answer. The hardest one — [which campaigns produce paying customers, not just clicks](/writing/stop-optimizing-meta-ads-for-cheap-leads/) — requires connecting ad data to CRM to payment.
+Every stage has a conversion rate. The product of all five is your true click-to-revenue rate — the number that tells you whether a campaign actually made money, not whether it generated activity.
 
-## Where AI fits
+```python
+def calculate_funnel_rates(funnel_df):
+    stages = ['clicks', 'conversations', 'qualified', 'quoted', 'won']
+    rates = {}
 
-The AI tools I use most are not the big flashy ones. They're the quiet ones:
+    for i in range(1, len(stages)):
+        prev = funnel_df[stages[i-1]].sum()
+        curr = funnel_df[stages[i]].sum()
+        rates[f'{stages[i-1]}_to_{stages[i]}'] = round(curr / prev, 3) if prev > 0 else 0
 
-**LLMs for text classification.** I have a script that reads through CRM notes and tags them by topic — competitive mentions, pricing objections, timeline uncertainty. Manually categorizing 500 notes takes hours. An LLM does it in a minute.
+    rates['click_to_won'] = (
+        funnel_df['won'].sum() / funnel_df['clicks'].sum()
+        if funnel_df['clicks'].sum() > 0 else 0
+    )
+    return rates
+```
 
-**Embeddings for similarity search.** I can find deals that look like a deal that closed — same industry, similar objections, similar timeline. That's useful for forecasting and for training new reps.
+When you run this across campaigns, the conversion rates by stage show exactly where each campaign loses leads. One campaign might have a 40% conversation rate but a 5% qualification rate — the ad attracts clicks but the audience is wrong. Another might have a 15% conversation rate but a 35% qualification rate — fewer conversations, but better people.
 
-**Summarization for reporting.** Instead of reading every call transcript, I generate summaries and flag the ones that mention specific competitors or concerns.
+The Meta algorithm only sees clicks and conversion events. You see the whole pipeline.
 
-None of this requires a machine learning degree. It requires knowing what problem you're solving and using the API.
+## Where AI fits in
 
-## The practical mindset
+Once you have stage-level data, AI stops being a trend and starts being a tool.
 
-The way I approach new Python tools is simple:
+Give an AI model the stage conversion rates for ten campaigns — along with the ad creative, the audience, and the offer — and it will find patterns that are hard to see manually. Which audience segments drop off at qualification? Which offer language produces the highest quote-to-won rate? Which campaign structure produces customers who repeat-buy within 60 days?
 
-1. Start with a problem I already solve manually
-2. Figure out the minimum script that automates that one thing
-3. Run it for a week before building anything more complex
-4. Expand only when the first version is stable
+These are not questions the Meta algorithm answers. They are questions a sales manager would ask. The difference is that a sales manager reviews five campaigns. Python and AI can review five hundred.
 
-This is not how most software gets built. But it's how most useful things get built by people who aren't full-time engineers.
+## The decision this surfaces
 
-The goal is not to become a developer. The goal is to have fewer manual tasks and better answers to business questions.
+The insight that changed how I run campaigns came from this kind of analysis on a client account.
+
+Two campaigns had identical CPL. One produced a 12% quote rate. The other produced a 38% quote rate. The first was filling the funnel with cheap leads that went nowhere. The second was finding buyers.
+
+Without stage-level data, both campaigns looked equal. With it, the decision was obvious: cut the first, scale the second.
+
+A salesperson would have spotted this in week one. Most Meta reporting never surfaces it at all.
+
+That is what sales thinking brings to Meta ads. Not a better bid strategy. A better question. Python and AI just make it fast enough to act on.
+
+For the practical tracking system that keeps source data attached through every stage — from first WhatsApp message to closed invoice — see [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/). And for the campaign-level redesign that comes after the funnel data is clean, see [how to stop optimizing Meta ads for cheap leads](/writing/stop-optimizing-meta-ads-for-cheap-leads/).

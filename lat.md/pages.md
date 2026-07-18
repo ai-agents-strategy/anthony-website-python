@@ -28,6 +28,14 @@ Pillar content that explains Meta advertising as a revenue discipline rather tha
 - `/writing/five-questions-meta-ads-agency-monthly` — Five monthly questions that move agency reviews from CTR and reach to revenue per campaign and lead-to-sale conversion.
 - `/writing/how-we-track-every-ad-dollar-to-closed-sale` — Practical four-checkpoint attribution system from first ad click to confirmed payment.
 
+### Python-as-mechanism posts
+
+Python positioned as the delivery layer for Meta ads and WhatsApp commerce outcomes — never as the headline promise. All three were rewritten 2026-07-18 to align with [[positioning#Site Positioning]] (revenue-first, business-owner language).
+
+- `/writing/automating-marketing-reports-with-python` — How lean teams get weekly spend-to-revenue in 5 minutes instead of a stale Friday PDF. Python connects Meta Ads Manager, CRM, and invoice data.
+- `/writing/why-learning-python-for-marketing` — How Python drives WhatsApp repeat orders: identifies customers due for re-engagement, triggers follow-up, tracks re-purchase rate. Meta spend goes further when repeat revenue compounds.
+- `/writing/python-data-ai-sales-background` — Applying sales pipeline thinking (stages, win rates, click-to-won rate) to Meta ads data via Python and AI. Surfaces where campaigns lose leads — not at the click, but at qualification or follow-up.
+
 ## /open-source
 
 `src/pages/open-source/index.astro` — all projects as cards. Shows title, status badge, description, stack tags, GitHub/demo/details links.
