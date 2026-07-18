@@ -4,19 +4,32 @@ Public-facing identity and messaging for anthony.id. This positioning drives all
 
 ## Audience
 
-Primary: **business owners and founders spending on Meta ads for lead generation** who want ad budget judged by revenue, not lead counts.
+Primary: **digital marketers who want to become T-shaped specialists** — broad understanding across the full digital marketing mix, with deep vertical expertise in the Meta Ecosystem, focused on CTWA (Click-to-WhatsApp Ads) as the core specialization.
 
-Secondary: hiring managers at Series B-D international startups looking for bridge roles such as Growth Engineer, Head of MarTech, VP Marketing Tech, or Applied AI — GTM/Revenue Ops.
+Secondary: **business owners and founders** running Meta ads for lead generation who discover the site through learning content and become consulting clients. Consulting is inbound only — they come to you, not the other way around.
+
+Removed audience: hiring managers. The site no longer positions for employment. Resume pages are archived, not featured.
 
 ## Public identity
 
-- Title: **Meta Ads Lead Generation Expert | Meta Technology Partner**
-- Tagline: **Meta ads measured in revenue, not clicks.**
-- Promise: run lead generation tracked to the bottom of the funnel, so owners see the true ROAS of every campaign.
-- Differentiator: builds the tracking himself (Meta API, Conversions API, CRM, dashboards) and ships products, not just advice.
-- Language: **revenue-first, business-owner language.** Technical terms (CAPI, attribution) appear only as proof one level below the headline, always with a plain-language translation.
+- Title: **Meta Ecosystem Educator | T-Shaped Marketer | Meta Technology Partner**
+- Tagline: **Go T-shaped on Meta. Go deep on CTWA.**
+- Promise: teach digital marketers the full Meta Ecosystem — from campaign strategy to Click-to-WhatsApp to bottom-funnel attribution — through frameworks and systems built on real ad accounts.
+- Differentiator: practitioner-educator. Runs real campaigns, builds real tools, teaches from results — not theory.
+- Language: **practitioner-first language.** Teach the system, show the result, explain the why. Business owners and marketers both understand outcomes — leads in, revenue out.
 
-"Fractional CMO" is used only in underground/client-selling contexts. It must not appear on the public website, LinkedIn, resume, or job applications.
+"Fractional CMO" is used only in underground/client-selling contexts. It must not appear on the public website.
+
+## Teach-to-attract model
+
+The consulting pipeline flows from the learning center, not from outbound pitching.
+
+1. Publish learning content (blog, learn paths, case studies, resources)
+2. Readers build trust by applying the frameworks
+3. Business owners who want implementation hire for consulting — inbound only
+4. No "hire me" or "I'm available" language anywhere on the site
+
+Consulting page (`/contact`) remains but frames as: "I take limited clients who want to implement what I teach."
 
 ## Core message architecture
 
@@ -24,24 +37,25 @@ The messaging hierarchy from outcome down to proof.
 
 | Layer | Statement |
 |-------|-----------|
-| Outcome | Know the true revenue return of every ad dollar. |
-| Mechanism | Meta lead generation with bottom-funnel tracking: ad → CRM/WhatsApp follow-up → closed sale → Conversions API back to Meta. |
-| Proof | Three proprietary products — ChatAgent.so, WhyRank, Meta Advertising Analysis Copilot. |
-| Credibility | Meta Technology Partner with direct API integrations. |
-| Personality | Builder, not advisor. Indonesia-based, global mindset. |
+| Outcome | Become the marketer who understands the full Meta Ecosystem and drives revenue through CTWA. |
+| Mechanism | T-shaped curriculum: broad Meta/digital foundations + deep CTWA specialization + live attribution tracking. |
+| Proof | Real campaigns, proprietary tools, case studies with before/after results. |
+| Credibility | Meta Technology Partner. Practitioner, not theorist. |
+| Personality | Builder-educator. Indonesia-based, global reach. Teach first, consult when invited. |
 
 ## Three proprietary products
 
-All product narratives must tie back to the lean-team outcome.
+All product narratives must tie back to the practitioner-educator proof layer.
 
-1. **ChatAgent.so** — WhatsApp AI commerce that drives repeat orders without adding sales staff.
+1. **ChatAgent.so** — WhatsApp AI commerce that turns CTWA leads into repeat orders without adding sales staff.
 2. **WhyRank** — SEO/GEO strategy system that captures demand automatically.
 3. **Meta Advertising Analysis Copilot** — attribution and budget tooling that makes every dollar accountable.
 
 ## What to avoid in public copy
 
-Phrases and positioning that weaken the founder-focused message.
+Phrases and positioning that weaken the educator-founder message.
 
+- "Hire me" / "I'm available" / any job-seeking language
 - "Fractional CMO"
 - "Python" as the headline promise (Python is the proof mechanism, not the customer promise)
 - Leads, clicks, CPL, or CTR as the headline metric — revenue is the headline; everything else is an intermediate step
@@ -49,6 +63,7 @@ Phrases and positioning that weaken the founder-focused message.
 - Abstract capability language like "attribution to automation"
 - Heavy jargon without a business translation
 - Positioning that sounds like a generic agency or consulting shop
+- Resume pages as primary content — they contradict the educator identity
 
 ## Service model (underground only)
 
@@ -59,20 +74,14 @@ When consulting directly, use a 3-phase model:
 
 This pricing is private. Do not publish on the website.
 
-## Hiring narrative
-
-For hiring managers, emphasize:
-- Builder/systems track record
-- Direct Meta API and CAPI experience
-- Product ownership across the full funnel
-- Bridge between marketing domain knowledge and technical execution
-
 ## Content types
 
-Three content types serve different purposes. Keep the boundaries clear.
+Five content types serve different purposes. Keep the boundaries clear.
 
-1. **Blog** — thinking and daily notes. Share frameworks, experiments, lessons, and founder decisions as they happen.
-2. **Case Studies** — before/after results. Show a real problem, the approach, and the measurable outcome.
-3. **Products** — internal workflows and tools built as a founder. Showcase systems you built yourself, not just tools you use.
+1. **Blog** — frameworks, experiments, tactical lessons from real campaigns. Top of funnel.
+2. **Learn** — structured learning paths for T-shaped Meta/CTWA marketers. The core product of the learning center.
+3. **Case Studies** — before/after results from real CTWA campaigns. Proof layer.
+4. **Resources** — templates, checklists, calculators, planning frameworks. Lead magnets.
+5. **Products** — tools built and used on real accounts. Showcase what you build, not tools you just use.
 
-Avoid mixing these. A blog post should not try to be a full case study. A product page should not read like a blog.
+Avoid mixing these. A blog post should not try to be a full case study. A learn path is structured and progressive — it is not a blog post series.

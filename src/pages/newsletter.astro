@@ -1,0 +1,201 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Newsletter — The T-Shaped Meta Marketer"
+			description="Weekly insights on the Meta Ecosystem, CTWA tactics, and reporting frameworks — from real campaigns, not theory. For digital marketers who want to go deep on Meta."
+		/>
+		<style>
+			.hero {
+				padding: 3em 0 2em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+				margin-bottom: 2.5em;
+			}
+			.hero h1 {
+				font-size: 2.2em;
+				margin-bottom: 0.4em;
+				line-height: 1.1;
+			}
+			.hero .tagline {
+				font-size: 1.15em;
+				color: rgb(var(--gray));
+				max-width: 600px;
+				line-height: 1.6;
+				margin-bottom: 0;
+			}
+			.what-you-get {
+				margin: 2em 0;
+			}
+			.what-you-get h2 {
+				font-size: 1.2em;
+				margin-bottom: 0.8em;
+				color: rgb(var(--black));
+			}
+			.what-list {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+				display: flex;
+				flex-direction: column;
+				gap: 0.75em;
+			}
+			.what-list li {
+				padding-left: 1.5em;
+				position: relative;
+				color: rgb(var(--gray-dark));
+				font-size: 0.97em;
+				line-height: 1.6;
+			}
+			.what-list li::before {
+				content: '→';
+				position: absolute;
+				left: 0;
+				color: var(--accent);
+				font-weight: 700;
+			}
+			.form-box {
+				background: rgb(var(--gray-light), 0.35);
+				border-radius: 8px;
+				padding: 2em;
+				margin: 2em 0;
+			}
+			.form-box h2 {
+				font-size: 1.2em;
+				margin-top: 0;
+				margin-bottom: 0.4em;
+				color: rgb(var(--black));
+			}
+			.form-box .form-note {
+				font-size: 0.88em;
+				color: rgb(var(--gray));
+				margin-bottom: 1.4em;
+			}
+.substack-wrap {
+				overflow-x: auto;
+				-webkit-overflow-scrolling: touch;
+				margin-bottom: 0.4em;
+			}
+			.substack-wrap iframe {
+				max-width: 100%;
+				display: block;
+			}
+			.privacy-note {
+				font-size: 0.82em;
+				color: rgb(var(--gray));
+				margin-top: 0.8em;
+			}
+			.sample-box {
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 8px;
+				padding: 1.4em 1.6em;
+				margin: 2em 0;
+			}
+			.sample-box .sample-label {
+				font-size: 0.78em;
+				font-weight: 700;
+				text-transform: uppercase;
+				letter-spacing: 0.06em;
+				color: rgb(var(--gray));
+				margin-bottom: 0.6em;
+			}
+			.sample-box h3 {
+				font-size: 1.05em;
+				margin: 0 0 0.5em;
+				color: rgb(var(--black));
+			}
+			.sample-box p {
+				font-size: 0.92em;
+				color: rgb(var(--gray-dark));
+				line-height: 1.6;
+				margin: 0;
+			}
+			.bottom-links {
+				display: flex;
+				gap: 1.2em;
+				flex-wrap: wrap;
+				margin-top: 2em;
+				padding-top: 1.5em;
+				border-top: 1px solid rgb(var(--gray-light));
+			}
+			.bottom-links a {
+				color: var(--accent);
+				text-decoration: none;
+				font-weight: 700;
+			}
+			.bottom-links a:hover {
+				text-decoration: underline;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="hero">
+				<h1>The T-Shaped Meta Marketer</h1>
+				<p class="tagline">
+					Weekly insights on the Meta Ecosystem, CTWA tactics, and reporting frameworks —
+					from real campaigns, not theory.
+				</p>
+			</div>
+
+			<div class="what-you-get">
+				<h2>What arrives each week</h2>
+				<ul class="what-list">
+					<li>
+						<strong>One CTWA tactic</strong> — a specific, tested approach to Click-to-WhatsApp
+						campaigns you can apply to your next brief.
+					</li>
+					<li>
+						<strong>One reporting framework</strong> — how to measure something that most
+						marketers track wrong, with the actual numbers that matter.
+					</li>
+					<li>
+						<strong>One case insight</strong> — what happened on a real account, what we tried,
+						and what the result was. Named results or anonymised — always real.
+					</li>
+				</ul>
+			</div>
+
+			<div class="form-box">
+				<h2>Subscribe — it's free</h2>
+				<p class="form-note">Join digital marketers learning to go T-shaped on Meta.</p>
+				<div class="substack-wrap">
+					<iframe
+						src="https://christmantoro.substack.com/embed"
+						width="480"
+						height="320"
+						style="border: 1px solid #EEE; background: white"
+						frameborder="0"
+						scrolling="no"
+					></iframe>
+				</div>
+				<p class="privacy-note">No spam. One email per week. Unsubscribe any time.</p>
+			</div>
+
+			<div class="sample-box">
+				<p class="sample-label">Example issue</p>
+				<h3>Why your CTWA cost-per-conversation is lying to you</h3>
+				<p>
+					Meta reports cost-per-result at the ad level — but if you're running CTWA, the
+					"result" is an opened conversation, not a qualified lead. Here's how to build
+					a secondary metric layer that tells you what each <em>qualified</em> WhatsApp
+					conversation actually costs, and why that number is the one your client should
+					care about.
+				</p>
+			</div>
+
+			<div class="bottom-links">
+				<a href="/learn">Back to Learning Paths →</a>
+				<a href="/writing">Read the blog →</a>
+				<a href="/contact">Work with me →</a>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

@@ -77,6 +77,28 @@ Entities listed:
 
 Data lives inline in `src/pages/ats.astro`.
 
+## /learn
+
+`src/pages/learn/index.astro` — learning center hub for T-shaped Meta/CTWA marketers. Per [[positioning#Site Positioning#Teach-to-attract model]].
+
+Sections:
+1. **Hero** — "Become a T-Shaped Meta Marketer" headline, tagline about going deep on CTWA.
+2. **T-shape visual** — CSS bar diagram showing horizontal (broad digital marketing) vs vertical (Meta Ecosystem → CTWA depth).
+3. **Learning paths** — four cards: Meta Ads Foundations (Foundation), CTWA Specialist (Specialist), Reporting & Attribution (Specialist), Strategy & Planning (Advanced). All marked coming-soon with newsletter subscribe CTA.
+4. **Who this is for** — intermediate digital marketers who want CTWA as their edge. Not beginners, not business owners outsourcing.
+5. **Newsletter CTA** — links to `/newsletter` (primary) and `/writing` (secondary).
+
+## /newsletter
+
+`src/pages/newsletter.astro` — newsletter signup for "The T-Shaped Meta Marketer" weekly email.
+
+Sections:
+1. **Hero** — title and tagline: real campaigns, not theory.
+2. **What arrives each week** — three bullets: one CTWA tactic, one reporting framework, one case insight.
+3. **Form box** — Substack embed iframe (`https://christmantoro.substack.com/embed`, 480×320). Wrapped in `.substack-wrap` for mobile overflow scroll.
+4. **Sample issue** — example issue teaser to set expectations.
+5. **Bottom links** — /learn, /writing, /contact.
+
 ## /case-studies
 
 `src/pages/case-studies/index.astro` — placeholder. Format promise: starting point, approach, revenue outcome ("ad spend in, sales out"). Points to products and writing. Phase 2 work.

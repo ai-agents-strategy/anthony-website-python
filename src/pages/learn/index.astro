@@ -1,0 +1,358 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import Header from '../../components/Header.astro';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Learn — Become a T-Shaped Meta Marketer"
+			description="Structured learning paths for digital marketers who want to go deep on the Meta Ecosystem and master CTWA (Click-to-WhatsApp Ads). From campaign fundamentals to bottom-funnel attribution."
+		/>
+		<style>
+			.hero {
+				padding: 3em 0 2.5em;
+				border-bottom: 1px solid rgb(var(--gray-light));
+				margin-bottom: 2.5em;
+			}
+			.hero h1 {
+				font-size: 2.2em;
+				margin-bottom: 0.4em;
+				line-height: 1.1;
+			}
+			.hero .tagline {
+				font-size: 1.15em;
+				color: rgb(var(--gray));
+				max-width: 600px;
+				line-height: 1.6;
+				margin-bottom: 1.5em;
+			}
+			.badge {
+				display: inline-block;
+				background: #ecfdf5;
+				color: #065f46;
+				padding: 0.3em 0.8em;
+				border-radius: 4px;
+				font-size: 0.85em;
+				font-weight: 700;
+				margin-bottom: 1em;
+			}
+			.t-shape {
+				margin: 2.5em 0;
+				padding: 1.8em 2em;
+				background: rgb(var(--gray-light), 0.35);
+				border-radius: 8px;
+			}
+			.t-shape h2 {
+				font-size: 1.15em;
+				margin-top: 0;
+				margin-bottom: 1.2em;
+				color: rgb(var(--black));
+			}
+			.t-bar-horizontal {
+				background: var(--accent);
+				color: white;
+				border-radius: 6px;
+				padding: 0.75em 1.2em;
+				font-size: 0.9em;
+				font-weight: 700;
+				text-align: center;
+				margin-bottom: 0;
+			}
+			.t-bar-vertical-wrap {
+				display: flex;
+				justify-content: center;
+			}
+			.t-bar-vertical {
+				background: var(--accent);
+				color: white;
+				border-radius: 0 0 6px 6px;
+				padding: 1.2em 2em;
+				font-size: 0.9em;
+				font-weight: 700;
+				text-align: center;
+				width: 180px;
+				line-height: 1.5;
+			}
+			.t-labels {
+				display: flex;
+				justify-content: space-between;
+				margin-top: 0.8em;
+				font-size: 0.82em;
+				color: rgb(var(--gray));
+			}
+			.section-heading {
+				font-size: 1.3em;
+				margin-top: 2.5em;
+				margin-bottom: 1em;
+				color: rgb(var(--black));
+			}
+			.paths-grid {
+				display: flex;
+				flex-direction: column;
+				gap: 1.2em;
+				margin-bottom: 2.5em;
+			}
+			.path-card {
+				border: 1px solid rgb(var(--gray-light));
+				border-radius: 8px;
+				padding: 1.4em 1.6em;
+				transition: border-color 0.2s, box-shadow 0.2s;
+				text-decoration: none;
+				display: block;
+				color: inherit;
+			}
+			.path-card:hover {
+				border-color: var(--accent);
+				box-shadow: 0 2px 12px rgba(var(--accent-rgb), 0.08);
+			}
+			.path-card-top {
+				display: flex;
+				align-items: baseline;
+				gap: 0.8em;
+				margin-bottom: 0.5em;
+				flex-wrap: wrap;
+			}
+			.path-card-top h3 {
+				margin: 0;
+				font-size: 1.1em;
+				color: rgb(var(--black));
+			}
+			.level-badge {
+				font-size: 0.75em;
+				padding: 0.2em 0.6em;
+				border-radius: 4px;
+				font-weight: 700;
+				white-space: nowrap;
+			}
+			.level-foundation { background: #dbeafe; color: #1e40af; }
+			.level-specialist { background: #fef3c7; color: #92400e; }
+			.level-advanced { background: #f3e8ff; color: #6b21a8; }
+			.path-desc {
+				color: rgb(var(--gray-dark));
+				font-size: 0.95em;
+				line-height: 1.6;
+				margin: 0 0 0.8em;
+			}
+			.path-topics {
+				display: flex;
+				gap: 0.4em;
+				flex-wrap: wrap;
+			}
+			.topic-tag {
+				background: rgb(var(--gray-light));
+				color: rgb(var(--gray-dark));
+				padding: 0.15em 0.55em;
+				border-radius: 4px;
+				font-size: 0.78em;
+			}
+			.coming-soon-note {
+				font-size: 0.82em;
+				color: rgb(var(--gray));
+				font-style: italic;
+				margin-top: 0.6em;
+			}
+			.who-box {
+				background: rgb(var(--gray-light), 0.4);
+				border-left: 4px solid var(--accent);
+				padding: 1.2em 1.5em;
+				border-radius: 0 8px 8px 0;
+				margin: 2em 0;
+			}
+			.who-box p {
+				margin: 0 0 0.5em;
+				color: rgb(var(--gray-dark));
+				font-size: 0.95em;
+				line-height: 1.6;
+			}
+			.who-box p:last-child { margin-bottom: 0; }
+			.who-box strong { color: rgb(var(--black)); }
+			.cta-box {
+				background: var(--accent);
+				color: white;
+				padding: 1.5em 2em;
+				border-radius: 8px;
+				margin-top: 2.5em;
+				margin-bottom: 1em;
+			}
+			.cta-box h2 {
+				color: white;
+				margin-top: 0;
+				font-size: 1.2em;
+			}
+			.cta-box p {
+				margin-bottom: 1.2em;
+				opacity: 0.9;
+				font-size: 0.95em;
+			}
+			.cta-actions {
+				display: flex;
+				gap: 0.8em;
+				flex-wrap: wrap;
+			}
+			.cta-primary {
+				background: white;
+				color: var(--accent);
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				display: inline-block;
+			}
+			.cta-primary:hover {
+				background: rgb(var(--gray-light));
+			}
+			.cta-secondary {
+				color: white;
+				padding: 0.6em 1.4em;
+				border-radius: 6px;
+				text-decoration: none;
+				font-weight: 700;
+				display: inline-block;
+				border: 2px solid rgba(255,255,255,0.6);
+			}
+			.cta-secondary:hover {
+				border-color: white;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="hero">
+				<span class="badge">Meta Technology Partner</span>
+				<h1>Become a T-Shaped Meta Marketer</h1>
+				<p class="tagline">
+					Learn the full Meta Ecosystem. Go deep on CTWA. Build the kind of expertise
+					that makes opportunities come to you — not the other way around.
+				</p>
+			</div>
+
+			<div class="t-shape">
+				<h2>What T-shaped means for a Meta marketer</h2>
+				<div class="t-bar-horizontal">
+					Broad — SEO · Email · Content · Analytics · Strategy · Paid Social · CRM · Copywriting
+				</div>
+				<div class="t-bar-vertical-wrap">
+					<div class="t-bar-vertical">
+						Deep<br />Meta Ecosystem<br />→ CTWA
+					</div>
+				</div>
+				<p class="t-labels">
+					<span>Horizontal bar: you understand enough to collaborate across every channel</span>
+					<span>Vertical bar: you are the person everyone calls for Meta and CTWA</span>
+				</p>
+			</div>
+
+			<h2 class="section-heading">Learning paths</h2>
+			<div class="paths-grid">
+				<div class="path-card">
+					<div class="path-card-top">
+						<h3>Meta Ads Foundations</h3>
+						<span class="level-badge level-foundation">Foundation</span>
+					</div>
+					<p class="path-desc">
+						Campaign structure, audience targeting, placements, bidding, and the Meta ad
+						auction. Understand how the platform thinks before you try to beat it.
+					</p>
+					<div class="path-topics">
+						<span class="topic-tag">Campaign structure</span>
+						<span class="topic-tag">Audiences</span>
+						<span class="topic-tag">Bidding</span>
+						<span class="topic-tag">Placements</span>
+						<span class="topic-tag">Ad creative</span>
+					</div>
+					<p class="coming-soon-note">Content coming soon — subscribe to get notified.</p>
+				</div>
+
+				<div class="path-card">
+					<div class="path-card-top">
+						<h3>CTWA Specialist</h3>
+						<span class="level-badge level-specialist">Specialist</span>
+					</div>
+					<p class="path-desc">
+						Click-to-WhatsApp Ads end to end: campaign setup, conversation design,
+						lead qualification inside WhatsApp, and follow-up systems that close.
+						This is the vertical depth of the T.
+					</p>
+					<div class="path-topics">
+						<span class="topic-tag">CTWA setup</span>
+						<span class="topic-tag">WhatsApp Business API</span>
+						<span class="topic-tag">Conversation design</span>
+						<span class="topic-tag">Lead nurturing</span>
+						<span class="topic-tag">Qualification flows</span>
+					</div>
+					<p class="coming-soon-note">Content coming soon — subscribe to get notified.</p>
+				</div>
+
+				<div class="path-card">
+					<div class="path-card-top">
+						<h3>Reporting & Attribution</h3>
+						<span class="level-badge level-specialist">Specialist</span>
+					</div>
+					<p class="path-desc">
+						How to measure what actually matters: cost per WhatsApp conversation,
+						lead-to-sale conversion rate, ROAS from closed sales (not platform
+						estimates). Covers Conversions API, funnel tracking, and dashboard design.
+					</p>
+					<div class="path-topics">
+						<span class="topic-tag">Conversions API</span>
+						<span class="topic-tag">Attribution</span>
+						<span class="topic-tag">Funnel tracking</span>
+						<span class="topic-tag">ROAS calculation</span>
+						<span class="topic-tag">Dashboards</span>
+					</div>
+					<p class="coming-soon-note">Content coming soon — subscribe to get notified.</p>
+				</div>
+
+				<div class="path-card">
+					<div class="path-card-top">
+						<h3>Strategy & Planning</h3>
+						<span class="level-badge level-advanced">Advanced</span>
+					</div>
+					<p class="path-desc">
+						Quarterly campaign planning, budget allocation across the funnel,
+						and how to present Meta strategy to clients or stakeholders in
+						revenue terms — not reach and impressions.
+					</p>
+					<div class="path-topics">
+						<span class="topic-tag">Campaign planning</span>
+						<span class="topic-tag">Budget frameworks</span>
+						<span class="topic-tag">Client reporting</span>
+						<span class="topic-tag">Quarterly strategy</span>
+					</div>
+					<p class="coming-soon-note">Content coming soon — subscribe to get notified.</p>
+				</div>
+			</div>
+
+			<div class="who-box">
+				<p><strong>Who this is for</strong></p>
+				<p>
+					Digital marketers who already know the basics and want to specialise. You're
+					running ads or supporting someone who is, and you want to be the person on
+					the team who truly understands Meta — not just boosts posts and reads the
+					dashboard. You want CTWA to be your edge.
+				</p>
+				<p>
+					Not for complete beginners to marketing. Not for business owners who want
+					to outsource — though if you learn here, you'll know exactly what to ask for.
+				</p>
+			</div>
+
+			<div class="cta-box">
+				<h2>Get the T-Shaped Meta Marketer newsletter</h2>
+				<p>
+					Weekly: one CTWA tactic, one reporting framework, one case insight from
+					real campaigns. No fluff. Unsubscribe any time.
+				</p>
+				<div class="cta-actions">
+					<a href="/newsletter" class="cta-primary">Subscribe →</a>
+					<a href="/writing" class="cta-secondary">Read the blog first</a>
+				</div>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>
