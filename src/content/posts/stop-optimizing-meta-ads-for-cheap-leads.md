@@ -50,6 +50,8 @@ Most small and mid-sized businesses do not have a single place where the custome
 
 The fix is not a better analytics dashboard. The fix is a simple rule: every lead gets a source label when it enters your system, and that label stays with the lead until it either buys or dies.
 
+For a step-by-step system — from WhatsApp capture to closed invoice — see [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
+
 ## How to redesign the campaign around revenue
 
 Here is the practical sequence I use when I rebuild an account for a business owner.
@@ -74,7 +76,7 @@ If someone else runs your ads, these questions will change the dynamic of your n
 - "Are we optimizing the algorithm for lead volume or for buyer behavior?"
 - "What happens to a lead after it leaves Meta? Where does the data live?"
 
-If the answer to any of these is vague, that is where your money is leaking.
+If the answer to any of these is vague, that is where your money is leaking. For a deeper breakdown of how to run this conversation every month, see [five questions to ask your Meta ads agency](/writing/five-questions-meta-ads-agency-monthly/).
 
 ## Why this matters more now
 

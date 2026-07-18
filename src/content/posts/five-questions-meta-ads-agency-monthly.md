@@ -79,7 +79,7 @@ If the answer is silence, your campaign is a one-way street. Leads come in, but 
 
 The best agencies demand feedback. They want to know which leads closed so they can train the algorithm to find more people like that. They want to know which leads were junk so they can exclude them from targeting. They want to know the average deal size so they can optimize for value, not volume.
 
-If your agency is not asking you for sales data, they are not optimizing for revenue.
+If your agency is not asking you for sales data, they are not optimizing for revenue. The mechanics of how to build that feedback loop — from first WhatsApp message to closed invoice — are covered in [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
 
 ## What to do with the answers
 
@@ -102,3 +102,5 @@ If your agency meeting spends more time on CTR, frequency, and reach than on rev
 Turn it around. Ask these five questions every month. The agencies that can answer them are the ones worth keeping. The ones that cannot will either level up or move on.
 
 Either way, your numbers get honest.
+
+If the ROAS your agency reports consistently looks better than your bank account, [this article on why Meta ads ROAS looks wrong](/writing/real-reason-meta-ads-roas-looks-wrong/) explains the gap — and how to measure it correctly.

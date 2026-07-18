@@ -84,6 +84,8 @@ Here is the minimum version.
 
 That is it. One field. Four checkpoints. Done correctly, it gives you a real ROAS number that matches your bank account far better than Ads Manager ever will.
 
+For the full build — CRM fields, confirmation checkpoints, and closing the loop at payment — read [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
+
 ## What to change in Meta
 
 Even with better internal tracking, Meta still matters because that is where the budget decisions happen. There are two things worth fixing inside the platform.
@@ -109,3 +111,5 @@ If the answer is unclear, the number is a model. Models are useful. But they are
 At the end of the month, the only ROAS that matters is the one you can defend to your accountant.
 
 Platform ROAS helps you optimize the algorithm. Real ROAS helps you optimize the business. Both have a role. But if you only look at one, look at the one that shows up in your bank account.
+
+If your campaigns are still being judged by lead volume rather than revenue outcomes, [this breakdown of how to stop optimizing for cheap leads](/writing/stop-optimizing-meta-ads-for-cheap-leads/) covers the campaign redesign.
