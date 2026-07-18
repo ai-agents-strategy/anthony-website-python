@@ -6,7 +6,7 @@ tags: ["growth", "revenue-ops", "conversion", "sales-velocity", "founder"]
 featured: false
 ---
 
-In 2021 I left a salary to build my own company.
+In 2021 I [left a salary to build my own company](/writing/entrepreneurship-is-responsibility-not-romance/).
 
 My bet was simple: digital marketing could generate demand, and demand would convert into revenue. That was true in theory. What I missed was the infrastructure between demand and revenue — [the system that connects leads back to their ad source and tracks them through to payment](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
 

@@ -29,7 +29,7 @@ Make every article readable for a busy founder with no technical background.
 7. **Use concrete numbers and examples.** "90 seconds" is better than "fast." "$3,900 per year" is better than "saves money."
 8. **Avoid hype words.** No "revolutionary," "game-changing," "leverage," "synergy," "unlock," or "unleash."
 9. **Write paragraphs under 5 lines on mobile.** Visual density matters.
-10. **Interlink every article.** Each post should link to at least one related article, product, or case study. Use natural in-text links, not a forced "related posts" list.
+10. **Interlink every article.** Each post should link to at least one related article, product, or case study. Use natural in-text links, not a forced "related posts" list. The five Meta Ads posts (stop-optimizing, real-reason-roas, how-we-track, ctr-cpl, five-questions) form the core cluster and should interlink tightly. Founder and Python posts feed into this cluster. SEO posts form their own cluster (whyrank, seo-automation, mapping, astro).
 
 ## Technical terms — how to translate
 

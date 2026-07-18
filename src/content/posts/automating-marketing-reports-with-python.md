@@ -1,86 +1,81 @@
 ---
-title: "Automating Marketing Reports with Python"
-description: "How I replaced a 3-hour weekly reporting task with a Python script that runs in minutes."
+title: "How to Know Which Meta Ads Made Money"
+description: "Most Meta reporting takes 3 hours and arrives too late to act on. Here is how lean teams get spend-to-revenue in under 5 minutes."
 publishedAt: 2026-06-08
-tags: ["python-for-marketing", "automation", "analytics"]
+updatedAt: 2026-07-18
+tags: ["meta ads", "reporting", "attribution", "revenue tracking", "lean team"]
 featured: true
 ---
 
-Every week, the same ritual. Open the CRM export. Open the ads platform export. Open the website analytics export. Copy everything into a master spreadsheet. Clean the dates. Fix the formatting. Recalculate the formulas. Build the summary table. Export to PDF. Send.
+By the time the agency report lands in your inbox, you have already approved next week's budget.
 
-Three hours. Every week. Without fail.
+That is the real cost of slow reporting. Not the three hours it takes to build the summary. The decisions you make before the numbers are ready.
 
-I automated this with Python. Now it takes about four minutes to run the script, verify the output, and send the report. Here's how. If you want the more personal story of [why I started learning Python in the first place](/writing/why-learning-python-for-marketing/), that's the beginning.
+My team ran Meta campaigns across multiple ad sets. Every Monday I needed to know: which campaigns made money last week, which ones burned through budget without producing revenue, and where to move spend for the week ahead.
 
-## The core problem
+Instead I got a PDF on Friday covering last week. By the time I read it, the window to act had passed.
 
-The issue with manual reporting is not complexity — it's repetition. The same columns need the same transformations every single time. That's exactly what Python is good at.
+So I built a script. Now the answer takes four minutes.
 
-The stack I used:
+## The real question behind the report
 
-- **pandas** — for loading, cleaning, and transforming the data
-- **openpyxl** — for writing formatted Excel output
-- **Google Sheets API** — for pulling source data directly (no manual export)
+Most reporting answers the wrong question. "How many leads did we get?" is a traffic question. "Which campaigns produced revenue?" is a business question.
 
-## The script structure
+The difference matters because they need different data. Traffic reports pull from Meta Ads Manager. Revenue reports pull from your CRM, your WhatsApp logs, or your invoicing system. Those systems almost never talk to each other automatically.
 
-The script does four things:
+That gap — between where the lead came from and where the money landed — is exactly what eats three hours every week. You are not doing analysis. You are doing data assembly.
 
-1. Pull data from each source (CRM, ads, analytics)
-2. Clean and normalize the data (consistent date formats, column names, types)
-3. Merge everything into one unified view
-4. Output a formatted report
+Python does the assembly automatically. Every week, the same script pulls from the same sources, cleans the same formats, and produces the same table. Four minutes to run and verify. The three hours go back to decisions.
+
+## What the script connects
+
+The minimum version connects three sources.
+
+**Meta Ads Manager** — campaign name, ad set, spend, clicks. Pulled via the Marketing API or exported as a CSV.
+
+**CRM or WhatsApp log** — lead source (campaign tag), qualification status, quotation status, payment status. The source field is the key. If you tag leads at entry with the campaign that brought them, you can trace revenue back to the ad.
+
+**Revenue record** — confirmed payments, invoice dates, amounts. This is what turns a report from platform data into bank data.
 
 ```python
-import pandas as pd
+def build_weekly_revenue_report(ads_data, crm_data, start_date, end_date):
+    ads = ads_data[(ads_data['date'] >= start_date) & (ads_data['date'] <= end_date)]
+    leads = crm_data[(crm_data['source_date'] >= start_date) & (crm_data['source_date'] <= end_date)]
 
-def load_crm_data(filepath):
-    df = pd.read_csv(filepath)
-    df['date'] = pd.to_datetime(df['date'])
-    df = df.rename(columns={'deal_value': 'revenue', 'close_date': 'date'})
-    return df[['date', 'revenue', 'source', 'stage']]
+    spend_by_campaign = ads.groupby('campaign')['spend'].sum()
+    revenue_by_campaign = (
+        leads[leads['status'] == 'won']
+        .groupby('campaign_source')['deal_value']
+        .sum()
+    )
 
-def load_ads_data(filepath):
-    df = pd.read_csv(filepath)
-    df['date'] = pd.to_datetime(df['date'])
-    return df[['date', 'spend', 'clicks', 'impressions', 'campaign']]
+    report = pd.DataFrame({
+        'spend': spend_by_campaign,
+        'revenue': revenue_by_campaign
+    }).fillna(0)
 
-def build_weekly_summary(crm, ads):
-    crm_weekly = crm.resample('W', on='date')['revenue'].sum().reset_index()
-    ads_weekly = ads.resample('W', on='date').agg({
-        'spend': 'sum',
-        'clicks': 'sum',
-        'impressions': 'sum'
-    }).reset_index()
-    
-    merged = pd.merge(crm_weekly, ads_weekly, on='date', how='outer')
-    merged['roas'] = merged['revenue'] / merged['spend']
-    return merged
+    report['roas'] = report['revenue'] / report['spend'].replace(0, float('nan'))
+    return report.sort_values('revenue', ascending=False)
 ```
 
-## What actually took time
+The output is one table. Every campaign sorted by revenue. Spend in. Revenue out. Real ROAS next to each one — not [the platform estimate, but banked cash](/writing/real-reason-meta-ads-roas-looks-wrong/).
 
-Writing the script was not the hard part. The hard part was:
+## What changes when reporting takes 5 minutes
 
-**1. Inconsistent source formats.** Every platform exports dates differently. Some use `2026-01-15`, others use `Jan 15, 2026`, others use Unix timestamps. pandas handles all of these with `pd.to_datetime()`, but you have to identify them first.
+When a report takes three hours, you run it once a week and accept stale data. When it takes four minutes, you run it any morning. Budget decisions change because the information is current.
 
-**2. Missing data.** Some weeks have no ad spend. Some campaigns have no CRM data. `pd.merge()` with `how='outer'` handles this, but you need to decide how to treat NaN values.
+The campaigns that looked good on Friday's agency report often look different on Monday's actual data. Leads that entered with no campaign tag — meaning the tracking was broken — show up as a gap in the revenue column. That gap tells you more than any green arrow in Ads Manager.
 
-**3. Column name drift.** Platforms occasionally rename columns in their exports. I added a validation step at the start that checks for required columns and raises a clear error if they're missing.
+Speed also changes who asks the questions. When the report takes three hours, only one person ever builds it. When it runs in four minutes, the owner can run it themselves before the agency call. That changes the conversation.
 
-## The output
+If you want a list of the right questions to bring into that conversation, [five questions to ask your Meta ads agency every month](/writing/five-questions-meta-ads-agency-monthly/) gives you the framework.
 
-The script writes a formatted Excel file with:
+## What to build first
 
-- Weekly summary table (revenue, spend, [ROAS](/writing/real-reason-meta-ads-roas-looks-wrong/), clicks)
-- Campaign breakdown
-- [Source attribution summary](/writing/how-we-track-every-ad-dollar-to-closed-sale/)
-- A simple chart showing spend vs revenue over time
+Start with one data source and one output. Pull the Meta spend CSV. Load it with pandas. Group by campaign. Output one number: spend per campaign, last seven days.
 
-The whole thing runs in under 60 seconds. The output is ready to share without any manual formatting.
+That alone takes less than a week to build and saves at least an hour per week. Once that works, add the revenue column. Once that works, add the WhatsApp source tags.
 
-## What to do next
+Each step is small. The cumulative result is a business that makes budget decisions on Monday with data from Sunday — not on Friday with data from last week.
 
-If you have a regular reporting task that follows the same pattern every week, this approach works. Start with one data source. Get the cleaning and output working. Then add sources one at a time.
-
-The code for this script is in the [marketing-report-automation](/projects/marketing-report-automation) repo.
+The code for this report is in the [marketing-report-automation](/projects/marketing-report-automation) repository.
