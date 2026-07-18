@@ -37,8 +37,10 @@ The branded default satisfies the minimum bar. Full fix — per-post images — 
 ### Homepage meta description too long
 Status: **Done**. `SITE_DESCRIPTION` in `src/consts.ts` trimmed to 148 chars.
 
-### Two post titles exceed 60 chars
-Status: **Done**. Shortened both frontmatter titles to under 60 chars (slugs/URLs unchanged).
+### Post titles exceed 60 chars (with brand suffix)
+Status: **Done**. `BlogPost.astro` appends ` — Anthony` (~10 chars), so frontmatter titles must stay under ~50 chars.
+
+Four posts were over limit and shortened (slugs/URLs unchanged): `stop-optimizing-meta-ads-for-cheap-leads`, `why-we-moved-chatagent-from-nextjs-to-astro`, `whyrank-keyword-rank-topical-authority`, `python-data-ai-sales-background`.
 
 ### Blog post title missing brand suffix
 Status: **Done**. `BlogPost.astro` now passes `` `${title} — Anthony` `` to `BaseHead`, matching about/products/projects pages.
@@ -47,6 +49,18 @@ Status: **Done**. `BlogPost.astro` now passes `` `${title} — Anthony` `` to `B
 Status: **Open**. `@astrojs/sitemap` output in `dist/sitemap-0.xml` has no `lastmod` per URL.
 
 Wire `serialize()` to use frontmatter `publishedAt`/`updatedAt` so crawlers get a freshness signal.
+
+### Non-post files in src/content/posts/
+Status: **Done**. `CLAUDE.md` (duplicate of root) and `lat.md/` (stray lat.md init) were inside `src/content/posts/`. The content glob `**/*.{md,mdx}` would pick them up, failing Zod schema validation and breaking the build. Both removed.
+
+### BlogPost.astro CTA copy off-positioning
+Status: **Done**. Article CTA previously led with Python and "marketing automation" language — both explicitly banned in [[positioning#Site Positioning]]. Replaced with revenue-first copy: Meta ads → lead tracking → closed sale.
+
+### /writing and /about titles keyword-free
+Status: **Done**. `/writing` title updated to "Meta Ads Writing — Anthony". `/about` title updated to "About — Anthony, Meta Ads Lead Generation Expert".
+
+### One post meta description over 160 chars
+Status: **Done**. `entrepreneurship-is-responsibility-not-romance` trimmed from 164 to 142 chars.
 
 ## Content / architecture
 

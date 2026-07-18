@@ -1,5 +1,5 @@
 ---
-title: "Why We Moved ChatAgent.so from Next.js to Astro (And Why It Matters for SEO)"
+title: "Why We Moved ChatAgent from Next.js to Astro"
 description: "A practical founder's note on migrating our marketing site from Next.js to Astro for faster pages, better search visibility, and lower running costs."
 publishedAt: 2026-06-16
 tags: ["astro", "seo", "marketing-website", "founder-decisions"]

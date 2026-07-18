@@ -1,5 +1,5 @@
 ---
-title: "How I Think About Python, Data, and AI from a Sales Background"
+title: "Python and AI Through a Sales Lens"
 description: "Most Python content is written for engineers. Here's how I frame it for people who think in revenue, pipelines, and customer behavior."
 publishedAt: 2026-06-14
 tags: ["python-for-marketing", "ai", "perspective"]

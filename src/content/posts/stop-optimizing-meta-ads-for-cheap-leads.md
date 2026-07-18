@@ -1,5 +1,5 @@
 ---
-title: "How to Stop Optimizing Meta Ads for Cheap Leads and Start Optimizing for Revenue"
+title: "Stop Optimizing Meta Ads for Cheap Leads"
 description: "Most Meta ad accounts are tuned for the wrong metric. Here is how business owners can redesign their campaigns around real revenue — from click to sale."
 publishedAt: 2026-07-18
 tags: ["meta ads", "lead generation", "attribution", "roas", "d2c", "b2b sales"]

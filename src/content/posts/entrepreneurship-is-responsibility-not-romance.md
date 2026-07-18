@@ -1,6 +1,6 @@
 ---
 title: "Entrepreneurship Is Responsibility, Not Romance"
-description: "After five years as a full-time founder and a real financial loss, here is why I no longer tell everyone to start a company — and why I do not discourage it either."
+description: "After five years as a full-time founder and a real financial loss: why I no longer tell everyone to start a company — and why I don't either."
 publishedAt: 2026-06-19
 tags: ["founder", "bootstrapping", "career", "risk", "decision-making"]
 featured: false
