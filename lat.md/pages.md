@@ -19,6 +19,12 @@ Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead ge
 
 `src/pages/writing/[...slug].astro` — post detail via `getStaticPaths` over `posts` collection. Renders `BlogPost` layout with post data + `<Content />`.
 
+### Revenue-first pillar posts
+
+Pillar content that explains Meta advertising as a revenue discipline rather than a traffic game. Each article targets business owners and decision-makers who pay for ads but need clearer ties to actual sales.
+
+- `/writing/stop-optimizing-meta-ads-for-cheap-leads` — Business-owner guide to redesigning Meta campaigns around cost per qualified lead, cost per sale, and revenue per ad dollar instead of vanity lead volume.
+
 ## /open-source
 
 `src/pages/open-source/index.astro` — all projects as cards. Shows title, status badge, description, stack tags, GitHub/demo/details links.
