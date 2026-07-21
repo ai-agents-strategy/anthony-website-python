@@ -1,0 +1,324 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { YOUTUBE_URL } from '../consts';
+
+const SITE_URL = 'https://www.anthony.id';
+const PAGE_URL = `${SITE_URL}/youtube/`;
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': PAGE_URL,
+  url: PAGE_URL,
+  name: 'Anthony Christmantoro - YouTube Channel',
+  description:
+    'Building profitable businesses with marketing, AI, and systems. Practical insights on profitability, CAC, LTV, ROAS, cash flow, and WhatsApp commerce.',
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Anthony Christmantoro',
+    url: SITE_URL,
+    sameAs: [YOUTUBE_URL],
+    jobTitle: 'Founder',
+    worksFor: {
+      '@type': 'Organization',
+      name: 'ChatAgent',
+      url: 'https://www.chatagent.so',
+    },
+  },
+});
+---
+
+<Layout
+  title="YouTube - Building Profitable Businesses with Marketing, AI & Systems"
+  description="I share practical insights on how to grow a business that's profitable, scalable, and built for the long term. Topics include CAC, LTV, ROAS, cash flow, AI systems, and WhatsApp commerce."
+  keywords="YouTube channel, business growth, profitability, marketing AI, WhatsApp commerce, CAC, LTV, ROAS, cash flow, business systems"
+  schema={schema}
+  canonical={PAGE_URL}
+  alternates={[
+    { hreflang: 'en', href: PAGE_URL },
+    { hreflang: 'x-default', href: PAGE_URL },
+  ]}
+>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="badge">YouTube Channel</span>
+      <h1>Building Profitable Businesses with Marketing, AI & Systems</h1>
+      <p class="lead">
+        I share practical insights on how to grow a business that's profitable, scalable, and built for the long term—not just one that gets more traffic.
+      </p>
+
+      <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" class="button button-primary">
+        Subscribe on YouTube
+      </a>
+    </div>
+  </section>
+
+  <!-- Core belief -->
+  <section class="section">
+    <div class="section-content">
+      <h2>Because numbers can lie.</h2>
+      <ul class="belief-list">
+        <li><span class="marker">•</span> More leads don't always mean more profit.</li>
+        <li><span class="marker">•</span> High ROAS doesn't always mean a healthy business.</li>
+        <li><span class="marker">•</span> Revenue means nothing without strong margins and cash flow.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section class="section section-alt">
+    <div class="section-content">
+      <h2>Topics I cover</h2>
+      <div class="topic-grid">
+        {
+          [
+            'Business growth & profitability',
+            'Marketing metrics that actually matter',
+            'Customer acquisition vs. retention',
+            'CAC, LTV, ROAS & cash flow',
+            'AI for sales, marketing & operations',
+            'WhatsApp as your storefront & sales engine',
+            'Business systems & automation',
+            'Data-driven decision making',
+          ].map((topic) => (
+            <div class="topic-card">
+              <span class="topic-marker">▸</span>
+              <span>{topic}</span>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- What you'll learn -->
+  <section class="section">
+    <div class="section-content">
+      <h2>What you'll learn</h2>
+      <ul class="learn-list">
+        <li><span class="arrow">→</span> Why businesses lose money even with successful ad campaigns</li>
+        <li><span class="arrow">→</span> How to measure the health of your business beyond revenue</li>
+        <li><span class="arrow">→</span> Why retention creates more value than constantly chasing new customers</li>
+        <li><span class="arrow">→</span> How to build systems that scale without adding unnecessary complexity</li>
+        <li><span class="arrow">→</span> How AI can automate sales, customer service, and lead qualification</li>
+        <li><span class="arrow">→</span> Practical growth frameworks based on real business experience</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Featured video placeholder -->
+  <section class="section section-alt">
+    <div class="section-content">
+      <h2>Latest videos</h2>
+      <p class="caption">New videos will be embedded here as the channel grows.</p>
+      <div class="video-grid">
+        <div class="video-placeholder">
+          <p>Video embed area — ready for YouTube iframe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Credibility -->
+  <section class="section">
+    <div class="section-content">
+      <p class="quote">
+        Everything I share comes from building products, running campaigns, and solving real business problems.
+      </p>
+
+      <p class="body">
+        I am currently building <a href="https://www.chatagent.so" target="_blank" rel="noopener noreferrer" class="inline-link">ChatAgent</a>, a WhatsApp commerce platform that helps businesses turn conversations into revenue. The channel connects the thinking behind the product with the business lessons I have learned along the way.
+      </p>
+
+      <p class="location">📍 Jakarta, Indonesia</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-alt">
+    <div class="section-content">
+      <div class="cta-box">
+        <h2>Subscribe for practical business insights</h2>
+        <p>New videos on marketing, AI, systems, and building a business that actually makes money.</p>
+
+        <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" class="button button-primary">
+          Subscribe on YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    padding: 4rem 1rem 3rem;
+    background: linear-gradient(var(--gray-gradient)) no-repeat;
+    border-bottom: 1px solid rgb(var(--gray-light));
+  }
+  .hero-content {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .badge {
+    display: inline-block;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    background: rgb(var(--accent));
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.1;
+    margin: 0 0 1rem;
+    color: rgb(var(--black));
+  }
+  .lead {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: rgb(var(--gray-dark));
+    margin: 0 0 1.5rem;
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  .button-primary {
+    background: #cc0000;
+    color: white;
+  }
+  .button-primary:hover {
+    background: #a30000;
+  }
+  .section {
+    padding: 3rem 1rem;
+  }
+  .section-alt {
+    background: linear-gradient(var(--gray-gradient)) no-repeat;
+    border-top: 1px solid rgb(var(--gray-light));
+    border-bottom: 1px solid rgb(var(--gray-light));
+  }
+  .section-content {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .section h2 {
+    font-size: 1.6rem;
+    margin: 0 0 1.25rem;
+    color: rgb(var(--black));
+  }
+  .belief-list,
+  .learn-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgb(var(--gray-dark));
+  }
+  .belief-list li,
+  .learn-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+  }
+  .marker {
+    color: rgb(var(--black));
+    font-weight: 700;
+  }
+  .arrow {
+    color: rgb(var(--accent));
+    font-weight: 700;
+  }
+  .topic-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  @media (min-width: 640px) {
+    .topic-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .topic-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 1rem;
+    background: white;
+    border: 1px solid rgb(var(--gray-light));
+    border-radius: 0.75rem;
+    font-weight: 500;
+    color: rgb(var(--black));
+  }
+  .topic-marker {
+    color: rgb(var(--accent));
+    font-weight: 700;
+  }
+  .caption {
+    color: rgb(var(--gray));
+    margin: 0 0 1rem;
+  }
+  .video-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  .video-placeholder {
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border: 2px dashed rgb(var(--gray-light));
+    border-radius: 0.75rem;
+    color: rgb(var(--gray));
+    text-align: center;
+  }
+  .quote {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: rgb(var(--gray-dark));
+    margin: 0 0 1.25rem;
+  }
+  .body {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgb(var(--gray-dark));
+    margin: 0 0 1.25rem;
+  }
+  .inline-link {
+    color: rgb(var(--accent));
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .inline-link:hover {
+    text-decoration: underline;
+  }
+  .location {
+    color: rgb(var(--gray));
+    font-weight: 500;
+  }
+  .cta-box {
+    padding: 2rem;
+    background: white;
+    border: 1px solid rgb(var(--gray-light));
+    border-radius: 1rem;
+  }
+  .cta-box h2 {
+    margin-bottom: 0.75rem;
+  }
+  .cta-box p {
+    color: rgb(var(--gray-dark));
+    margin: 0 0 1.25rem;
+  }
+</style>
