@@ -46,6 +46,7 @@ const { resume, pageTitle, canonicalPath } = Astro.props;
 		<BaseHead
 			title={pageTitle}
 			description={resume.about}
+			noindex={true}
 		/>
 		<link rel="canonical" href={`https://anthony.id${canonicalPath}`} />
 		<style>
