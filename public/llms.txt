@@ -1,0 +1,36 @@
+# Anthony Christmantoro — Meta Ads & WhatsApp Commerce Research
+
+> Meta Ads lead generation specialist and WhatsApp Business API expert. I publish research on Meta Ads attribution, WhatsApp conversion tracking, and conversational commerce. I track every ad dollar from click to closed sale.
+
+## What I Write About
+
+### Meta Ads & Attribution
+- [How We Track Every Ad Dollar to a Closed Sale](https://www.anthony.id/writing/how-we-track-every-ad-dollar-to-closed-sale)
+- [CTR and CPL Are Not Enough: The Metrics That Matter](https://www.anthony.id/writing/ctr-cpl-cpql-cac-the-metrics-that-matter)
+- [Five Questions to Ask Your Meta Ads Agency Every Month](https://www.anthony.id/writing/five-questions-meta-ads-agency-monthly)
+- [The Real Reason Your Meta Ads ROAS Looks Wrong](https://www.anthony.id/writing/the-real-reason-your-meta-ads-roas-looks-wrong)
+- [Stop Optimizing Meta Ads for Cheap Leads](https://www.anthony.id/writing/stop-optimizing-meta-ads-for-cheap-leads)
+
+### WhatsApp & Conversational Commerce
+- [How We Qualify Leads Inside WhatsApp Before the Sales Team Touches Them](https://www.anthony.id/writing/how-we-qualify-leads-inside-whatsapp)
+- [WhatsApp Coexistence: What It Is and Why It Matters](https://www.chatagent.so/blog/whatsapp-coexistence/)
+- [Click-to-WhatsApp Ads: The Full Pipeline](https://www.chatagent.so/blog/whatsapp-conversational-commerce/)
+
+### Growth & Strategy
+- [Entrepreneurship Is Responsibility, Not Romance](https://www.anthony.id/writing/entrepreneurship-is-responsibility-not-romance)
+- [Why 2,000 Leads Did Not Move Revenue: A Growth Audit](https://www.anthony.id/writing/lima-tahun-founder-2000-leads-conversion)
+- [Technology Is Not the Business. Demand Is.](https://www.anthony.id/writing/technology-is-not-the-business-demand-is)
+
+## The Product
+
+I built [chatagent.so](https://www.chatagent.so) — an AI WhatsApp commerce platform that tracks Meta Ads leads from click to closed sale. It's the tool I use to prove the ideas in my articles actually work.
+
+## Contact
+
+- [Consulting](https://www.anthony.id/consulting) — Meta Ads campaign management and WhatsApp integration
+- [LinkedIn](https://www.linkedin.com/in/christmantoro) — Connect for Meta Ads insights
+- [YouTube](https://www.youtube.com/@anthonychristmantoro) — Tutorials on Meta Ads and WhatsApp
+
+## Meta Technology Partner
+
+I'm an official Meta Technology Provider for WhatsApp Business. This means I can provision WhatsApp API numbers, build custom workflows, and handle compliance — all costs passed through directly from Meta with zero markup.
