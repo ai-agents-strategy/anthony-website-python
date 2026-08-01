@@ -3,7 +3,7 @@
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -27,7 +27,37 @@ function buildPostDateMap() {
 	return map;
 }
 
+function buildStaticPageMtimeMap() {
+	const map = new Map();
+	const pagesDir = fileURLToPath(new URL('./src/pages', import.meta.url));
+	try {
+		function walk(dir) {
+			for (const entry of readdirSync(dir, { withFileTypes: true })) {
+				const full = join(dir, entry.name);
+				if (entry.isDirectory()) {
+					walk(full);
+				} else if (entry.name.endsWith('.astro') && !entry.name.includes('[')) {
+					const rel = full.replace(pagesDir, '').replace(/\\/g, '/');
+						let urlPath;
+						if (rel === '/index.astro') {
+							urlPath = '/';
+						} else if (rel.endsWith('/index.astro')) {
+							urlPath = rel.replace('/index.astro', '') || '/';
+						} else {
+							urlPath = rel.replace('.astro', '') || '/';
+						}
+					const mtime = statSync(full).mtime;
+					map.set(urlPath, mtime.toISOString());
+				}
+			}
+		}
+		walk(pagesDir);
+	} catch {}
+	return map;
+}
+
 const postDateMap = buildPostDateMap();
+const staticPageMtimeMap = buildStaticPageMtimeMap();
 
 // https://astro.build/config
 export default defineConfig({
@@ -40,11 +70,17 @@ export default defineConfig({
 		sitemap({
 			filter: (page) => !page.includes('/case-studies'),
 			serialize(item) {
-				const match = item.url.match(/\/writing\/([^/]+)\/?$/);
-				if (match) {
-					const date = postDateMap.get(match[1]);
+				const urlPath = new URL(item.url).pathname.replace(/\/$/, '') || '/';
+				// Blog posts: use frontmatter date (more accurate than file mtime)
+				const blogMatch = urlPath.match(/^\/writing\/([^/]+)$/);
+				if (blogMatch) {
+					const date = postDateMap.get(blogMatch[1]);
 					if (date) return { ...item, lastmod: date };
 				}
+				// Static pages: use file modification time
+				const mtime = staticPageMtimeMap.get(urlPath);
+				if (mtime) return { ...item, lastmod: mtime };
+				// Fallback: use build time
 				return item;
 			},
 		}),
