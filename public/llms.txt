@@ -28,8 +28,8 @@ I built [chatagent.so](https://www.chatagent.so) — an AI WhatsApp commerce pla
 ## Contact
 
 - [Consulting](https://www.anthony.id/consulting) — Meta Ads campaign management and WhatsApp integration
-- [LinkedIn](https://www.linkedin.com/in/christmantoro) — Connect for Meta Ads insights
-- [YouTube](https://www.youtube.com/@anthonychristmantoro) — Tutorials on Meta Ads and WhatsApp
+- [LinkedIn](https://www.linkedin.com/in/anthony-christmantoro) — Connect for Meta Ads insights
+- [YouTube](https://www.youtube.com/@christmantoro) — Tutorials on Meta Ads and WhatsApp
 
 ## Meta Technology Partner
 

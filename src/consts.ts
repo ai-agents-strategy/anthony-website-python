@@ -4,5 +4,5 @@ export const SITE_DESCRIPTION =
 export const SITE_AUTHOR = 'Anthony Christmantoro';
 export const GITHUB_URL = 'https://github.com/christmantoro';
 export const LINKEDIN_URL = 'https://linkedin.com/in/anthony-christmantoro';
-export const YOUTUBE_URL = 'https://www.youtube.com/@anthonychristmantoro';
+export const YOUTUBE_URL = 'https://www.youtube.com/@christmantoro';
 export const EMAIL = 'christmantoro@gmail.com';
