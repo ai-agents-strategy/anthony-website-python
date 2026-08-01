@@ -5,11 +5,10 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 
 function buildPostDateMap() {
 	const map = new Map();
-	const postsDir = fileURLToPath(new URL('./src/content/posts', import.meta.url));
+	const postsDir = join(process.cwd(), 'src', 'content', 'posts');
 	try {
 		for (const file of readdirSync(postsDir)) {
 			if (!file.endsWith('.md') && !file.endsWith('.mdx')) continue;
@@ -29,7 +28,7 @@ function buildPostDateMap() {
 
 function buildStaticPageMtimeMap() {
 	const map = new Map();
-	const pagesDir = fileURLToPath(new URL('./src/pages', import.meta.url));
+	const pagesDir = join(process.cwd(), 'src', 'pages');
 	try {
 		function walk(dir) {
 			for (const entry of readdirSync(dir, { withFileTypes: true })) {
