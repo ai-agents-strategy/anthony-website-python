@@ -1,0 +1,473 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+const SITE_URL = 'https://www.anthony.id';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/ai-agents-with-your-team`,
+      url: `${SITE_URL}/ai-agents-with-your-team`,
+      name: 'How to Put AI Agents to Work With the Team You Already Have',
+      description:
+        'Most AI adoption fails because companies try to replace people instead of giving them a teammate. A practical model for handing work between your team and an AI agent.',
+      breadcrumb: {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'AI Agents With Your Team',
+            item: `${SITE_URL}/ai-agents-with-your-team`,
+          },
+        ],
+      },
+    },
+    {
+      '@type': 'Article',
+      headline: 'How to Put AI Agents to Work With the Team You Already Have',
+      author: {
+        '@type': 'Person',
+        name: 'Anthony Christmantoro',
+        url: SITE_URL,
+        jobTitle: 'Meta Technology Partner',
+      },
+      publisher: { '@type': 'Person', name: 'Anthony Christmantoro' },
+      about: ['AI adoption', 'AI agents', 'sales operations', 'WhatsApp'],
+      inLanguage: 'en',
+    },
+  ],
+});
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title="How to Put AI Agents to Work With Your Existing Team — Anthony Christmantoro"
+      description="Most AI adoption fails because companies try to replace people instead of giving them a teammate. A practical model for handing work between your team and an AI agent."
+    />
+    <script type="application/ld+json" set:html={schema} />
+    <style>
+      .page-title {
+        margin-bottom: 0.35em;
+        line-height: 1.25;
+      }
+      .tagline {
+        color: rgb(var(--gray));
+        font-size: 1.12em;
+        line-height: 1.65;
+        margin-top: 0;
+        margin-bottom: 2.2em;
+      }
+      .content h2 {
+        font-size: 1.3em;
+        margin-top: 2.6em;
+        margin-bottom: 0.6em;
+        color: rgb(var(--black));
+      }
+      .content h3 {
+        font-size: 1.05em;
+        margin-top: 1.6em;
+        margin-bottom: 0.4em;
+      }
+      .lead {
+        font-size: 1.05em;
+        line-height: 1.75;
+        margin-bottom: 1.2em;
+      }
+      .split {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.4em;
+        margin: 1.8em 0;
+      }
+      .split-card {
+        border: 1px solid rgb(var(--gray-light));
+        border-radius: 12px;
+        padding: 1.3em 1.4em;
+      }
+      .split-card h3 {
+        margin: 0 0 0.6em 0;
+        font-size: 1em;
+      }
+      .split-card.agent h3 {
+        color: var(--accent);
+      }
+      .split-card ul {
+        margin: 0;
+        padding-left: 1.1em;
+        color: rgb(var(--gray-dark));
+      }
+      .split-card li {
+        margin-bottom: 0.45em;
+        line-height: 1.55;
+        font-size: 0.95em;
+      }
+      .rule {
+        border-left: 4px solid var(--accent);
+        background: rgb(var(--gray-light), 0.35);
+        padding: 1em 1.3em;
+        border-radius: 0 8px 8px 0;
+        margin: 1.1em 0;
+      }
+      .rule strong {
+        display: block;
+        margin-bottom: 0.3em;
+        color: rgb(var(--black));
+      }
+      .rule p {
+        margin: 0;
+        color: rgb(var(--gray-dark));
+        line-height: 1.6;
+        font-size: 0.97em;
+      }
+      .gap-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.6em 0;
+        font-size: 0.95em;
+      }
+      .gap-table th,
+      .gap-table td {
+        text-align: left;
+        padding: 0.75em 0.8em;
+        border-bottom: 1px solid rgb(var(--gray-light));
+        vertical-align: top;
+        line-height: 1.55;
+      }
+      .gap-table th {
+        font-size: 0.82em;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: rgb(var(--black));
+      }
+      .gap-table td:first-child {
+        font-weight: 600;
+        color: rgb(var(--black));
+        white-space: nowrap;
+      }
+      .steps {
+        counter-reset: step;
+        list-style: none;
+        padding: 0;
+        margin: 1.6em 0;
+      }
+      .steps li {
+        counter-increment: step;
+        position: relative;
+        padding-left: 2.6em;
+        margin-bottom: 1em;
+        line-height: 1.6;
+        color: rgb(var(--gray-dark));
+      }
+      .steps li::before {
+        content: counter(step);
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1.8em;
+        height: 1.8em;
+        border-radius: 50%;
+        background: var(--accent);
+        color: white;
+        font-size: 0.8em;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .steps li strong {
+        color: rgb(var(--black));
+      }
+      .quote {
+        border-left: 3px solid var(--accent);
+        padding: 0.2em 0 0.2em 1.2em;
+        margin: 1.8em 0;
+        font-size: 1.08em;
+        line-height: 1.65;
+        color: rgb(var(--black));
+        font-style: italic;
+      }
+      .cta-box {
+        background: linear-gradient(135deg, rgb(var(--gray-light), 0.6), rgb(var(--gray-light), 0.3));
+        border: 2px solid var(--accent);
+        border-radius: 12px;
+        padding: 2em;
+        margin: 3em 0;
+        text-align: center;
+      }
+      .cta-box h2 {
+        margin-top: 0;
+      }
+      .cta-button {
+        display: inline-block;
+        background: var(--accent);
+        color: white;
+        padding: 0.8em 2em;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 1em;
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .cta-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+      .note {
+        font-size: 0.92em;
+        color: rgb(var(--gray));
+        margin-top: 2.5em;
+        padding-top: 1.2em;
+        border-top: 1px solid rgb(var(--gray-light));
+      }
+    </style>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <div class="content">
+        <h1 class="page-title">Put AI agents to work with the team you already have</h1>
+        <p class="tagline">
+          Most AI projects fail for a boring reason. Companies treat the agent as a replacement,
+          so the team quietly refuses to use it. The ones that work treat the agent as a new
+          colleague with a narrow job and a clear handoff.
+        </p>
+
+        <div class="content">
+          <h2>The mistake nobody admits</h2>
+          <p class="lead">
+            A company buys an AI tool. The tool gets handed to individuals. A few curious people
+            try it. Everyone else waits to see what happens. Six months later the licences renew
+            and nothing about the work has changed.
+          </p>
+          <p class="lead">
+            Then the conclusion is "the AI didn't work." It usually did work. It just had no place
+            in how the team actually operates.
+          </p>
+          <div class="quote">
+            The unit of AI adoption is not the person. It is the workflow.
+          </div>
+          <p class="lead">
+            If the agent does not sit inside a process the team already runs, it is a hobby. If it
+            does, it becomes a colleague.
+          </p>
+        </div>
+
+        <div class="content">
+          <h2>What an agent is actually good at</h2>
+          <p class="lead">
+            Being honest about this saves money. An agent is not a junior employee who will grow
+            into the role.
+          </p>
+
+          <div class="split">
+            <div class="split-card agent">
+              <h3>Give the agent</h3>
+              <ul>
+                <li>Perfect recall of every conversation</li>
+                <li>Watching dates and never missing one</li>
+                <li>Summarising a long thread in seconds</li>
+                <li>Doing the same step the same way every time</li>
+                <li>Working at 2am without complaining</li>
+              </ul>
+            </div>
+            <div class="split-card">
+              <h3>Keep with your team</h3>
+              <ul>
+                <li>Judging whether a buyer is serious</li>
+                <li>Reading the room in a negotiation</li>
+                <li>Deciding to break the rule for one case</li>
+                <li>Taking responsibility when it goes wrong</li>
+                <li>Being trusted by a nervous customer</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="lead">
+            Most failures come from asking the agent to do the right column, or asking people to
+            do the left one.
+          </p>
+        </div>
+
+        <div class="content">
+          <h2>Four rules for the handoff</h2>
+          <p class="lead">
+            These are the rules I use when I put an agent into a sales team. They are not
+            technical. They are about who owns what.
+          </p>
+
+          <div class="rule">
+            <strong>1. The agent remembers. The human decides.</strong>
+            <p>
+              The agent can hold every detail of two hundred conversations. It cannot decide who
+              to push. That call stays with a person, and the person must know they own it.
+            </p>
+          </div>
+
+          <div class="rule">
+            <strong>2. Hand off with context, not with a notification.</strong>
+            <p>
+              "You have one follow-up" is useless. "This buyer asked for the price on Monday,
+              mentioned a bank problem, and has not replied since" is a reason to call. The
+              summary is the product.
+            </p>
+          </div>
+
+          <div class="rule">
+            <strong>3. One owner per task. Never both.</strong>
+            <p>
+              The moment "the agent handles it and the rep also handles it" becomes true, things
+              fall through the gap between them. Every step needs a single name against it.
+            </p>
+          </div>
+
+          <div class="rule">
+            <strong>4. The human must be able to see what the agent did.</strong>
+            <p>
+              Trust is built by an audit trail, not by a promise. If a rep cannot check what the
+              agent said to their customer, they will not let it speak again.
+            </p>
+          </div>
+        </div>
+
+        <div class="content">
+          <h2>Three gaps that stop adoption</h2>
+          <p class="lead">
+            When an AI project stalls, it is almost never the model. Check these three first.
+          </p>
+          <table class="gap-table">
+            <thead>
+              <tr>
+                <th>Gap</th>
+                <th>What it looks like</th>
+                <th>The fix</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tool gap</td>
+                <td>Licences bought, work unchanged. "Only three people use it."</td>
+                <td>Attach the agent to a process that already exists, with a named owner.</td>
+              </tr>
+              <tr>
+                <td>Memory gap</td>
+                <td>The agent starts from zero every session. Staff paste the same context in each time.</td>
+                <td>Build the customer memory once, in one place, and connect it to every channel.</td>
+              </tr>
+              <tr>
+                <td>Proof gap</td>
+                <td>A pilot ran. Nobody measured it. "It felt like it was helping."</td>
+                <td>One metric, a baseline taken before the build, and a 30-day review.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="content">
+          <h2>What it looks like in practice</h2>
+          <p class="lead">
+            I built this for a freight forwarding company with a B2B sales team. Hundreds of open
+            WhatsApp conversations, each with its own history and its own promises. The context
+            lived in the heads of six people.
+          </p>
+          <p class="lead">
+            The first thing we did was not a build. It was a map. We wrote down every step from
+            first message to signed deal, and put a number against how long each step waited. The
+            work took minutes. The waiting took days.
+          </p>
+          <p class="lead">
+            The agent we built was narrow on purpose. It read every conversation, wrote down the
+            customer context, and each morning produced a short list per rep: who to contact,
+            what they last asked, and what was promised. The rep still decided what to do with
+            it.
+          </p>
+          <p class="lead">
+            Some of it did not work at first. The first summaries were too long, so nobody read
+            them. The first scoring was too clever, so reps ignored it. We cut both down until the
+            output was three lines and one number.
+          </p>
+          <div class="quote">
+            The agent did not replace anyone. It removed the reason people were forgetting.
+          </div>
+        </div>
+
+        <div class="content">
+          <h2>How to start in 30 days</h2>
+          <p class="lead">
+            Do not start with a strategy document. Start with the process people already complain
+            about.
+          </p>
+          <ol class="steps">
+            <li>
+              <strong>Pick the complaint.</strong> Ask your team what annoys them most about the
+              week. That is your candidate. Do not pick the most impressive use case.
+            </li>
+            <li>
+              <strong>Map it by waiting time.</strong> Write each step on a note. Between steps,
+              ask what waits there and for how long. The longest wait is where the money leaks.
+            </li>
+            <li>
+              <strong>Give the agent the recall part only.</strong> Recording, summarising,
+              watching dates, remembering what was promised. Keep judgement and contact with your
+              people.
+            </li>
+            <li>
+              <strong>Name one owner.</strong> A person, not a team. Someone who answers for this
+              step every week.
+            </li>
+            <li>
+              <strong>Measure one number.</strong> Response time is a good first one. Take the
+              baseline before anything is built, then look again after 30 days.
+            </li>
+          </ol>
+          <p class="lead">
+            If the number does not move in 30 days, stop and change the process rather than the
+            tool. That is the whole discipline.
+          </p>
+        </div>
+
+        <div class="content">
+          <h2>Where this usually goes wrong in Indonesia</h2>
+          <p class="lead">
+            Two local habits break the model, and both are understandable.
+          </p>
+          <p class="lead">
+            <strong>First, hiring is the default answer.</strong> When a process breaks, the
+            instinct is to add a person, because people are affordable here. That instinct is not
+            wrong. It is just slow and expensive at the third hire. An agent is the cheaper
+            version of the same decision, with the advantage that it does not resign.
+          </p>
+          <p class="lead">
+            <strong>Second, the team fears the agent is watching them.</strong> If the first thing
+            an agent does is report individual performance to the boss, the team will sabotage it
+            within a month. Start with the agent helping the rep, not auditing the rep. Visibility
+            for the manager can come later, once the rep trusts the tool.
+          </p>
+        </div>
+
+        <div class="cta-box">
+          <h2>If you want to talk it through</h2>
+          <p>
+            I am happy to look at one process with you and tell you honestly whether an agent is
+            the right answer. Sometimes it is not, and I will say so.
+          </p>
+          <a href="https://cal.com/anthony/30min" class="cta-button">Book a conversation</a>
+        </div>
+
+        <p class="note">
+          I am a Meta Technology Partner and I build WhatsApp lead handling for sales teams. The
+          tools I use are mine, but the advice above is not tied to them. Most of it is about
+          ownership, and you can apply it without buying anything.
+        </p>
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

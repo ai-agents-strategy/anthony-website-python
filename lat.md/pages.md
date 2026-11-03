@@ -60,6 +60,16 @@ Tech-note box keeps the stack (technical layer sits below the revenue promise). 
 
 `src/pages/contact.astro` — three contact cards: email, GitHub, LinkedIn. No form — direct links for v1. Copy frames the ask as "reports stop at leads and clicks → track to revenue".
 
+## /ai-agents-with-your-team
+
+`src/pages/ai-agents-with-your-team.astro` — value page, not a sales page. No prices, no hire language.
+
+Teaches how an AI agent is adopted inside an existing team instead of replacing people. Core claim: the unit of AI adoption is the workflow, not the person.
+
+Sections: the adoption mistake, what an agent is good at vs what stays with the team, four handoff rules (agent remembers / human decides; hand off with context not notification; one owner per task; the human must see what the agent did), three adoption gaps (tool / memory / proof) with fixes, a worked example from a B2B freight sales team, a 30-day start sequence, and two Indonesia-specific failure modes (hire-first instinct, team fears surveillance).
+
+CTA is a conversation, not a purchase. Closes with a disclosure that the advice is not tied to Anthony's tools. Links from the main nav as "AI & Team".
+
 ## /ats
 
 `/ats` redirects to `/resume/ats`, the canonical role-first resume hub.
