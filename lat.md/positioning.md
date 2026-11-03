@@ -12,13 +12,24 @@ Removed audience: hiring managers. The site no longer positions for employment. 
 
 ## Public identity
 
-- Title: **Meta Ecosystem Educator | T-Shaped Marketer | Meta Technology Partner**
-- Tagline: **Go T-shaped on Meta. Go deep on CTWA.**
-- Promise: teach digital marketers the full Meta Ecosystem — from campaign strategy to Click-to-WhatsApp to bottom-funnel attribution — through frameworks and systems built on real ad accounts.
-- Differentiator: practitioner-educator. Runs real campaigns, builds real tools, teaches from results — not theory.
-- Language: **practitioner-first language.** Teach the system, show the result, explain the why. Business owners and marketers both understand outcomes — leads in, revenue out.
+- Title: **Marketing and Sales Operations | Meta Technology Partner**
+- Headline: **"Anyone can write a strategy. Almost nobody will watch your numbers every week."**
+- Promise: set up marketing and sales operations, then run them week by week — so the owner knows which channel produces customers and someone answers for the number.
+- Differentiator: **weekly attention plus accountability**, not advice. Strategy is now cheap because AI generates it. Consistent monitoring is scarce because it requires a named person who shows up. The offer is Map → Set up → Run it (weekly), and step three is the moat.
+- Language: **plain, business-owner language.** Short sentences. No jargon. No acronyms the buyer does not already use.
+- Scope guard: **sales and marketing operations only.** Not HR, finance, inventory or general operations work.
 
-"Fractional CMO" is used only in underground/client-selling contexts. It must not appear on the public website.
+"Fractional CMO" and "Fractional Growth Marketing Manager" are not used on the public website. They describe the commercial shape, not the promise.
+
+## Week-by-week model
+
+The business is built on recurring attention, not on advice or one-off projects.
+
+1. Map — 2 week audit, one-time. Finds where the money leaks.
+2. Set up — tracking, lead routing, dashboard, one owner per step.
+3. Run it — weekly 30 minute review plus a one page monthly report. Recurring.
+
+Step three is the differentiator and the recurring revenue. Anyone can be hired for steps one and two.
 
 ## Teach-to-attract model
 

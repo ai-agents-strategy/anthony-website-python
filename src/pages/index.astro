@@ -3,33 +3,22 @@ import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import HomeAbout from '../components/HomeAbout.astro';
-import HomeCapabilities from '../components/HomeCapabilities.astro';
-import HomeCaseStudies from '../components/HomeCaseStudies.astro';
-import HomeHero from '../components/HomeHero.astro';
-import HomeTechStack from '../components/HomeTechStack.astro';
-import HomePostList from '../components/HomePostList.astro';
-import HomeProduct from '../components/HomeProduct.astro';
-import ogImage from '../assets/og-image.png';
-import { GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import FormattedDate from '../components/FormattedDate.astro';
+import { GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
 
 const posts = (await getCollection('posts'))
 	.filter((p) => !p.data.draft)
 	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
-	.slice(0, 3);
-
-const caseStudies = (await getCollection('case-studies'))
-	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
-	.slice(0, 3);
+	.slice(0, 5);
 
 const personSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'Meta Ads Lead Generation Expert',
+	jobTitle: 'Marketing and Sales Operations',
 	description:
-		'Meta Technology Partner running lead generation campaigns tracked from first click to closed sale, so businesses see the true return on every ad dollar.',
+		'I set up marketing and sales operations for growing businesses, then run them week by week.',
 	sameAs: [GITHUB_URL, LINKEDIN_URL],
 };
 ---
@@ -37,18 +26,240 @@ const personSchema = {
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} image={ogImage} />
+		<BaseHead
+			title="Anthony Christmantoro — Marketing and Sales Operations"
+			description="Anyone can write a strategy. Almost nobody will watch your numbers every week. I set up marketing and sales operations, then run them with you."
+		/>
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
+		<style>
+			body {
+				background: #fff;
+			}
+			main {
+				max-width: 34em;
+				padding: 2em 1.2em 4em;
+			}
+			p {
+				margin: 0 0 1.1em 0;
+			}
+			hr {
+				border: 0;
+				border-top: 1px solid rgb(var(--gray-light));
+				margin: 3em 0;
+			}
+			h1 {
+				font-size: 2.1em;
+				line-height: 1.2;
+				letter-spacing: -0.01em;
+				margin-bottom: 0.8em;
+			}
+			h2 {
+				font-size: 1.1em;
+				text-transform: uppercase;
+				letter-spacing: 0.08em;
+				color: rgb(var(--gray));
+				font-weight: 700;
+				margin: 0 0 1em 0;
+			}
+			.lead {
+				font-size: 1.15em;
+				line-height: 1.65;
+			}
+			.hook {
+				color: rgb(var(--gray-dark));
+			}
+			.actions {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 1.4em;
+				margin: 2em 0 0;
+				font-size: 1em;
+			}
+			.actions a {
+				text-decoration: underline;
+				text-underline-offset: 3px;
+			}
+			ol.steps {
+				padding-left: 1.1em;
+				margin: 0 0 1.2em;
+			}
+			ol.steps li {
+				margin-bottom: 1em;
+				line-height: 1.65;
+			}
+			ol.steps strong {
+				color: rgb(var(--black));
+			}
+			ul.plain {
+				padding-left: 1.1em;
+				margin: 0 0 1.2em;
+			}
+			ul.plain li {
+				margin-bottom: 0.5em;
+				line-height: 1.65;
+			}
+			dl.numbers {
+				margin: 0 0 1.4em;
+			}
+			dl.numbers div {
+				display: flex;
+				gap: 0.6em;
+				padding: 0.45em 0;
+				border-bottom: 1px solid rgb(var(--gray-light));
+			}
+			dl.numbers dt {
+				font-weight: 700;
+				color: rgb(var(--black));
+				min-width: 7em;
+			}
+			dl.numbers dd {
+				margin: 0;
+			}
+			.posts {
+				list-style: none;
+				padding: 0;
+				margin: 0;
+			}
+			.posts li {
+				margin-bottom: 0.9em;
+				line-height: 1.55;
+			}
+			.posts time {
+				color: rgb(var(--gray));
+				font-size: 0.9em;
+				margin-right: 0.5em;
+			}
+			.close {
+				font-size: 1.05em;
+			}
+			.foot {
+				font-size: 0.9em;
+				color: rgb(var(--gray));
+				margin-top: 0.5em;
+			}
+		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<HomeHero />
-			<HomeCapabilities />
-			<HomeProduct />
-			<HomeCaseStudies caseStudies={caseStudies} />
-			<HomePostList posts={posts} />
-			<HomeAbout />
+			<h1>Anyone can write a strategy. Almost nobody will watch your numbers every week.</h1>
+
+			<p class="lead">
+				I am Anthony. I set up marketing and sales operations for growing businesses, then run
+				them with you week by week.
+			</p>
+
+			<p class="actions">
+				<a href="https://cal.com/anthony/30min">Book a 30 minute call</a>
+				<a href="/ai-agents-with-your-team">How the week works</a>
+			</p>
+
+			<hr />
+
+			<h2>The problem</h2>
+			<p>
+				Your budget is spread across Meta Ads, an agency, a freelancer and WhatsApp. Reports
+				arrive from three places. Nobody can say which channel produces customers.
+			</p>
+			<p class="hook">
+				You are guessing with your own money. And you dread the question, is the marketing
+				working.
+			</p>
+			<p>
+				That is not a lead problem. Nobody owns the whole picture, so nothing gets fixed and
+				nobody notices for a month.
+			</p>
+
+			<hr />
+
+			<h2>What I do</h2>
+			<p>
+				Marketing operations is the boring part that decides whether any of it works. Tracking,
+				lead routing, the numbers, and one name against each step.
+			</p>
+			<p>Three things, in this order.</p>
+			<ol class="steps">
+				<li>
+					<strong>Map.</strong> Two weeks. I read your campaigns, your WhatsApp threads and
+					your pipeline, then show you where the money leaks.
+				</li>
+				<li>
+					<strong>Set up.</strong> Tracking that survives every handoff, lead routing, one
+					dashboard, one owner per step.
+				</li>
+				<li>
+					<strong>Run it.</strong> I manage the work and review it with you every week.
+					Monday, thirty minutes.
+				</li>
+			</ol>
+			<p>
+				The third one is the part most people skip. It is also the only part that holds.
+			</p>
+
+			<hr />
+
+			<h2>Proof</h2>
+			<dl class="numbers">
+				<div><dt>4,367</dt><dd>leads generated</dd></div>
+				<div><dt>IDR 5,621</dt><dd>best cost per lead</dd></div>
+				<div><dt>2.85%</dt><dd>average CTR</dd></div>
+				<div><dt>Meta</dt><dd>official technology partner</dd></div>
+			</dl>
+			<p>
+				I ran Pipeline, a B2B lead generation agency, as co-founder for four years. I built the
+				CRM and the automation we used, and I carried the profit and loss. Before that I led
+				marketing at a fintech startup and at Afterpay Indonesia.
+			</p>
+
+			<hr />
+
+			<h2>Who this is for</h2>
+			<ul class="plain">
+				<li>Businesses with real marketing spend and nobody senior owning it.</li>
+				<li>Sales that happen on WhatsApp, where leads go cold in the gap between ad and reply.</li>
+				<li>Long sales cycles. If someone buys in five minutes, you do not need me.</li>
+				<li>Owners who want to see the numbers, even when the numbers are uncomfortable.</li>
+			</ul>
+
+			<hr />
+
+			<h2>What I will not do</h2>
+			<ul class="plain">
+				<li>Promise a result before I have seen your numbers.</li>
+				<li>Report impressions and call it growth.</li>
+				<li>Run ads without fixing the follow-up first.</li>
+				<li>Take on more clients than I can answer for.</li>
+			</ul>
+
+			{
+				posts.length > 0 && (
+					<>
+						<hr />
+						<h2>Writing</h2>
+						<ul class="posts">
+							{posts.map((post) => (
+								<li>
+									<time datetime={post.data.publishedAt.toISOString()}>
+										<FormattedDate date={post.data.publishedAt} />
+									</time>
+									<a href={`/writing/${post.id}/`}>{post.data.title}</a>
+								</li>
+							))}
+						</ul>
+					</>
+				)
+			}
+
+			<hr />
+
+			<p class="close">
+				<a href="https://cal.com/anthony/30min">Book a 30 minute call</a>. Bring your ad account
+				and your WhatsApp inbox. I will tell you where I think the leak is, and whether I am
+				the right person to fix it.
+			</p>
+			<p class="foot">
+				Meta technology partner. I build WhatsApp lead handling for sales teams.
+			</p>
 		</main>
 		<Footer />
 	</body>

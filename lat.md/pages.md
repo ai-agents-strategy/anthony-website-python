@@ -4,14 +4,22 @@ All pages live in `src/pages/`. Static output — no SSR.
 
 ## /
 
-`src/pages/index.astro`
+`src/pages/index.astro` — single-file homepage, plain typographic layout (no component sections, no cards, no gradients). Narrow 34em measure, white background, hairline rules between blocks.
 
-Sections (all copy follows [[positioning#Site Positioning]] — Meta ads lead generation, revenue-first, business-owner language):
-1. **Hero** (`HomeHero`) — "Meta ads measured in revenue, not clicks." headline, lead about tracking every lead to the closed sale, two CTAs (primary: /products, secondary: /contact). Person JSON-LD schema in `index.astro` mirrors this (jobTitle: Meta Ads Lead Generation Expert).
-2. **Capabilities** (`HomeCapabilities`) — "How ad budget becomes revenue": four funnel steps (lead quality, tracked to sale, results back to Meta via CAPI, ROAS dashboard) plus why bottom-funnel tracking beats counting leads.
-3. **Case Studies** (`HomeCaseStudies`) — latest 3 from `case-studies` collection, link to `/case-studies`. Collection is empty for now, so it renders a coming-soon paragraph ("ad spend in, sales out") pointing to `/products`. Cards link to `/case-studies` (no detail route yet).
-4. **Writing** (`HomePostList`) — latest 3 non-draft posts sorted by `publishedAt` desc, link to `/writing`
-5. **About snippet** (`HomeAbout`) — revenue-tracking origin story, Meta Technology Partner, link to `/about`
+Built on a StoryBrand brandscript: the visitor is the hero, Anthony is the guide.
+
+Sections:
+1. **Headline** — "Anyone can write a strategy. Almost nobody will watch your numbers every week." States the shift: advice is now cheap, weekly attention is scarce.
+2. **Lead + actions** — one line of who Anthony is, then two text links: book a call (primary) and `/ai-agents-with-your-team` (transitional).
+3. **The problem** — budget spread across Meta Ads, an agency, a freelancer and WhatsApp; three sets of reports; nobody owns the whole picture.
+4. **What I do** — marketing operations, then the three-step offer: Map (2 weeks), Set up, Run it (weekly Monday review). Step three is named as the differentiator because it is what most people skip.
+5. **Proof** — 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, Meta technology partner, plus Pipeline agency background.
+6. **Who this is for** — four qualifiers, including the honest disqualifier "if someone buys in five minutes, you do not need me."
+7. **What I will not do** — four refusals that set scope.
+8. **Writing** — latest 5 non-draft posts, links use `post.id` (Astro 6: `slug` is undefined).
+9. **Close** — book a call, bring the ad account and the WhatsApp inbox.
+
+No prices anywhere. Person JSON-LD jobTitle is "Marketing and Sales Operations".
 
 ## /writing
 
