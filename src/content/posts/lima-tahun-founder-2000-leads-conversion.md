@@ -4,6 +4,7 @@ description: "Rp 14 juta in ad spend, 2.000 leads, and a revenue gap. What I reb
 publishedAt: 2026-06-16
 tags: ["growth", "revenue-ops", "conversion", "sales-velocity", "founder"]
 featured: false
+draft: true
 ---
 
 In 2021 I [left a salary to build my own company](/writing/entrepreneurship-is-responsibility-not-romance/).

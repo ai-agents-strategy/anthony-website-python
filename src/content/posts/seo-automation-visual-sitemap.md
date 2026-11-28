@@ -4,6 +4,7 @@ description: "How we built an automated visual sitemap using WordPress, FastAPI,
 publishedAt: 2026-06-16
 tags: ["seo", "technical-seo", "automation", "wordpress", "fastapi", "react-flow"]
 featured: false
+draft: true
 ---
 
 Technical SEO has a reputation for being boring. It is not the exciting part of marketing. You do not get applause for fixing a sitemap. But if your sitemap is wrong, search engines miss pages that could have brought you traffic.

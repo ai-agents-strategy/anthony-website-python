@@ -5,6 +5,7 @@ publishedAt: 2026-06-08
 updatedAt: 2026-07-18
 tags: ["meta ads", "reporting", "attribution", "revenue tracking", "lean team"]
 featured: true
+draft: true
 ---
 
 By the time the agency report lands in your inbox, you have already approved next week's budget.

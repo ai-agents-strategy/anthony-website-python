@@ -4,6 +4,7 @@ description: "How ChatAgent built WHYRANK to stop chasing keywords and start bui
 publishedAt: 2026-06-18
 tags: ["SEO", "topical authority", "GEO", "knowledge graph", "organic traffic", "content strategy"]
 featured: true
+draft: true
 ---
 
 # WHYRANK: Why This Keyword Hit #1 on SERP — and Why That Is Not an Accident

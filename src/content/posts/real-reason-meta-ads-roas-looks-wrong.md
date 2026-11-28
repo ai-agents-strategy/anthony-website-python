@@ -4,6 +4,7 @@ description: "Meta's native ROAS is built for platform optics, not business trut
 publishedAt: 2026-07-19
 tags: ["meta ads", "attribution", "roas", "conversion api", "revenue tracking", "business owner"]
 featured: false
+draft: true
 ---
 
 If your Meta Ads Manager says ROAS is 5x but your accountant says the month was flat, one of them is looking at a model. The other is looking at cash.

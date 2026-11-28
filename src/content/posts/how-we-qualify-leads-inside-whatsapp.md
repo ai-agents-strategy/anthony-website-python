@@ -4,6 +4,7 @@ description: "Not every WhatsApp message is a lead. Here is how we use AI qualif
 publishedAt: 2026-07-21
 tags: ["whatsapp lead qualification", "meta ads", "sales process", "lead scoring", "d2c", "b2b sales"]
 featured: true
+draft: true
 ---
 
 Most businesses running Meta ads treat every WhatsApp reply as a lead.

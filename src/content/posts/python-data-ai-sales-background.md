@@ -5,6 +5,7 @@ publishedAt: 2026-06-14
 updatedAt: 2026-07-18
 tags: ["meta ads", "attribution", "revenue tracking", "ai", "sales pipeline"]
 featured: false
+draft: true
 ---
 
 A salesperson does not look at a campaign report and ask "what was the CPM?"

@@ -4,6 +4,7 @@ description: "How knowledge graphs help founders and lean marketing teams see th
 publishedAt: 2026-06-16
 tags: ["knowledge-graph", "strategy", "founders", "marketing-systems"]
 featured: true
+draft: true
 ---
 
 One of the hardest parts of advising or running marketing for a new industry is not the execution. It is the learning curve.

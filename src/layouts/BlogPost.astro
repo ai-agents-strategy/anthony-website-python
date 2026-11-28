@@ -11,9 +11,10 @@ interface Props {
 	publishedAt: Date;
 	updatedAt?: Date;
 	tags?: string[];
+	noindex?: boolean;
 }
 
-const { title, description, publishedAt, updatedAt, tags = [] } = Astro.props;
+const { title, description, publishedAt, updatedAt, tags = [], noindex = false } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
 const blogPostingSchema = {
@@ -36,6 +37,7 @@ const blogPostingSchema = {
 			type="article"
 			publishedAt={publishedAt}
 			updatedAt={updatedAt}
+			noindex={noindex}
 		/>
 		<script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
 		<style>

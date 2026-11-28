@@ -4,6 +4,7 @@ description: "Most Meta ad accounts are tuned for the wrong metric. Here is how 
 publishedAt: 2026-07-18
 tags: ["meta ads", "lead generation", "attribution", "roas", "d2c", "b2b sales"]
 featured: true
+draft: true
 ---
 
 A lead that never buys is just an expense.

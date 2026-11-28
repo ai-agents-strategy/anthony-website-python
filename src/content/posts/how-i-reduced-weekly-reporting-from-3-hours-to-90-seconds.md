@@ -4,6 +4,7 @@ description: "A real breakdown of how I replaced a manual Monday morning ritual 
 publishedAt: 2026-06-15
 tags: ["python-for-marketing", "automation", "reporting", "building-in-public"]
 featured: true
+draft: true
 ---
 
 **3 hours. Every Monday morning. For 18 months.**

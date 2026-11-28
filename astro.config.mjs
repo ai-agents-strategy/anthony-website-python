@@ -26,6 +26,20 @@ function buildPostDateMap() {
 	return map;
 }
 
+// Draft posts are built (noindex) so old links work, but stay out of the sitemap.
+function buildDraftPostSlugs() {
+	const slugs = new Set();
+	const postsDir = join(process.cwd(), 'src', 'content', 'posts');
+	try {
+		for (const file of readdirSync(postsDir)) {
+			if (!file.endsWith('.md') && !file.endsWith('.mdx')) continue;
+			const fm = readFileSync(join(postsDir, file), 'utf-8').match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
+			if (/^draft:\s*true\s*$/m.test(fm)) slugs.add(file.replace(/\.(md|mdx)$/, ''));
+		}
+	} catch {}
+	return slugs;
+}
+
 function buildStaticPageMtimeMap() {
 	const map = new Map();
 	const pagesDir = join(process.cwd(), 'src', 'pages');
@@ -56,6 +70,7 @@ function buildStaticPageMtimeMap() {
 }
 
 const postDateMap = buildPostDateMap();
+const draftPostSlugs = buildDraftPostSlugs();
 const staticPageMtimeMap = buildStaticPageMtimeMap();
 
 // https://astro.build/config
@@ -69,7 +84,11 @@ export default defineConfig({
 	integrations: [
 		mdx(),
 		sitemap({
-			filter: (page) => !page.includes('/case-studies'),
+			filter: (page) => {
+				if (page.includes('/case-studies')) return false;
+				const slug = new URL(page).pathname.match(/^\/writing\/([^/]+)\/?$/)?.[1];
+				return !(slug && draftPostSlugs.has(slug));
+			},
 			serialize(item) {
 				const urlPath = new URL(item.url).pathname.replace(/\/$/, '') || '/';
 				// Blog posts: use frontmatter date (more accurate than file mtime)

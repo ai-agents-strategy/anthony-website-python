@@ -4,6 +4,7 @@ description: "Agency reports are full of metrics that sound good. These five que
 publishedAt: 2026-07-20
 tags: ["meta ads", "agency", "reporting", "roas", "business owner", "attribution"]
 featured: false
+draft: true
 ---
 
 Most agency reports are designed to keep you calm. They show green arrows, low cost per lead, and impressions in the thousands. What they rarely show is whether the business actually made money. The ROAS they do report is [a platform estimate, not a bank deposit](/writing/real-reason-meta-ads-roas-looks-wrong/).

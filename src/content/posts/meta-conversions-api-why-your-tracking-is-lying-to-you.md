@@ -4,6 +4,7 @@ description: "A business owner's guide to Meta's Conversions API (CAPI) — what
 publishedAt: 2026-08-01
 tags: ["meta ads", "conversions api", "capi", "attribution", "roas", "tracking"]
 featured: false
+draft: true
 ---
 
 Your Meta ad account is telling you the wrong numbers, and you probably cannot see it.

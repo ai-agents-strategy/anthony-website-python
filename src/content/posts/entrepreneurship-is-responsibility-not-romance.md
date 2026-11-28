@@ -4,6 +4,7 @@ description: "After five years as a full-time founder and a real financial loss:
 publishedAt: 2026-06-19
 tags: ["founder", "bootstrapping", "career", "risk", "decision-making"]
 featured: false
+draft: true
 ---
 
 In 2024 I lost a lot of money.

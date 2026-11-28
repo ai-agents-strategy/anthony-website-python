@@ -4,6 +4,7 @@ description: "Why serious business owners look past CTR and CPL to CPQL and CAC 
 publishedAt: 2026-06-16
 tags: ["meta-ads", "attribution", "cac", "cpql", "founder-decisions", "lean-teams"]
 featured: true
+draft: true
 ---
 
 Before I talk strategy or budget with any founder, I always start with two numbers.
