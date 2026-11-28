@@ -33,11 +33,9 @@ Shared UI components used across pages.
 - `Header.astro` — one shared nav for every page: stack, consulting, ai & team and a Book a call button; secondary links live in `Footer.astro`. See [[pages#Shared header and footer]].
 - `Footer.astro` — copyright, GitHub + LinkedIn + email icon links
 - `FormattedDate.astro` — formats Date to human-readable string
-- `HeaderLink.astro` — nav anchor with active state styling
-- `HomeHero.astro` — hero section with headline, tagline, and CTA buttons (index page only)
-- `HomePostList.astro` — Writing section; accepts `posts: CollectionEntry<'posts'>[]`, renders top 3
-- `HomeProjectList.astro` — Open Source section; accepts `projects: CollectionEntry<'projects'>[]`, renders top 3
-- `HomeAbout.astro` — About snippet section with link to `/about` (index page only)
+- `HeadMeta.astro` — meta tags without the site stylesheet, used by the homepage
+- `LiftCalculator.astro` — homepage before/after calculator, see [[pages#/#Lift calculator]]
+- `ResumeLayout.astro` — shared layout for the noindex resume variants
 
 ## CSS
 

@@ -33,3 +33,14 @@ pnpm-debug.log*
 
 # job application sqlite database
 data/*.db
+
+# private notes (job hunt, offers, proposals): never public
+private/
+
+# local editor and agent tooling
+.vscode/
+.agents/
+skills-lock.json
+
+# lat.md local cache (vectors, parsed)
+lat.md/.cache/

@@ -36,7 +36,7 @@ src/
   lib/lift.js       funnel math shared by the server render and the browser
   scripts/          homepage behaviour: session, flow, lift, reveal
   styles/           tokens.css (design tokens), home.css, global.css
-  data/             resume data
+  data/             resume data for the /resume variants
 lat.md/             knowledge graph: what each page does and why
 public/             static files, llms.txt, robots.txt, OG image
 ```
