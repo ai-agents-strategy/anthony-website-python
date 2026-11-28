@@ -1,0 +1,359 @@
+---
+// @lat: [[pages#/stack]]
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
+
+type Status = 'live' | 'internal' | 'experiment' | 'retired';
+
+const statusLabel: Record<Status, string> = {
+	live: 'Live',
+	internal: 'Internal',
+	experiment: 'Experiment',
+	retired: 'Retired',
+};
+
+// Things I built. Honest status, no client names, no internal URLs.
+const built: {
+	name: string;
+	url?: string;
+	status: Status;
+	what: string;
+	stack: string[];
+}[] = [
+	{
+		name: 'chatagent.so',
+		url: 'https://www.chatagent.so',
+		status: 'live',
+		what: 'CRM with memory for sales teams that sell over WhatsApp. It reads the conversations a team already has, labels intent and buying signals, and gives every rep a personal AI assistant that remembers the follow-up. Paying customers in logistics.',
+		stack: ['WhatsApp Business Platform', 'REST API for agents', 'OpenAI API', 'Astro + EmDash site'],
+	},
+	{
+		name: 'Read.ad',
+		url: 'https://read.ad',
+		status: 'live',
+		what: 'Ads-to-revenue layer. Joins Meta, Google and TikTok ad data with closed deals in the CRM, so the question is "which ads bring customers who pay", not "which ads bring cheap leads". Sends offline conversions back to Google Ads. Has its own MCP server, so Claude can read the numbers directly.',
+		stack: ['Meta Marketing API + Lead Ads', 'Google Ads API', 'TikTok Ads API (read-only)', 'FastAPI', 'React', 'Clerk', 'MCP', 'Starlight docs'],
+	},
+	{
+		name: 'pSEO.bot',
+		url: 'https://www.pseo.bot',
+		status: 'live',
+		what: 'Agentic SEO platform. Search Console demand, topical maps, content coverage, indexing, AI-answer citations and an SEO task board, all exposed as MCP tools so agents do the work and people approve it. It grows its own site and several client sites.',
+		stack: ['Google Search Console API', 'DataForSEO', 'FastAPI', 'React + Plate editor', 'Astro + EmDash', 'Clerk OAuth MCP', 'Polar billing'],
+	},
+	{
+		name: 'Agent operations on It\'s a Plan',
+		status: 'internal',
+		what: 'The work OS where my AI agents and I work from the same issues. A team of agents with one job each: SDR research, article briefs and checks, website bug fixes, SEO news, pricing analysis, PM triage. Scheduled runs, workflows with review gates, and a Telegram ping when a run finishes.',
+		stack: ['Claude Code', 'Agent runner', 'Webhooks', 'Telegram Bot API', 'Mermaid diagrams'],
+	},
+	{
+		name: 'RedSignal',
+		status: 'internal',
+		what: 'Watches Reddit for buying questions and pain points in a niche, scores them with an LLM, and gives agents read-only access to the signals.',
+		stack: ['Reddit API', 'Hono', 'FastAPI', 'Neon Postgres', 'Anthropic + OpenAI APIs'],
+	},
+	{
+		name: 'Lead enrichment and lookalikes',
+		status: 'internal',
+		what: 'Takes a company that already bought and finds similar companies, enriches them and scores fit. Now being folded into chatagent.so as an agent-ready layer.',
+		stack: ['Pydantic AI', 'Exa', 'Groq', 'Supabase', 'Memgraph graph DB', 'React'],
+	},
+	{
+		name: 'YouTube growth hub',
+		status: 'experiment',
+		what: 'Research tool for a YouTube channel: competitor videos, topics and ideas in one place, with an API key so agents can use it.',
+		stack: ['YouTube Data API', 'FastAPI', 'Supabase', 'Clerk', 'BlockNote'],
+	},
+	{
+		name: 'Calendar MCP',
+		status: 'experiment',
+		what: 'Google Calendar as an MCP server, so an agent can read my schedule before it plans the week.',
+		stack: ['Google Calendar API', 'MCP'],
+	},
+	{
+		name: 'Explainer video generator',
+		status: 'retired',
+		what: 'Tried to generate whiteboard explainer videos from a script. The output was not good enough to sell. Code kept, service shut down.',
+		stack: ['Video generation APIs'],
+	},
+];
+
+// Integrations and tools I have connected, tested or run in production.
+const explored: { group: string; why: string; items: string[] }[] = [
+	{
+		group: 'Messaging and sales channels',
+		why: 'Where the deals actually happen.',
+		items: ['WhatsApp Business Platform', 'Click-to-WhatsApp Ads', 'Telegram Bot API', 'LinkedIn via HeyReach', 'Brevo email'],
+	},
+	{
+		group: 'Ad platforms',
+		why: 'Spend in, revenue out. Meta Official Tech Provider.',
+		items: ['Meta Marketing API', 'Meta Lead Ads', 'Google Ads API (offline conversions)', 'TikTok Ads API'],
+	},
+	{
+		group: 'Search and AI answers',
+		why: 'Demand that already exists, and whether AI answers cite you.',
+		items: ['Google Search Console API', 'DataForSEO', 'Octen', 'Exa', 'Tavily', 'Brave Search API'],
+	},
+	{
+		group: 'Prospect and social data',
+		why: 'Who to talk to, and what they already say in public.',
+		items: ['Apollo', 'HeyReach', 'Monid', 'ScrapeCreators (27 social platforms)', 'Reddit API', 'YouTube Data API'],
+	},
+	{
+		group: 'Models',
+		why: 'The right model per job, routed and priced per client.',
+		items: ['Claude (Anthropic API, Claude Code)', 'OpenAI API', 'Ollama Cloud (GLM, DeepSeek, Kimi)', 'Groq', 'Pydantic AI'],
+	},
+	{
+		group: 'Agent infrastructure',
+		why: 'What makes agents safe to leave running.',
+		items: ['Model Context Protocol (MCP), server and client', 'LiteLLM gateway (spend per client)', 'Langfuse tracing and evals', 'Agent memory (vector + graph)', 'Memgraph', 'Hermes agent gateways'],
+	},
+	{
+		group: 'Web and content',
+		why: 'Sites that agents can edit and ship.',
+		items: ['Astro', 'EmDash CMS', 'Starlight', 'GSAP', 'Tailwind', 'beehiiv', 'Substack'],
+	},
+	{
+		group: 'App stack',
+		why: 'The default I reach for, so each new product starts in days.',
+		items: ['FastAPI', 'React', 'Hono', 'Bun', 'Clerk auth', 'Polar billing', 'PostgreSQL', 'Supabase', 'Neon'],
+	},
+	{
+		group: 'Hosting and ops',
+		why: 'One server for most things, edge where it pays.',
+		items: ['Dokploy', 'Docker', 'Caddy', 'Cloudflare Workers, D1, R2', 'Vercel', 'GitHub Actions', 'PostHog', 'Jam'],
+	},
+];
+
+const retired = [
+	{ name: 'Chat-based agent gateways', note: 'Replaced by agents working from issues. A chat thread forgets; an issue keeps the context and the owner.' },
+	{ name: 'A separate agent office UI', note: 'Looked good, nobody used it. Deleted.' },
+	{ name: 'Browser-based coding workspace', note: 'Claude Code in the terminal already did the job. Stopped to free memory on the server.' },
+	{ name: 'Machine translation for Indonesian copy', note: 'Read like a translation. Agents now write Indonesian natively from Indonesian sources.' },
+];
+
+const personSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'Person',
+	name: SITE_AUTHOR,
+	url: Astro.site?.toString(),
+	jobTitle: 'AI agent systems for WhatsApp sales teams',
+	knowsAbout: [
+		'WhatsApp Business Platform',
+		'Meta Marketing API',
+		'Model Context Protocol',
+		'AI agents',
+		'CRM',
+		'Ads-to-revenue attribution',
+		'Google Search Console API',
+	],
+	sameAs: [GITHUB_URL, LINKEDIN_URL],
+};
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Stack — what Anthony Christmantoro has built and explored"
+			description="Products, integrations and AI agent infrastructure I have built and run: WhatsApp sales CRM, ads-to-revenue attribution, agentic SEO, MCP servers and the agents that operate them."
+		/>
+		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
+		<style>
+			body {
+				background: #fff;
+			}
+			main {
+				max-width: 46em;
+				padding: 2em 1.2em 4em;
+			}
+			h1 {
+				font-size: 2.1em;
+				line-height: 1.2;
+				letter-spacing: -0.01em;
+				margin-bottom: 0.6em;
+			}
+			h2 {
+				font-size: 1.05em;
+				text-transform: uppercase;
+				letter-spacing: 0.08em;
+				color: rgb(var(--gray));
+				margin: 0 0 1.2em;
+			}
+			hr {
+				border: 0;
+				border-top: 1px solid rgb(var(--gray-light));
+				margin: 3em 0;
+			}
+			.lead {
+				font-size: 1.15em;
+				line-height: 1.65;
+			}
+			.muted {
+				color: rgb(var(--gray));
+			}
+			.build {
+				padding: 1.4em 0;
+				border-top: 1px solid rgb(var(--gray-light));
+			}
+			.build:first-of-type {
+				border-top: 0;
+				padding-top: 0;
+			}
+			.build-head {
+				display: flex;
+				align-items: baseline;
+				gap: 0.7em;
+				flex-wrap: wrap;
+				margin-bottom: 0.4em;
+			}
+			.build-head h3 {
+				font-size: 1.25em;
+				margin: 0;
+			}
+			.build p {
+				margin: 0 0 0.7em;
+			}
+			.status {
+				font-size: 0.75em;
+				font-weight: 700;
+				letter-spacing: 0.05em;
+				text-transform: uppercase;
+				padding: 0.15em 0.55em;
+				border-radius: 3px;
+				border: 1px solid currentColor;
+			}
+			.status-live { color: #065f46; }
+			.status-internal { color: #1e40af; }
+			.status-experiment { color: #92400e; }
+			.status-retired { color: rgb(var(--gray)); }
+			.tags {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.4em;
+				list-style: none;
+				padding: 0;
+				margin: 0;
+			}
+			.tags li {
+				font-size: 0.82em;
+				padding: 0.2em 0.6em;
+				background: rgb(var(--gray-light) / 0.5);
+				border-radius: 3px;
+			}
+			.groups {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(19em, 1fr));
+				gap: 2em 2.5em;
+			}
+			.groups h3 {
+				font-size: 1.05em;
+				margin: 0 0 0.2em;
+			}
+			.groups p {
+				margin: 0 0 0.7em;
+				font-size: 0.95em;
+			}
+			.retired dt {
+				font-weight: 700;
+			}
+			.retired dd {
+				margin: 0 0 1em;
+				color: rgb(var(--gray-dark));
+			}
+			.close a {
+				text-decoration: underline;
+				text-underline-offset: 3px;
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>I build the systems behind sales teams that sell on WhatsApp.</h1>
+			<p class="lead">
+				One narrow problem: deals die on day three because nobody remembers the follow-up, and nobody can
+				tell which ad brought the customer who paid. I work on that problem only, from the WhatsApp
+				conversation to the CRM, back to the ad that started it, with AI agents doing the work behind the
+				scenes and people keeping the relationship.
+			</p>
+			<p class="muted">
+				This page is the inventory: what I built, what I connected, and what I shut down. Status is honest.
+			</p>
+
+			<hr />
+
+			<h2>Built</h2>
+			{
+				built.map((b) => (
+					<section class="build">
+						<div class="build-head">
+							<h3>{b.url ? <a href={b.url}>{b.name}</a> : b.name}</h3>
+							<span class={`status status-${b.status}`}>{statusLabel[b.status]}</span>
+						</div>
+						<p>{b.what}</p>
+						<ul class="tags">
+							{b.stack.map((s) => (
+								<li>{s}</li>
+							))}
+						</ul>
+					</section>
+				))
+			}
+
+			<hr />
+
+			<h2>Integrations and tools I have run</h2>
+			<p class="muted">Connected, tested or in production. Grouped by the job they do, not by vendor.</p>
+			<div class="groups">
+				{
+					explored.map((g) => (
+						<div>
+							<h3>{g.group}</h3>
+							<p class="muted">{g.why}</p>
+							<ul class="tags">
+								{g.items.map((i) => (
+									<li>{i}</li>
+								))}
+							</ul>
+						</div>
+					))
+				}
+			</div>
+
+			<hr />
+
+			<h2>Tried and shut down</h2>
+			<p class="muted">Exploring means most things don't stay. These taught me the most.</p>
+			<dl class="retired">
+				{
+					retired.map((r) => (
+						<>
+							<dt>{r.name}</dt>
+							<dd>{r.note}</dd>
+						</>
+					))
+				}
+			</dl>
+
+			<hr />
+
+			<div class="close">
+				<p class="lead">
+					If your team sells over WhatsApp and the follow-up lives in people's heads, that's the problem I
+					work on.
+				</p>
+				<p>
+					<a href={`mailto:${EMAIL}`}>Email me</a> · <a href={LINKEDIN_URL}>LinkedIn</a> ·
+					<a href={GITHUB_URL}>GitHub</a>
+				</p>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

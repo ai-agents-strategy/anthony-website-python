@@ -1,266 +1,216 @@
 ---
+// @lat: [[pages#/]]
 import { getCollection } from 'astro:content';
-import BaseHead from '../components/BaseHead.astro';
-import Footer from '../components/Footer.astro';
-import Header from '../components/Header.astro';
+import HeadMeta from '../components/HeadMeta.astro';
 import FormattedDate from '../components/FormattedDate.astro';
-import { GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
+import '../styles/home.css';
 
 const posts = (await getCollection('posts'))
 	.filter((p) => !p.data.draft)
 	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
 	.slice(0, 5);
 
+const BOOK_URL = 'https://cal.com/anthony/30min';
+const year = new Date().getFullYear();
+
 const personSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'Marketing and Sales Operations',
+	jobTitle: 'Marketing Engineer',
 	description:
-		'I set up marketing and sales operations for growing businesses, then run them week by week.',
-	sameAs: [GITHUB_URL, LINKEDIN_URL],
+		'I build the sales system between your ads and your bank account, and AI agents keep it running.',
+	knowsAbout: ['Marketing engineering', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
+	sameAs: [GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL],
 };
+
+const builds = [
+	{ cmd: 'chatagent.so', href: 'https://www.chatagent.so', line: 'CRM with memory for WhatsApp sales teams. Each rep gets an AI assistant that remembers the follow-up.' },
+	{ cmd: 'read.ad', href: 'https://read.ad', line: 'Joins ad spend with closed deals, so you see which ads bring customers who pay.' },
+	{ cmd: 'pseo.bot', href: 'https://www.pseo.bot', line: 'Agents that research, write and fix a site for organic search. People approve.' },
+	{ cmd: 'agents --list', href: '/stack', line: 'The agents I run my companies with: research, briefs, site fixes.' },
+];
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead
-			title="Anthony Christmantoro — Marketing and Sales Operations"
-			description="Anyone can write a strategy. Almost nobody will watch your numbers every week. I set up marketing and sales operations, then run them with you."
+		<HeadMeta
+			title="Anthony Christmantoro, Marketing Engineer: the sales system between your ads and your bank account"
+			description="Your leads aren’t the problem. What happens after they message you is. I build the sales system between your ads and your bank account, and AI agents keep it running."
 		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet" />
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
-		<style>
-			body {
-				background: #fff;
-			}
-			main {
-				max-width: 34em;
-				padding: 2em 1.2em 4em;
-			}
-			p {
-				margin: 0 0 1.1em 0;
-			}
-			hr {
-				border: 0;
-				border-top: 1px solid rgb(var(--gray-light));
-				margin: 3em 0;
-			}
-			h1 {
-				font-size: 2.1em;
-				line-height: 1.2;
-				letter-spacing: -0.01em;
-				margin-bottom: 0.8em;
-			}
-			h2 {
-				font-size: 1.1em;
-				text-transform: uppercase;
-				letter-spacing: 0.08em;
-				color: rgb(var(--gray));
-				font-weight: 700;
-				margin: 0 0 1em 0;
-			}
-			.lead {
-				font-size: 1.15em;
-				line-height: 1.65;
-			}
-			.hook {
-				color: rgb(var(--gray-dark));
-			}
-			.actions {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 1.4em;
-				margin: 2em 0 0;
-				font-size: 1em;
-			}
-			.actions a {
-				text-decoration: underline;
-				text-underline-offset: 3px;
-			}
-			ol.steps {
-				padding-left: 1.1em;
-				margin: 0 0 1.2em;
-			}
-			ol.steps li {
-				margin-bottom: 1em;
-				line-height: 1.65;
-			}
-			ol.steps strong {
-				color: rgb(var(--black));
-			}
-			ul.plain {
-				padding-left: 1.1em;
-				margin: 0 0 1.2em;
-			}
-			ul.plain li {
-				margin-bottom: 0.5em;
-				line-height: 1.65;
-			}
-			dl.numbers {
-				margin: 0 0 1.4em;
-			}
-			dl.numbers div {
-				display: flex;
-				gap: 0.6em;
-				padding: 0.45em 0;
-				border-bottom: 1px solid rgb(var(--gray-light));
-			}
-			dl.numbers dt {
-				font-weight: 700;
-				color: rgb(var(--black));
-				min-width: 7em;
-			}
-			dl.numbers dd {
-				margin: 0;
-			}
-			.posts {
-				list-style: none;
-				padding: 0;
-				margin: 0;
-			}
-			.posts li {
-				margin-bottom: 0.9em;
-				line-height: 1.55;
-			}
-			.posts time {
-				color: rgb(var(--gray));
-				font-size: 0.9em;
-				margin-right: 0.5em;
-			}
-			.close {
-				font-size: 1.05em;
-			}
-			.foot {
-				font-size: 0.9em;
-				color: rgb(var(--gray));
-				margin-top: 0.5em;
-			}
-		</style>
 	</head>
 	<body>
-		<Header />
+		<header class="nav">
+			<nav class="container" aria-label="Main">
+				<a class="wordmark" href="/">anthony.id</a>
+				<ul>
+					<li><a href="/stack">stack</a></li>
+					<li class="hide-s"><a href="/writing">writing</a></li>
+					<li class="hide-s"><a href="/ai-agents-with-your-team">ai &amp; team</a></li>
+					<li><a class="btn btn--primary" href={BOOK_URL}>Book a call</a></li>
+				</ul>
+			</nav>
+		</header>
+
 		<main>
-			<h1>Anyone can write a strategy. Almost nobody will watch your numbers every week.</h1>
+			<section class="hero">
+				<div class="container">
+					<div class="hero-text">
+						<h1>Your leads aren’t the problem.</h1>
+						<p class="lead">I build the sales system between your ads and your bank account.</p>
+						<p class="actions">
+							<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
+							<a class="btn btn--secondary" href="/stack">See the stack</a>
+						</p>
+					</div>
+					<figure class="session well" aria-label="The system, run as commands">
+						<figcaption class="session-head"><span>~/sales-team</span></figcaption>
+<pre><span class="prompt">~ $</span> whatsapp inbox <span class="arg">--read</span>
+<span class="out">  every chat parsed, intent and buying signals labelled</span>
 
-			<p class="lead">
-				I am Anthony. I set up marketing and sales operations for growing businesses, then run
-				them with you week by week.
-			</p>
+<span class="prompt">~ $</span> crm followups <span class="arg">--overdue --by-rep</span>
+<span class="out">  each rep starts the day knowing who to contact</span>
 
-			<p class="actions">
-				<a href="https://cal.com/anthony/30min">Book a 30 minute call</a>
-				<a href="/ai-agents-with-your-team">How the week works</a>
-			</p>
+<span class="prompt">~ $</span> ads attribute <span class="arg">--to closed-won</span>
+<span class="out">  every deal traced back to the ad that started it</span>
 
-			<hr />
+<span class="prompt">~ $</span> agents run <span class="arg">--behind-the-scenes</span>
+<span class="out">  research, reports, follow-up drafts</span>
+<span class="ok">  people keep the relationship</span>
+<span class="prompt">~ $</span> <span class="caret" aria-hidden="true"></span></pre>
+					</figure>
+				</div>
+			</section>
 
-			<h2>The problem</h2>
-			<p>
-				Your budget is spread across Meta Ads, an agency, a freelancer and WhatsApp. Reports
-				arrive from three places. Nobody can say which channel produces customers.
-			</p>
-			<p class="hook">
-				You are guessing with your own money. And you dread the question, is the marketing
-				working.
-			</p>
-			<p>
-				That is not a lead problem. Nobody owns the whole picture, so nothing gets fixed and
-				nobody notices for a month.
-			</p>
+			<section class="section section--l" aria-labelledby="diff-h">
+				<div class="container">
+					<div class="head">
+						<h2 id="diff-h">What happens after they message you.</h2>
+						<p>Ads, an agency, a freelancer, WhatsApp. Nobody owns the whole picture.</p>
+					</div>
+					<div class="diff well">
+						<div class="diff-head"><span>--- a/your-sales-team</span><span>+++ b/with-the-system</span></div>
+						<ol>
+							<li class="hunk"><span class="sign"></span><span>@@ from the ad to the closed deal @@</span></li>
+							<li class="del"><span class="sign">-</span><span>follow-up lives in people’s heads and chats</span></li>
+							<li class="del"><span class="sign">-</span><span>reports stop at leads and clicks</span></li>
+							<li class="del"><span class="sign">-</span><span>three reports, nobody answers for the number</span></li>
+							<li class="add"><span class="sign">+</span><span>every conversation readable in one CRM</span></li>
+							<li class="add"><span class="sign">+</span><span>every deal traced to the ad that started it</span></li>
+							<li class="add"><span class="sign">+</span><span>agents do the busywork, your team keeps the relationship</span></li>
+						</ol>
+					</div>
+				</div>
+			</section>
 
-			<hr />
+			<section class="section" aria-labelledby="proof-h">
+				<div class="container">
+					<div class="head">
+						<h2 id="proof-h">From my Meta campaigns.</h2>
+						<p>Marketing engineer and Meta technology partner.</p>
+					</div>
+					<dl class="figures">
+						<div><dt>4,367</dt><dd># leads generated</dd></div>
+						<div><dt>IDR 5,621</dt><dd># best cost per lead</dd></div>
+						<div><dt>2.85%</dt><dd># average CTR</dd></div>
+					</dl>
+					<p class="figures-note">
+						Four years co-founding Pipeline, a B2B lead generation agency: I built its CRM and automation and carried
+						the P&amp;L. Before that, marketing lead at a fintech startup and at Afterpay Indonesia.
+					</p>
+				</div>
+			</section>
 
-			<h2>What I do</h2>
-			<p>
-				Marketing operations is the boring part that decides whether any of it works. Tracking,
-				lead routing, the numbers, and one name against each step.
-			</p>
-			<p>Three things, in this order.</p>
-			<ol class="steps">
-				<li>
-					<strong>Map.</strong> Two weeks. I read your campaigns, your WhatsApp threads and
-					your pipeline, then show you where the money leaks.
-				</li>
-				<li>
-					<strong>Set up.</strong> Tracking that survives every handoff, lead routing, one
-					dashboard, one owner per step.
-				</li>
-				<li>
-					<strong>Run it.</strong> I manage the work and review it with you every week.
-					Monday, thirty minutes.
-				</li>
-			</ol>
-			<p>
-				The third one is the part most people skip. It is also the only part that holds.
-			</p>
+			<section class="section section--l" aria-labelledby="build-h">
+				<div class="container">
+					<div class="head">
+						<h2 id="build-h">What I build.</h2>
+						<p>Each began in a real sales team.</p>
+					</div>
+					<ul class="rows">
+						{builds.map((b) => (
+							<li>
+								<span class="cmd"><span class="prompt">$ </span><a href={b.href}>{b.cmd}</a></span>
+								<p>{b.line}</p>
+							</li>
+						))}
+					</ul>
+					<p class="more"><a href="/stack">Everything I have built and run</a></p>
+				</div>
+			</section>
 
-			<hr />
+			<section class="section statement" aria-label="How I work">
+				<div class="container">
+					<p>AI works behind the scenes. <span class="muted">People keep the relationship.</span></p>
+				</div>
+			</section>
 
-			<h2>Proof</h2>
-			<dl class="numbers">
-				<div><dt>4,367</dt><dd>leads generated</dd></div>
-				<div><dt>IDR 5,621</dt><dd>best cost per lead</dd></div>
-				<div><dt>2.85%</dt><dd>average CTR</dd></div>
-				<div><dt>Meta</dt><dd>official technology partner</dd></div>
-			</dl>
-			<p>
-				I ran Pipeline, a B2B lead generation agency, as co-founder for four years. I built the
-				CRM and the automation we used, and I carried the profit and loss. Before that I led
-				marketing at a fintech startup and at Afterpay Indonesia.
-			</p>
-
-			<hr />
-
-			<h2>Who this is for</h2>
-			<ul class="plain">
-				<li>Businesses with real marketing spend and nobody senior owning it.</li>
-				<li>Sales that happen on WhatsApp, where leads go cold in the gap between ad and reply.</li>
-				<li>Long sales cycles. If someone buys in five minutes, you do not need me.</li>
-				<li>Owners who want to see the numbers, even when the numbers are uncomfortable.</li>
-			</ul>
-
-			<hr />
-
-			<h2>What I will not do</h2>
-			<ul class="plain">
-				<li>Promise a result before I have seen your numbers.</li>
-				<li>Report impressions and call it growth.</li>
-				<li>Run ads without fixing the follow-up first.</li>
-				<li>Take on more clients than I can answer for.</li>
-			</ul>
+			<section class="section" aria-labelledby="fit-h">
+				<div class="container">
+					<div class="head">
+						<h2 id="fit-h">Who this is for.</h2>
+						<p>Owners who want real numbers.</p>
+					</div>
+					<table class="fit">
+						<thead class="visually-hidden"><tr><th scope="col">flag</th><th scope="col">your team</th></tr></thead>
+						<tbody>
+							<tr><td>--fit</td><td>Sales happen on WhatsApp, and leads go cold before the reply.</td></tr>
+							<tr><td>--fit</td><td>Real ad spend, nobody senior owning it.</td></tr>
+							<tr><td>--fit</td><td>Long sales cycles, personal touch.</td></tr>
+							<tr class="no"><td>--not-a-fit</td><td>If someone buys in five minutes, you do not need me.</td></tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
 
 			{
 				posts.length > 0 && (
-					<>
-						<hr />
-						<h2>Writing</h2>
-						<ul class="posts">
-							{posts.map((post) => (
-								<li>
-									<time datetime={post.data.publishedAt.toISOString()}>
-										<FormattedDate date={post.data.publishedAt} />
-									</time>
-									<a href={`/writing/${post.id}/`}>{post.data.title}</a>
-								</li>
-							))}
-						</ul>
-					</>
+					<section class="section" aria-labelledby="writing-h">
+						<div class="container">
+							<div class="head">
+								<h2 id="writing-h">Writing.</h2>
+								<p><a href="/writing">All posts</a></p>
+							</div>
+							<ul class="posts">
+								{posts.map((post) => (
+									<li>
+										<time datetime={post.data.publishedAt.toISOString()}>
+											<FormattedDate date={post.data.publishedAt} />
+										</time>
+										<a href={`/writing/${post.id}/`}>{post.data.title}</a>
+									</li>
+								))}
+							</ul>
+						</div>
+					</section>
 				)
 			}
-
-			<hr />
-
-			<p class="close">
-				<a href="https://cal.com/anthony/30min">Book a 30 minute call</a>. Bring your ad account
-				and your WhatsApp inbox. I will tell you where I think the leak is, and whether I am
-				the right person to fix it.
-			</p>
-			<p class="foot">
-				Meta technology partner. I build WhatsApp lead handling for sales teams.
-			</p>
 		</main>
-		<Footer />
+
+		<footer class="footer">
+			<div class="container">
+				<p class="close">Bring your ad account and your WhatsApp inbox.</p>
+				<p class="actions">
+					<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
+					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Email me</a>
+				</p>
+				<ul class="footer-links">
+					<li><a href="/stack">Stack</a></li>
+					<li><a href="/writing">Writing</a></li>
+					<li><a href="/about">About</a></li>
+					<li><a href={LINKEDIN_URL}>LinkedIn</a></li>
+					<li><a href={GITHUB_URL}>GitHub</a></li>
+					<li><a href={YOUTUBE_URL}>YouTube</a></li>
+				</ul>
+				<p class="legal">&copy; {year} {SITE_AUTHOR}</p>
+			</div>
+		</footer>
 	</body>
 </html>

@@ -4,22 +4,23 @@ All pages live in `src/pages/`. Static output — no SSR.
 
 ## /
 
-`src/pages/index.astro` — single-file homepage, plain typographic layout (no component sections, no cards, no gradients). Narrow 34em measure, white background, hairline rules between blocks.
+`src/pages/index.astro` — homepage, redesigned 2026-11-28 with Hallmark (Terminal theme). Positioning (2026-11-28, from Octen research): owner language first, the title as credential.
 
-Built on a StoryBrand brandscript: the visitor is the hero, Anthony is the guide.
+Terminal theme: dark green-cast ground, Martian Mono, one phosphor-green accent.
+
+The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. Its nav and footer are inline, so the other pages keep the old light design until they are moved over.
 
 Sections:
-1. **Headline** — "Anyone can write a strategy. Almost nobody will watch your numbers every week." States the shift: advice is now cheap, weekly attention is scarce.
-2. **Lead + actions** — one line of who Anthony is, then two text links: book a call (primary) and `/ai-agents-with-your-team` (transitional).
-3. **The problem** — budget spread across Meta Ads, an agency, a freelancer and WhatsApp; three sets of reports; nobody owns the whole picture.
-4. **What I do** — marketing operations, then the three-step offer: Map (2 weeks), Set up, Run it (weekly Monday review). Step three is named as the differentiator because it is what most people skip.
-5. **Proof** — 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, Meta technology partner, plus Pipeline agency background.
-6. **Who this is for** — four qualifiers, including the honest disqualifier "if someone buys in five minutes, you do not need me."
-7. **What I will not do** — four refusals that set scope.
-8. **Writing** — latest 5 non-draft posts, links use `post.id` (Astro 6: `slug` is undefined).
-9. **Close** — book a call, bring the ad account and the WhatsApp inbox.
+1. **Hero (Stage)** — "Your leads aren’t the problem." plus "I build the sales system between your ads and your bank account.", book a call (cal.com) and `/stack`. Beside it the signature: a typed shell session showing the pipeline (WhatsApp inbox → CRM follow-ups → ad attribution → agents).
+2. **What happens after they message you** — completes the headline; a unified diff: removed lines (follow-up in people's heads, reports stop at clicks, nobody owns the number), added lines (one CRM, deal traced to the ad, agents do the busywork).
+3. **From my Meta campaigns** — the credential line "Marketing engineer and Meta technology partner", real figures 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, plus the Pipeline / fintech / Afterpay background.
+4. **What I build** — command rows for chatagent.so, read.ad, pseo.bot and the agents, linking to [[pages#/stack]].
+5. **Statement** — "AI works behind the scenes. People keep the relationship."
+6. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
+7. **Writing** — latest 5 non-draft posts, links use `post.id`.
+8. **Footer (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, site and social links.
 
-No prices anywhere. Person JSON-LD jobTitle is "Marketing and Sales Operations".
+No prices. Person JSON-LD jobTitle is "Marketing Engineer". Why owner language: titles like GTM engineer, RevOps or marketing engineer are recruiter words owners do not search; owners describe the problem as not keeping up with the leads they already have. Hallmark rules: every colour and font via tokens, no tracked-caps labels, stamp on line 1 of `home.css` (the build minifier strips it from `dist`, so lint the source CSS). The Map / Set up / Run steps and "What I will not do" list were dropped in the rewrite.
 
 ## /writing
 
@@ -48,7 +49,7 @@ Python positioned as the delivery layer for Meta ads and WhatsApp commerce outco
 
 `src/pages/open-source/index.astro` — all projects as cards. Shows title, status badge, description, stack tags, GitHub/demo/details links.
 
-## /projects/[slug]
+## /projects/\[slug]
 
 `src/pages/projects/[slug].astro` — project detail via `getStaticPaths` over `projects` collection. Shows full metadata + rendered markdown body.
 
@@ -162,3 +163,13 @@ ATS pages are plain HTML, standard sections, no tables/images/icons. Each includ
 ## /rss.xml
 
 `src/pages/rss.xml.js` — RSS feed of all non-draft posts. Uses `@astrojs/rss`. Items link to `/writing/[slug]/`.
+
+## /stack
+
+`src/pages/stack.astro` — English portfolio of everything Anthony built and explored, framed hyperniche: systems behind sales teams that sell on WhatsApp.
+
+Starts from the personal brand bank (It's a Plan EXP Doc 217, section 4): the problem is the forgotten follow-up and not knowing which ad brought the paying customer. Data is inline in the page (no collection).
+
+Sections: **Built** (products with honest status Live / Internal / Experiment / Retired, one-line what + stack tags), **Integrations and tools I have run** (grouped by job, not vendor), **Tried and shut down** (what was retired and why), close with email/LinkedIn/GitHub. Linked from the main nav as "Stack".
+
+Rules: tool names and what was built only. No client names, no cost numbers, no internal URLs or subdomains, no competitors, no secret tool recipes (e.g. the BNI profile stack), never the AI-training partner. Person JSON-LD here uses `knowsAbout` for the specialist topics.
