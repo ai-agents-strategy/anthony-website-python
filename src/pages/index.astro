@@ -5,6 +5,7 @@ import HeadMeta from '../components/HeadMeta.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import LiftCalculator from '../components/LiftCalculator.astro';
 import { BOOK_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
 import '../styles/home.css';
 
@@ -43,6 +44,7 @@ const builds = [
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<script is:inline>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){var h=document.documentElement;h.classList.add("js-motion");setTimeout(function(){h.classList.add("motion-done")},9000)}</script>
 		<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet" />
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 	</head>
@@ -62,32 +64,32 @@ const builds = [
 					</div>
 					<figure class="session well" aria-label="The system, run as commands">
 						<figcaption class="session-head"><span>anthony@ubuntu:~/sales-team</span></figcaption>
-<pre><span class="prompt">~ $</span> whatsapp inbox <span class="arg">--read</span>
-<span class="out">  every chat parsed, intent and buying signals labelled</span>
+<pre><span class="ln cmd"><span class="prompt">~ $</span> whatsapp inbox <span class="arg">--read</span></span>
+<span class="ln"><span class="out">  every chat parsed, intent and buying signals labelled</span></span>
 
-<span class="prompt">~ $</span> crm followups <span class="arg">--overdue --by-rep</span>
-<span class="out">  each rep starts the day knowing who to contact</span>
+<span class="ln cmd"><span class="prompt">~ $</span> crm followups <span class="arg">--overdue --by-rep</span></span>
+<span class="ln"><span class="out">  each rep starts the day knowing who to contact</span></span>
 
-<span class="prompt">~ $</span> ads attribute <span class="arg">--to closed-won</span>
-<span class="out">  every deal traced back to the ad that started it</span>
+<span class="ln cmd"><span class="prompt">~ $</span> ads attribute <span class="arg">--to closed-won</span></span>
+<span class="ln"><span class="out">  every deal traced back to the ad that started it</span></span>
 
-<span class="prompt">~ $</span> agents run <span class="arg">--behind-the-scenes</span>
-<span class="out">  research, reports, follow-up drafts</span>
-<span class="ok">  people keep the relationship</span>
-<span class="prompt">~ $</span> <span class="caret" aria-hidden="true"></span></pre>
+<span class="ln cmd"><span class="prompt">~ $</span> agents run <span class="arg">--behind-the-scenes</span></span>
+<span class="ln"><span class="out">  research, reports, follow-up drafts</span></span>
+<span class="ln"><span class="ok">  people keep the relationship</span></span>
+<span class="ln cmd"><span class="prompt">~ $</span> <span class="caret" aria-hidden="true"></span></span></pre>
 					</figure>
 				</div>
 			</section>
 
 			<section class="section section--l" aria-labelledby="diff-h">
 				<div class="container">
-					<div class="head">
+					<div class="head" data-reveal>
 						<h2 id="diff-h">What happens after they message you.</h2>
 						<p>Ads, agency, freelancer, WhatsApp. Nobody owns the picture.</p>
 					</div>
-					<div class="diff well">
+					<div class="diff well" data-reveal>
 						<div class="diff-head"><span>--- a/your-sales-team</span><span>+++ b/with-the-system</span></div>
-						<ol>
+						<ol data-stagger>
 							<li class="hunk"><span class="sign"></span><span>@@ from the ad to the closed deal @@</span></li>
 							<li class="del"><span class="sign">-</span><span>follow-up lives in people’s heads and chats</span></li>
 							<li class="del"><span class="sign">-</span><span>reports stop at leads and clicks</span></li>
@@ -100,9 +102,9 @@ const builds = [
 				</div>
 			</section>
 
-			<section class="section" aria-labelledby="proof-h">
+			<section class="section" aria-labelledby="proof-h" data-flow>
 				<div class="container">
-					<div class="head">
+					<div class="head" data-reveal>
 						<h2 id="proof-h">From the first ad to the paid invoice.</h2>
 						<p>Marketing engineer and Meta technology partner. Most reports stop at the click. Mine follow the lead to the bank.</p>
 					</div>
@@ -110,26 +112,30 @@ const builds = [
 						<li>
 							<p class="stage">upper funnel</p>
 							<dl>
-								<div><dt>impression</dt><dd>which ad, audience and creative</dd></div>
-								<div><dt>click</dt><dd>the ad id rides along into WhatsApp</dd></div>
+								<div data-log="ad 2385 · audience: logistics owners · creative: video-03"><dt>impression</dt><dd>which ad, audience and creative</dd></div>
+								<div data-log="wa.me link opened · ref=ad_2385 carried into the chat"><dt>click</dt><dd>the ad id rides along into WhatsApp</dd></div>
 							</dl>
 						</li>
 						<li>
 							<p class="stage">middle funnel</p>
 							<dl>
-								<div><dt>chat</dt><dd>first reply time, and who owns the lead</dd></div>
-								<div><dt>qualified</dt><dd>intent and buying signals labelled</dd></div>
+								<div data-log="first reply in 2m 14s · owner: rep-2"><dt>chat</dt><dd>first reply time, and who owns the lead</dd></div>
+								<div data-log="intent: price quote · 3 shipments a week · label: hot"><dt>qualified</dt><dd>intent and buying signals labelled</dd></div>
 							</dl>
 						</li>
 						<li>
 							<p class="stage">bottom funnel</p>
 							<dl>
-								<div><dt>deal</dt><dd>quote, follow-ups, stage in the CRM</dd></div>
-								<div><dt>paid</dt><dd>the invoice matched back to the ad</dd></div>
+								<div data-log="quote sent · follow-ups on day 1, 3 and 7 · stage: negotiation"><dt>deal</dt><dd>quote, follow-ups, stage in the CRM</dd></div>
+								<div data-log="invoice paid · matched back to ad 2385 · ad cost of this deal: IDR 410K"><dt>paid</dt><dd>the invoice matched back to the ad</dd></div>
 							</dl>
 						</li>
 					</ol>
-					<p class="trace" aria-hidden="true"><span>ad_id</span><span class="line"></span><span>invoice</span></p>
+					<p class="trace" aria-hidden="true"><span>ad_id</span><span class="line"><span class="fill"></span></span><span>invoice</span></p>
+					<div class="run well">
+						<div class="run-head"><span>$ trace lead --sample-run</span><button type="button" class="run-replay">replay</button></div>
+						<p class="run-log">[6/6] paid  {'invoice paid · matched back to ad 2385 · ad cost of this deal: IDR 410K'}</p>
+					</div>
 					<p class="figures-note">
 						Four years co-founding Pipeline, a B2B lead generation agency: I built its CRM and automation and carried
 						the P&amp;L. Before that, marketing lead at a fintech startup and at Afterpay Indonesia.
@@ -137,12 +143,14 @@ const builds = [
 				</div>
 			</section>
 
+			<LiftCalculator />
+
 			<section class="section section--l" aria-labelledby="build-h">
 				<div class="container">
-					<div class="head">
+					<div class="head" data-reveal>
 						<h2 id="build-h">What I build.</h2>
 					</div>
-					<ul class="rows">
+					<ul class="rows" data-reveal data-stagger>
 						{builds.map((b) => (
 							<li>
 								<span class="cmd"><span class="prompt">$ </span><a href={b.href}>{b.cmd}</a></span>
@@ -155,17 +163,17 @@ const builds = [
 			</section>
 
 			<section class="section statement" aria-label="How I work">
-				<div class="container">
+				<div class="container" data-reveal>
 					<p>AI works behind the scenes. <span class="muted">People keep the relationship.</span></p>
 				</div>
 			</section>
 
 			<section class="section" aria-labelledby="fit-h">
 				<div class="container">
-					<div class="head">
+					<div class="head" data-reveal>
 						<h2 id="fit-h">Who this is for.</h2>
 					</div>
-					<table class="fit">
+					<table class="fit" data-reveal>
 						<thead class="visually-hidden"><tr><th scope="col">flag</th><th scope="col">your team</th></tr></thead>
 						<tbody>
 							<tr><td>--fit</td><td>Sales happen on WhatsApp, and leads go cold before the reply.</td></tr>
@@ -215,5 +223,8 @@ const builds = [
 		</main>
 
 		<Footer />
+		<script>
+			import '../scripts/home.js';
+		</script>
 	</body>
 </html>

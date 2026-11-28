@@ -1,0 +1,91 @@
+---
+// @lat: [[pages#/#Lift calculator]]
+// Before/after: same leads, a higher meeting rate and/or order value, and the
+// revenue that follows. Rendered with the default "both" scenario so it reads
+// without JS; src/scripts/lift.js makes it interactive and animates it.
+import { DEFAULTS, compute, idr, count, pct } from '../lib/lift.js';
+
+const d = DEFAULTS;
+const r = compute(d);
+const delta = r.r2 - r.r1;
+const max = Math.max(r.r1, r.r2);
+
+const today = [
+	{ key: 'leads', label: 'leads a month', min: 50, max: 2000, step: 50, value: d.leads, fmt: String(d.leads) },
+	{ key: 'meet', label: 'chat → meeting', min: 2, max: 40, step: 1, value: d.meet, fmt: `${d.meet}%` },
+	{ key: 'close', label: 'meeting → deal', min: 5, max: 60, step: 1, value: d.close, fmt: `${d.close}%` },
+	{ key: 'aov', label: 'order value', min: 1, max: 100, step: 1, value: d.aov, fmt: `IDR ${d.aov}M` },
+];
+const after = [
+	{ key: 'meetLift', label: 'meeting rate', min: 0, max: 15, step: 1, value: d.meetLift, fmt: `+${d.meetLift} pts` },
+	{ key: 'aovLift', label: 'order value', min: 0, max: 50, step: 5, value: d.aovLift, fmt: `+${d.aovLift}%` },
+];
+---
+
+<section class="section section--l lift" aria-labelledby="lift-h" data-lift>
+	<div class="container">
+		<div class="head" data-reveal>
+			<h2 id="lift-h">Same leads. More revenue.</h2>
+			<p>
+				Ads bring the chats. What happens next decides the number. Lift how many chats turn into meetings, or what
+				each order is worth, and revenue moves with it, from leads you already paid for.
+			</p>
+		</div>
+
+		<div class="lift-tabs" role="group" aria-label="Scenario">
+			<span class="prompt">$ lift</span>
+			<button type="button" class="lift-tab" data-scenario="meeting" aria-pressed="false">--meeting-rate</button>
+			<button type="button" class="lift-tab" data-scenario="aov" aria-pressed="false">--order-value</button>
+			<button type="button" class="lift-tab" data-scenario="both" aria-pressed="true">--both</button>
+		</div>
+
+		<div class="lift-body">
+			<div class="lift-inputs well">
+				<p class="lift-label">your funnel today</p>
+				{today.map((f) => (
+					<label class="lift-field">
+						<span>{f.label} <output data-out={f.key}>{f.fmt}</output></span>
+						<input type="range" min={f.min} max={f.max} step={f.step} value={f.value} data-in={f.key} />
+					</label>
+				))}
+				<p class="lift-label lift-label--after">after the work</p>
+				{after.map((f) => (
+					<label class="lift-field">
+						<span>{f.label} <output data-out={f.key}>{f.fmt}</output></span>
+						<input type="range" min={f.min} max={f.max} step={f.step} value={f.value} data-in={f.key} />
+					</label>
+				))}
+			</div>
+
+			<div class="lift-out well">
+				<p class="lift-formula">
+					<span data-f="leads">leads</span> × <span data-f="meet" class="is-lifted">meeting rate</span> ×
+					<span data-f="close">close rate</span> × <span data-f="aov" class="is-lifted">order value</span> = revenue
+				</p>
+				<table class="lift-table">
+					<thead>
+						<tr><th scope="col"><span class="visually-hidden">scenario</span></th><th scope="col">meetings</th><th scope="col">deals</th><th scope="col">revenue/mo</th></tr>
+					</thead>
+					<tbody>
+						<tr class="is-before"><th scope="row">before</th><td data-out="m1">{count(r.m1)}</td><td data-out="d1">{count(r.d1)}</td><td data-out="r1">{idr(r.r1)}</td></tr>
+						<tr class="is-after"><th scope="row">after</th><td data-out="m2">{count(r.m2)}</td><td data-out="d2">{count(r.d2)}</td><td data-out="r2">{idr(r.r2)}</td></tr>
+					</tbody>
+				</table>
+				<div class="lift-bars" aria-hidden="true">
+					<div class="lift-bar"><span>before</span><span class="lift-track"><span class="lift-fill" data-bar="r1" style={`width:${(r.r1 / max) * 100}%`}></span></span></div>
+					<div class="lift-bar is-after"><span>after</span><span class="lift-track"><span class="lift-fill" data-bar="r2" style={`width:${(r.r2 / max) * 100}%`}></span></span></div>
+				</div>
+				<p class="lift-delta" aria-live="polite">
+					<strong data-out="delta">+{idr(delta)}</strong> a month <span class="lift-pct" data-out="pct">+{pct(r.r1, r.r2)}%</span>
+				</p>
+				<p class="lift-year">That is <span data-out="year">{idr(delta * 12)}</span> more a year, with the same ad spend.</p>
+			</div>
+		</div>
+
+		<p class="lift-note">
+			Example numbers. Put in your own. The lifts multiply, which is why the middle of the funnel pays more than
+			another round of ads. What moves the rates is the work: reply speed, follow-up that does not depend on memory,
+			and qualification before the quote.
+		</p>
+	</div>
+</section>

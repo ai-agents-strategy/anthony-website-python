@@ -15,14 +15,31 @@ The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta 
 Sections:
 1. **Hero (Stage)** — "Your leads aren’t the problem." plus "I build the sales system between your ads and your bank account.", book a call (cal.com) and `/stack`. Beside it the signature: a typed shell session showing the pipeline (WhatsApp inbox → CRM follow-ups → ad attribution → agents).
 2. **What happens after they message you** — completes the headline; a unified diff: removed lines (follow-up in people's heads, reports stop at clicks, nobody owns the number), added lines (one CRM, deal traced to the ad, agents do the busywork).
-3. **From the first ad to the paid invoice** — credential line "Marketing engineer and Meta technology partner", then a three-column funnel (upper: impression, click; middle: chat, qualified; bottom: deal, paid) with an `ad_id … invoice` trace line, plus the Pipeline / fintech / Afterpay background. The old figures (4,367 leads, IDR 5,621 CPL, 2.85% CTR) were removed on 2026-11-28 because they read as dummy numbers; `/consulting` got the same funnel instead of its stat cards.
-4. **What I build** — command rows for chatagent.so, read.ad, pseo.bot and the agents, linking to [[pages#/stack]].
-5. **Statement** — "AI works behind the scenes. People keep the relationship."
-6. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
-7. **Writing** — latest 5 non-draft posts, links use `post.id`.
-8. **Closing (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, a `cat fun-fact.txt` well (a marketer who runs Ubuntu and works in the terminal every day; the hero session header also reads `anthony@ubuntu`), then the shared footer.
+3. **From the first ad to the paid invoice** — plays as a sample lead run (see [[pages#/#Homepage motion]]); credential line "Marketing engineer and Meta technology partner", then a three-column funnel (upper: impression, click; middle: chat, qualified; bottom: deal, paid) with an `ad_id … invoice` trace line, plus the Pipeline / fintech / Afterpay background. The old figures (4,367 leads, IDR 5,621 CPL, 2.85% CTR) were removed on 2026-11-28 because they read as dummy numbers; `/consulting` got the same funnel instead of its stat cards.
+4. **Same leads. More revenue.** — the before/after lift calculator, see [[pages#/#Lift calculator]].
+5. **What I build** — command rows for chatagent.so, read.ad, pseo.bot and the agents, linking to [[pages#/stack]].
+6. **Statement** — "AI works behind the scenes. People keep the relationship."
+7. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
+8. **Writing** — latest 5 non-draft posts, links use `post.id`.
+9. **Closing (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, a `cat fun-fact.txt` well (a marketer who runs Ubuntu and works in the terminal every day; the hero session header also reads `anthony@ubuntu`), then the shared footer.
 
 No prices. Person JSON-LD jobTitle is "Marketing Engineer". Why owner language: titles like GTM engineer, RevOps or marketing engineer are recruiter words owners do not search; owners describe the problem as not keeping up with the leads they already have. Hallmark rules: every colour and font via tokens, no tracked-caps labels, stamp on line 1 of `home.css` (the build minifier strips it from `dist`, so lint the source CSS). The Map / Set up / Run steps and "What I will not do" list were dropped in the rewrite.
+
+### Lift calculator
+
+Before/after conversion optimization: same leads, a higher chat→meeting rate and/or order value (AOV), and the revenue that follows. Added 2026-11-28 so the page shows that lifting the middle of the funnel moves revenue directly.
+
+Math in [[src/lib/lift.js#compute]]: leads × meeting rate × close rate × order value, before and after the lifts; shared by the server render ([[src/components/LiftCalculator.astro]]) and the browser script ([[src/scripts/lift.js#init]]), so no-JS visitors see the same numbers. Defaults (300 leads, 10% meeting, 25% close, IDR 15M, +5 pts, +20%) give +50% (meeting only), +20% (AOV only) and +80% (both): the lifts multiply. Scenario tabs `--meeting-rate`, `--order-value`, `--both` replay the lift from "before"; sliders let visitors enter their own funnel. The numbers are labelled as examples, not a promise.
+
+### Homepage motion
+
+Motion borrowed from the pSEO.bot website (Flow, reveal, how-it-works patterns), all in `src/scripts/`, loaded by [[src/scripts/home.js]].
+
+- **Typed session** ([[src/scripts/session.js#init]]): the hero commands type character by character, outputs print after. Characters only change visibility, so no layout shift. An inline head script adds `.js-motion` and a 9 s `.motion-done` failsafe; click skips.
+- **Reveal**: `[data-reveal]` blocks fade up once; `[data-stagger]` children (diff lines, build rows) follow one by one, and removed diff lines get struck through.
+- **Funnel run** ([[src/scripts/flow.js#init]]): GSAP 3.13 (same version as pSEO.bot), imported only when the funnel nears the viewport. One sample lead walks the six steps with an `ad_id → invoice` progress line and a log line from each step's `data-log`; steps are clickable, replay restarts, off-screen pauses.
+
+Rule: reduced motion or no JS shows the finished state of every section.
 
 ## Shared header and footer
 
