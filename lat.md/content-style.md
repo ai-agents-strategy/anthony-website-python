@@ -56,7 +56,7 @@ Follow this flow for long-form posts.
 4. **Examples** — concrete cases from real industries or products
 5. **How it changes decisions** — the business payoff
 6. **What to do next** — one clear action
-7. **CTA** — soft link to `/contact` or `/products`
+7. **CTA** — soft link to `/contact` or `/stack`
 
 ## Formatting
 

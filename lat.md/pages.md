@@ -28,9 +28,9 @@ No prices. Person JSON-LD jobTitle is "Marketing Engineer". Why owner language: 
 
 One `Header.astro` and one `Footer.astro` serve every page, homepage included, styled with Terminal tokens only so they work under `global.css` and `home.css`.
 
-Header keeps only the most important destinations: `anthony.id`, stack, products, writing, consulting, ai & team, and a green "Book a call" button (`BOOK_URL` in `src/consts.ts`, cal.com/christmantoro/30-min). The current page is marked with `aria-current`. Under 60rem the links fold behind a "menu" button.
+Header keeps only the most important destinations: `anthony.id`, stack, consulting, ai & team, and a green "Book a call" button (`BOOK_URL` in `src/consts.ts`, cal.com/christmantoro/30-min). The current page is marked with `aria-current`. Under 60rem the links fold behind a "menu" button.
 
-Footer holds everything else: about, learn, newsletter, youtube, contact, then LinkedIn, GitHub, the YouTube channel and email, and the copyright line. Rule: when a link does not earn a place in the header, it goes to the footer.
+Footer holds everything else: writing, about, learn, newsletter, youtube, contact, then LinkedIn, GitHub, the YouTube channel and email, and the copyright line. Rule: when a link does not earn a place in the header, it goes to the footer.
 
 ## /writing
 
@@ -71,9 +71,7 @@ Tagline "I run Meta ads that answer one question: what did they earn?". Products
 
 ## /products
 
-`src/pages/products.astro` — product grid from `products` collection, grouped by category. Hero "Tools that connect ad spend to revenue" with Meta Technology Partner badge.
-
-Tech-note box keeps the stack (technical layer sits below the revenue promise). ROAS-framed contact box.
+Merged into [[pages#/stack]] on 2026-11-28: the old product grid (ChatAgent, Meta Advertising Analysis Copilot, WhyRank) was outdated. `/products` redirects to `/stack` via `redirects` in `astro.config.mjs`, and the `products` content collection was removed.
 
 ## /contact
 
@@ -180,6 +178,6 @@ ATS pages are plain HTML, standard sections, no tables/images/icons. Each includ
 
 Starts from the personal brand bank (It's a Plan EXP Doc 217, section 4): the problem is the forgotten follow-up and not knowing which ad brought the paying customer. Data is inline in the page (no collection).
 
-Sections: **Built** (products with honest status Live / Internal / Experiment / Retired, one-line what + stack tags), **Integrations and tools I have run** (grouped by job, not vendor), **Tried and shut down** (what was retired and why), close with email/LinkedIn/GitHub. Linked from the main nav as "Stack".
+Sections: **Built** (products with honest status Live / Internal / Experiment / Retired, one-line what + stack tags; Read.ad notes it began as the Meta Advertising Analysis Copilot, pSEO.bot that it was WhyRank), **Open source** (the `projects` collection, linking to `/projects/[slug]`, whose back link now points to `/stack`), **Integrations and tools I have run** (grouped by job, not vendor), **Tried and shut down** (what was retired and why), close with email/LinkedIn/GitHub. Linked from the main nav as "Stack".
 
 Rules: tool names and what was built only. No client names, no cost numbers, no internal URLs or subdomains, no competitors, no secret tool recipes (e.g. the BNI profile stack), never the AI-training partner. Person JSON-LD here uses `knowsAbout` for the specialist topics.

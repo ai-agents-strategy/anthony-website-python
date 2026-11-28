@@ -54,23 +54,10 @@ const notes = defineCollection({
 	}),
 });
 
-const products = defineCollection({
-	loader: glob({ base: './src/content/products', pattern: '**/*.{md,mdx}' }),
-	schema: z.object({
-		title: z.string(),
-		description: z.string(),
-		status: z.enum(['live', 'beta', 'wip', 'archived']).default('wip'),
-		category: z.string(),
-		stack: z.array(z.string()).default([]),
-		featured: z.boolean().default(false),
-		link: z.string().optional(),
-	}),
-});
 
 export const collections = {
 	posts,
 	projects,
 	'case-studies': caseStudies,
 	notes,
-	products,
 };

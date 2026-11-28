@@ -63,6 +63,8 @@ export default defineConfig({
 	site: 'https://www.anthony.id',
 	redirects: {
 		'/sitemap.xml': '/sitemap-index.xml',
+		// /products was merged into /stack on 2026-11-28
+		'/products': '/stack',
 	},
 	integrations: [
 		mdx(),

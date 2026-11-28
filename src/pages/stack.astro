@@ -1,5 +1,6 @@
 ---
 // @lat: [[pages#/stack]]
+import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -33,14 +34,14 @@ const built: {
 		name: 'Read.ad',
 		url: 'https://read.ad',
 		status: 'live',
-		what: 'Ads-to-revenue layer. Joins Meta, Google and TikTok ad data with closed deals in the CRM, so the question is "which ads bring customers who pay", not "which ads bring cheap leads". Sends offline conversions back to Google Ads. Has its own MCP server, so Claude can read the numbers directly.',
+		what: 'Ads-to-revenue layer, first built as the Meta Advertising Analysis Copilot. Joins Meta, Google and TikTok ad data with closed deals in the CRM, so the question is "which ads bring customers who pay", not "which ads bring cheap leads". Sends offline conversions back to Google Ads. Has its own MCP server, so Claude can read the numbers directly.',
 		stack: ['Meta Marketing API + Lead Ads', 'Google Ads API', 'TikTok Ads API (read-only)', 'FastAPI', 'React', 'Clerk', 'MCP', 'Starlight docs'],
 	},
 	{
 		name: 'pSEO.bot',
 		url: 'https://www.pseo.bot',
 		status: 'live',
-		what: 'Agentic SEO platform. Search Console demand, topical maps, content coverage, indexing, AI-answer citations and an SEO task board, all exposed as MCP tools so agents do the work and people approve it. It grows its own site and several client sites.',
+		what: 'Agentic SEO platform, formerly WhyRank. Search Console demand, topical maps, content coverage, indexing, AI-answer citations and an SEO task board, all exposed as MCP tools so agents do the work and people approve it. It grows its own site and several client sites.',
 		stack: ['Google Search Console API', 'DataForSEO', 'FastAPI', 'React + Plate editor', 'Astro + EmDash', 'Clerk OAuth MCP', 'Polar billing'],
 	},
 	{
@@ -129,6 +130,8 @@ const explored: { group: string; why: string; items: string[] }[] = [
 		items: ['Ubuntu Linux, daily in the terminal', 'Dokploy', 'Docker', 'Caddy', 'Cloudflare Workers, D1, R2', 'Vercel', 'GitHub Actions', 'PostHog', 'Jam'],
 	},
 ];
+
+const openSource = (await getCollection('projects')).sort((a, b) => Number(b.data.featured) - Number(a.data.featured));
 
 const retired = [
 	{ name: 'Chat-based agent gateways', note: 'Replaced by agents working from issues. A chat thread forgets; an issue keeps the context and the owner.' },
@@ -295,6 +298,27 @@ const personSchema = {
 						<p>{b.what}</p>
 						<ul class="tags">
 							{b.stack.map((s) => (
+								<li>{s}</li>
+							))}
+						</ul>
+					</section>
+				))
+			}
+
+			<hr />
+
+			<h2>Open source</h2>
+			<p class="muted">Small tools from client work, free on GitHub.</p>
+			{
+				openSource.map((p) => (
+					<section class="build">
+						<div class="build-head">
+							<h3><a href={`/projects/${p.id}/`}>{p.data.title}</a></h3>
+							<span class={`status status-${p.data.status === 'wip' ? 'experiment' : 'live'}`}>{p.data.status === 'wip' ? 'Experiment' : 'Live'}</span>
+						</div>
+						<p>{p.data.description}</p>
+						<ul class="tags">
+							{p.data.stack.map((s) => (
 								<li>{s}</li>
 							))}
 						</ul>

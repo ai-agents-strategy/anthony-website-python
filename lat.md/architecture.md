@@ -30,7 +30,7 @@ Other pages use full inline `<!doctype html>` with `<BaseHead>`, `<Header>`, `<F
 Shared UI components used across pages.
 
 - `BaseHead.astro` — meta tags, OG, canonical, font preload, RSS link
-- `Header.astro` — nav (Learn, Blog, Newsletter, Products) + GitHub and LinkedIn icon links (desktop only). Resume removed — contradicts educator identity per [[positioning#Site Positioning#Teach-to-attract model]].
+- `Header.astro` — one shared nav for every page: stack, consulting, ai & team and a Book a call button; secondary links live in `Footer.astro`. See [[pages#Shared header and footer]].
 - `Footer.astro` — copyright, GitHub + LinkedIn + email icon links
 - `FormattedDate.astro` — formats Date to human-readable string
 - `HeaderLink.astro` — nav anchor with active state styling

@@ -101,7 +101,7 @@ This is the compound effect. If you improve each stage by just 20%, the total re
 
 Small improvements stack. A lean team that measures the whole funnel can outperform a bigger team that only optimizes the top.
 
-That is exactly what I build with the [Meta Advertising Analysis Copilot](/products). It connects the top of the funnel to the bottom so founders can see where money is actually made or lost.
+That is exactly what I build with the [Meta Advertising Analysis Copilot](/stack) (now Read.ad). It connects the top of the funnel to the bottom so founders can see where money is actually made or lost.
 
 ## What changes when you start measuring CAC
 
