@@ -3,7 +3,9 @@
 import { getCollection } from 'astro:content';
 import HeadMeta from '../components/HeadMeta.astro';
 import FormattedDate from '../components/FormattedDate.astro';
-import { EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { BOOK_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
 import '../styles/home.css';
 
 const posts = (await getCollection('posts'))
@@ -11,8 +13,6 @@ const posts = (await getCollection('posts'))
 	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
 	.slice(0, 5);
 
-const BOOK_URL = 'https://cal.com/christmantoro/30-min';
-const year = new Date().getFullYear();
 
 const personSchema = {
 	'@context': 'https://schema.org',
@@ -47,17 +47,7 @@ const builds = [
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 	</head>
 	<body>
-		<header class="nav">
-			<nav class="container" aria-label="Main">
-				<a class="wordmark" href="/">anthony.id</a>
-				<ul>
-					<li><a href="/stack">stack</a></li>
-					<li class="hide-s"><a href="/writing">writing</a></li>
-					<li class="hide-s"><a href="/ai-agents-with-your-team">ai &amp; team</a></li>
-					<li><a class="btn btn--primary" href={BOOK_URL}>Book a call</a></li>
-				</ul>
-			</nav>
-		</header>
+		<Header />
 
 		<main>
 			<section class="hero">
@@ -190,10 +180,8 @@ const builds = [
 					</section>
 				)
 			}
-		</main>
-
-		<footer class="footer">
-			<div class="container">
+			<section class="closing" aria-label="Book a call">
+				<div class="container">
 				<p class="close">Bring your ad account and your WhatsApp inbox.</p>
 				<p class="actions">
 					<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
@@ -203,16 +191,10 @@ const builds = [
 					<p><span class="prompt">~ $</span> cat fun-fact.txt</p>
 					<p>A marketer who runs Ubuntu and works in the terminal every day.</p>
 				</div>
-				<ul class="footer-links">
-					<li><a href="/stack">Stack</a></li>
-					<li><a href="/writing">Writing</a></li>
-					<li><a href="/about">About</a></li>
-					<li><a href={LINKEDIN_URL}>LinkedIn</a></li>
-					<li><a href={GITHUB_URL}>GitHub</a></li>
-					<li><a href={YOUTUBE_URL}>YouTube</a></li>
-				</ul>
-				<p class="legal">&copy; {year} {SITE_AUTHOR}</p>
 			</div>
-		</footer>
+			</section>
+		</main>
+
+		<Footer />
 	</body>
 </html>

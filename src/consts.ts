@@ -6,3 +6,4 @@ export const GITHUB_URL = 'https://github.com/christmantoro';
 export const LINKEDIN_URL = 'https://linkedin.com/in/anthony-christmantoro';
 export const YOUTUBE_URL = 'https://www.youtube.com/@christmantoro';
 export const EMAIL = 'christmantoro@gmail.com';
+export const BOOK_URL = 'https://cal.com/christmantoro/30-min';

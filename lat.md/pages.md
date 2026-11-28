@@ -10,7 +10,7 @@ Since 2026-11-28 every page except the resumes uses the Hallmark Terminal theme.
 
 Terminal theme: dark green-cast ground, Martian Mono, one phosphor-green accent.
 
-The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. Its nav and footer are inline, so the other pages keep the old light design until they are moved over.
+The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. It uses the shared `Header` and `Footer` like every other page; see [[pages#Shared header and footer]].
 
 Sections:
 1. **Hero (Stage)** — "Your leads aren’t the problem." plus "I build the sales system between your ads and your bank account.", book a call (cal.com) and `/stack`. Beside it the signature: a typed shell session showing the pipeline (WhatsApp inbox → CRM follow-ups → ad attribution → agents).
@@ -20,9 +20,17 @@ Sections:
 5. **Statement** — "AI works behind the scenes. People keep the relationship."
 6. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
 7. **Writing** — latest 5 non-draft posts, links use `post.id`.
-8. **Footer (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, a `cat fun-fact.txt` well (a marketer who runs Ubuntu and works in the terminal every day; the hero session header also reads `anthony@ubuntu`), site and social links.
+8. **Closing (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, a `cat fun-fact.txt` well (a marketer who runs Ubuntu and works in the terminal every day; the hero session header also reads `anthony@ubuntu`), then the shared footer.
 
 No prices. Person JSON-LD jobTitle is "Marketing Engineer". Why owner language: titles like GTM engineer, RevOps or marketing engineer are recruiter words owners do not search; owners describe the problem as not keeping up with the leads they already have. Hallmark rules: every colour and font via tokens, no tracked-caps labels, stamp on line 1 of `home.css` (the build minifier strips it from `dist`, so lint the source CSS). The Map / Set up / Run steps and "What I will not do" list were dropped in the rewrite.
+
+## Shared header and footer
+
+One `Header.astro` and one `Footer.astro` serve every page, homepage included, styled with Terminal tokens only so they work under `global.css` and `home.css`.
+
+Header keeps only the most important destinations: `anthony.id`, stack, products, writing, consulting, ai & team, and a green "Book a call" button (`BOOK_URL` in `src/consts.ts`, cal.com/christmantoro/30-min). The current page is marked with `aria-current`. Under 60rem the links fold behind a "menu" button.
+
+Footer holds everything else: about, learn, newsletter, youtube, contact, then LinkedIn, GitHub, the YouTube channel and email, and the copyright line. Rule: when a link does not earn a place in the header, it goes to the footer.
 
 ## /writing
 
