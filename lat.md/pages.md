@@ -13,7 +13,7 @@ The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta 
 Sections:
 1. **Hero (Stage)** — "Your leads aren’t the problem." plus "I build the sales system between your ads and your bank account.", book a call (cal.com) and `/stack`. Beside it the signature: a typed shell session showing the pipeline (WhatsApp inbox → CRM follow-ups → ad attribution → agents).
 2. **What happens after they message you** — completes the headline; a unified diff: removed lines (follow-up in people's heads, reports stop at clicks, nobody owns the number), added lines (one CRM, deal traced to the ad, agents do the busywork).
-3. **From my Meta campaigns** — the credential line "Marketing engineer and Meta technology partner", real figures 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, plus the Pipeline / fintech / Afterpay background.
+3. **From my Meta campaigns** — the credential line "Marketing engineer and Meta technology partner. Ubuntu user, in the terminal daily.", real figures 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, plus the Pipeline / fintech / Afterpay background.
 4. **What I build** — command rows for chatagent.so, read.ad, pseo.bot and the agents, linking to [[pages#/stack]].
 5. **Statement** — "AI works behind the scenes. People keep the relationship."
 6. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
