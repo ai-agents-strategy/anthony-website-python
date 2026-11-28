@@ -1,31 +1,17 @@
 # Deployment
 
-Static build deployed to GitHub Pages via GitHub Actions.
+Static Astro build served by Caddy on Anthony's server; there is no CI deploy. Pushing to `main` changes nothing live until the server pulls and rebuilds.
 
-## Workflow
+## Build
 
-`.github/workflows/deploy.yml` — triggers on push to `main` and manual `workflow_dispatch`.
+`npm run build` writes a fully static site to `./dist/`: HTML, CSS, a little homepage JS, the sitemap and the RSS feed.
 
-Two jobs:
-1. **build** — checkout, Node 22, `npm ci`, `npm run build`, upload `./dist` as Pages artifact
-2. **deploy** — deploy artifact to GitHub Pages environment
+## Server
 
-Permissions: `pages: write`, `id-token: write` (required for OIDC-based Pages deploy).
+The production checkout lives at `/opt/ai/customers/anthony-id/site`, and Caddy serves its `dist/` folder for `www.anthony.id`; the bare `anthony.id` redirects to `www`.
 
-## GitHub setup required
-
-In the repo Settings → Pages → set **Source** to "GitHub Actions" (not "Deploy from a branch").
+To deploy: `git pull --ff-only`, `npm ci`, `npm run build` in that checkout. The old GitHub Pages workflow was removed, and the repo has been public since 2026-11-28.
 
 ## Site URL
 
-`astro.config.mjs` sets `site: 'https://anthony.id'`. No `base` configured — assumes custom domain at root.
-
-If deploying to `christmantoro.github.io/anthony-id` before custom domain is ready, add `base: '/anthony-id'` to `astro.config.mjs` and prefix all internal `href` values with `import.meta.env.BASE_URL`.
-
-## Build output
-
-`npm run build` → `./dist/` — fully static HTML/CSS/JS, 11 pages + sitemap + RSS feed.
-
-## Custom domain (future)
-
-Add CNAME file to `public/` with `anthony.id`. Configure DNS: CNAME `www` → `christmantoro.github.io`, A records for apex to GitHub Pages IPs.
+`astro.config.mjs` sets `site: 'https://www.anthony.id'` with no `base`, so canonical URLs, the sitemap and RSS all use `www`.
