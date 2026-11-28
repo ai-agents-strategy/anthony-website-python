@@ -31,10 +31,10 @@ import Header from '../../components/Header.astro';
 			}
 			.badge {
 				display: inline-block;
-				background: #ecfdf5;
-				color: #065f46;
+				background: var(--color-accent-wash);
+				color: var(--color-accent);
 				padding: 0.3em 0.8em;
-				border-radius: 4px;
+				border-radius: 0;
 				font-size: 0.85em;
 				font-weight: 700;
 				margin-bottom: 1em;
@@ -43,7 +43,7 @@ import Header from '../../components/Header.astro';
 				margin: 2.5em 0;
 				padding: 1.8em 2em;
 				background: rgb(var(--gray-light), 0.35);
-				border-radius: 8px;
+				border-radius: 0;
 			}
 			.t-shape h2 {
 				font-size: 1.15em;
@@ -53,8 +53,8 @@ import Header from '../../components/Header.astro';
 			}
 			.t-bar-horizontal {
 				background: var(--accent);
-				color: white;
-				border-radius: 6px;
+				color: var(--color-accent-ink);
+				border-radius: 0;
 				padding: 0.75em 1.2em;
 				font-size: 0.9em;
 				font-weight: 700;
@@ -67,7 +67,7 @@ import Header from '../../components/Header.astro';
 			}
 			.t-bar-vertical {
 				background: var(--accent);
-				color: white;
+				color: var(--color-accent-ink);
 				border-radius: 0 0 6px 6px;
 				padding: 1.2em 2em;
 				font-size: 0.9em;
@@ -97,7 +97,7 @@ import Header from '../../components/Header.astro';
 			}
 			.path-card {
 				border: 1px solid rgb(var(--gray-light));
-				border-radius: 8px;
+				border-radius: 0;
 				padding: 1.4em 1.6em;
 				transition: border-color 0.2s, box-shadow 0.2s;
 				text-decoration: none;
@@ -106,7 +106,7 @@ import Header from '../../components/Header.astro';
 			}
 			.path-card:hover {
 				border-color: var(--accent);
-				box-shadow: 0 2px 12px rgba(var(--accent-rgb), 0.08);
+				box-shadow: none;
 			}
 			.path-card-top {
 				display: flex;
@@ -123,13 +123,13 @@ import Header from '../../components/Header.astro';
 			.level-badge {
 				font-size: 0.75em;
 				padding: 0.2em 0.6em;
-				border-radius: 4px;
+				border-radius: 0;
 				font-weight: 700;
 				white-space: nowrap;
 			}
-			.level-foundation { background: #dbeafe; color: #1e40af; }
-			.level-specialist { background: #fef3c7; color: #92400e; }
-			.level-advanced { background: #f3e8ff; color: #6b21a8; }
+			.level-foundation { background: var(--color-accent-wash); color: var(--color-ink-2); }
+			.level-specialist { background: var(--color-accent-wash); color: var(--color-ink-2); }
+			.level-advanced { background: var(--color-accent-wash); color: var(--color-ink-2); }
 			.path-desc {
 				color: rgb(var(--gray-dark));
 				font-size: 0.95em;
@@ -145,7 +145,7 @@ import Header from '../../components/Header.astro';
 				background: rgb(var(--gray-light));
 				color: rgb(var(--gray-dark));
 				padding: 0.15em 0.55em;
-				border-radius: 4px;
+				border-radius: 0;
 				font-size: 0.78em;
 			}
 			.coming-soon-note {
@@ -171,14 +171,14 @@ import Header from '../../components/Header.astro';
 			.who-box strong { color: rgb(var(--black)); }
 			.cta-box {
 				background: var(--accent);
-				color: white;
+				color: var(--color-accent-ink);
 				padding: 1.5em 2em;
-				border-radius: 8px;
+				border-radius: 0;
 				margin-top: 2.5em;
 				margin-bottom: 1em;
 			}
 			.cta-box h2 {
-				color: white;
+				color: var(--color-accent-ink);
 				margin-top: 0;
 				font-size: 1.2em;
 			}
@@ -193,10 +193,10 @@ import Header from '../../components/Header.astro';
 				flex-wrap: wrap;
 			}
 			.cta-primary {
-				background: white;
+				background: var(--color-paper-2);
 				color: var(--accent);
 				padding: 0.6em 1.4em;
-				border-radius: 6px;
+				border-radius: 0;
 				text-decoration: none;
 				font-weight: 700;
 				display: inline-block;
@@ -205,16 +205,16 @@ import Header from '../../components/Header.astro';
 				background: rgb(var(--gray-light));
 			}
 			.cta-secondary {
-				color: white;
+				color: var(--color-accent-ink);
 				padding: 0.6em 1.4em;
-				border-radius: 6px;
+				border-radius: 0;
 				text-decoration: none;
 				font-weight: 700;
 				display: inline-block;
-				border: 2px solid rgba(255,255,255,0.6);
+				border: 2px solid var(--color-rule-2);
 			}
 			.cta-secondary:hover {
-				border-color: white;
+				border-color: var(--color-accent);
 			}
 		</style>
 	</head>

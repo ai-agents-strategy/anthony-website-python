@@ -56,11 +56,13 @@ const today = new Date();
 <style>
 	footer {
 		padding: 2em 1em;
-		background: linear-gradient(var(--gray-gradient)) no-repeat;
+		background: var(--color-paper);
+		border-top: 1px solid var(--color-rule);
+		font-size: 0.9em;
 		color: rgb(var(--gray));
 	}
 	.footer-inner {
-		max-width: 720px;
+		max-width: 1180px;
 		margin: 0 auto;
 		display: flex;
 		align-items: center;
@@ -78,7 +80,7 @@ const today = new Date();
 		text-decoration: none;
 	}
 	.footer-nav a:hover {
-		color: rgb(var(--gray-dark));
+		color: var(--color-accent);
 	}
 	.social-links {
 		display: flex;
@@ -92,6 +94,6 @@ const today = new Date();
 		align-items: center;
 	}
 	.social-links a:hover {
-		color: rgb(var(--gray-dark));
+		color: var(--color-accent);
 	}
 </style>

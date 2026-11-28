@@ -52,10 +52,10 @@ const { Content } = await render(project);
 			.status-badge {
 				font-size: 0.78em;
 				padding: 0.2em 0.6em;
-				border-radius: 4px;
+				border-radius: 0;
 			}
-			.status-active { background: #d1fae5; color: #065f46; }
-			.status-wip { background: #fef3c7; color: #92400e; }
+			.status-active { background: var(--color-accent-wash); color: var(--color-accent); }
+			.status-wip { background: var(--color-accent-wash); color: var(--color-ink-2); }
 			.status-archived { background: rgb(var(--gray-light)); color: rgb(var(--gray)); }
 			.stack {
 				display: flex;
@@ -66,7 +66,7 @@ const { Content } = await render(project);
 				background: rgb(var(--gray-light));
 				color: rgb(var(--gray-dark));
 				padding: 0.15em 0.5em;
-				border-radius: 4px;
+				border-radius: 0;
 				font-size: 0.78em;
 			}
 			.desc {
@@ -93,7 +93,7 @@ const { Content } = await render(project);
 			}
 			.impact-section {
 				background: rgb(var(--gray-light), 0.4);
-				border-radius: 8px;
+				border-radius: 0;
 				padding: 1.5em 2em;
 				margin: 2em 0;
 			}
@@ -107,8 +107,8 @@ const { Content } = await render(project);
 				line-height: 1.7;
 			}
 			.problem-box {
-				border-left: 4px solid #ef4444;
-				background: #fef2f2;
+				border-left: 4px solid var(--color-rule-2);
+				background: var(--color-accent-wash);
 				padding: 1.2em 1.5em;
 				border-radius: 0 8px 8px 0;
 				margin: 2em 0;
@@ -150,19 +150,19 @@ const { Content } = await render(project);
 				width: 50%;
 			}
 			.before-after td:last-child {
-				color: #065f46;
-				background: #ecfdf5;
+				color: var(--color-accent);
+				background: var(--color-accent-wash);
 				font-weight: 600;
 			}
 			.cta-box {
 				background: var(--accent);
-				color: white;
+				color: var(--color-accent-ink);
 				padding: 1.5em 2em;
-				border-radius: 8px;
+				border-radius: 0;
 				margin-top: 2.5em;
 			}
 			.cta-box h2 {
-				color: white;
+				color: var(--color-accent-ink);
 				margin-top: 0;
 				font-size: 1.2em;
 			}
@@ -172,10 +172,10 @@ const { Content } = await render(project);
 				line-height: 1.6;
 			}
 			.cta-box a {
-				background: white;
+				background: var(--color-paper-2);
 				color: var(--accent);
 				padding: 0.6em 1.4em;
-				border-radius: 6px;
+				border-radius: 0;
 				text-decoration: none;
 				font-weight: 700;
 				display: inline-block;

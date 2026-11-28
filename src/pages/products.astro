@@ -16,9 +16,9 @@ const statusLabels = {
 };
 
 const statusColors = {
-	live: { bg: '#d1fae5', text: '#065f46' },
-	beta: { bg: '#dbeafe', text: '#1e40af' },
-	wip: { bg: '#fef3c7', text: '#92400e' },
+	live: { bg: 'var(--color-accent-wash)', text: 'var(--color-accent)' },
+	beta: { bg: 'var(--color-accent-wash)', text: 'var(--color-ink-2)' },
+	wip: { bg: 'var(--color-accent-wash)', text: 'var(--color-ink-2)' },
 	archived: { bg: 'rgb(var(--gray-light))', text: 'rgb(var(--gray))' },
 };
 
@@ -52,10 +52,10 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 			}
 			.badge {
 				display: inline-block;
-				background: #ecfdf5;
-				color: #065f46;
+				background: var(--color-accent-wash);
+				color: var(--color-accent);
 				padding: 0.3em 0.8em;
-				border-radius: 4px;
+				border-radius: 0;
 				font-size: 0.85em;
 				font-weight: 700;
 				margin-bottom: 1em;
@@ -78,13 +78,13 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 			}
 			.product-card {
 				border: 1px solid rgb(var(--gray-light));
-				border-radius: 8px;
+				border-radius: 0;
 				padding: 1.4em 1.6em;
 				transition: border-color 0.2s, box-shadow 0.2s;
 			}
 			.product-card:hover {
 				border-color: var(--accent);
-				box-shadow: 0 2px 12px rgba(var(--accent-rgb), 0.08);
+				box-shadow: none;
 			}
 			.card-top {
 				display: flex;
@@ -108,7 +108,7 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 			.status-badge {
 				font-size: 0.75em;
 				padding: 0.2em 0.6em;
-				border-radius: 4px;
+				border-radius: 0;
 				white-space: nowrap;
 				font-weight: 700;
 			}
@@ -117,8 +117,6 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 				color: rgb(var(--gray));
 				margin-bottom: 0.5em;
 				font-weight: 600;
-				text-transform: uppercase;
-				letter-spacing: 0.05em;
 			}
 			.product-desc {
 				color: rgb(var(--gray-dark));
@@ -142,7 +140,7 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 				background: rgb(var(--gray-light));
 				color: rgb(var(--gray-dark));
 				padding: 0.15em 0.5em;
-				border-radius: 4px;
+				border-radius: 0;
 				font-size: 0.78em;
 			}
 			.card-links {
@@ -176,7 +174,7 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 			.category-marker {
 				width: 8px;
 				height: 8px;
-				border-radius: 2px;
+				border-radius: 0;
 				background: var(--accent);
 				flex-shrink: 0;
 			}
@@ -195,26 +193,26 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 			}
 			.contact-box {
 				background: var(--accent);
-				color: white;
+				color: var(--color-accent-ink);
 				padding: 1.5em 2em;
-				border-radius: 8px;
+				border-radius: 0;
 				margin-top: 2.5em;
 				text-align: center;
 			}
 			.contact-box h2 {
-				color: white;
+				color: var(--color-accent-ink);
 				margin-top: 0;
 				font-size: 1.2em;
 			}
 			.contact-box p {
-				color: rgba(255, 255, 255, 0.9);
+				color: var(--color-accent-ink);
 				margin-bottom: 1.5em;
 			}
 			.contact-box a {
-				background: white;
+				background: var(--color-paper-2);
 				color: var(--accent);
 				padding: 0.6em 1.4em;
-				border-radius: 6px;
+				border-radius: 0;
 				text-decoration: none;
 				font-weight: 700;
 				display: inline-block;
@@ -222,16 +220,6 @@ const categories = [...new Set(products.map((p) => p.data.category))];
 			.contact-box a:hover {
 				background: rgb(var(--gray-light));
 			}
-			@keyframes fadeInUp {
-				from { opacity: 0; transform: translateY(20px); }
-				to { opacity: 1; transform: translateY(0); }
-			}
-			.product-card {
-				animation: fadeInUp 0.4s ease forwards;
-			}
-			.product-card:nth-child(1) { animation-delay: 0.05s; }
-			.product-card:nth-child(2) { animation-delay: 0.1s; }
-			.product-card:nth-child(3) { animation-delay: 0.15s; }
 		</style>
 	</head>
 	<body>

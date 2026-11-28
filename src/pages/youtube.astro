@@ -163,9 +163,9 @@ const schema = JSON.stringify({
   .badge {
     display: inline-block;
     padding: 0.4rem 0.9rem;
-    border-radius: 999px;
+    border-radius: 0;
     background: rgb(var(--accent));
-    color: white;
+    color: var(--color-accent-ink);
     font-size: 0.85rem;
     font-weight: 700;
     margin-bottom: 1rem;
@@ -187,17 +187,17 @@ const schema = JSON.stringify({
     align-items: center;
     justify-content: center;
     padding: 0.75rem 1.5rem;
-    border-radius: 0.5rem;
+    border-radius: 0;
     font-weight: 700;
     text-decoration: none;
     transition: background 0.2s ease;
   }
   .button-primary {
-    background: #cc0000;
-    color: white;
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
   }
   .button-primary:hover {
-    background: #a30000;
+    background: var(--color-ink);
   }
   .section {
     padding: 3rem 1rem;
@@ -255,9 +255,9 @@ const schema = JSON.stringify({
     align-items: flex-start;
     gap: 0.6rem;
     padding: 1rem;
-    background: white;
+    background: var(--color-paper-2);
     border: 1px solid rgb(var(--gray-light));
-    border-radius: 0.75rem;
+    border-radius: 0;
     font-weight: 500;
     color: rgb(var(--black));
   }
@@ -278,9 +278,9 @@ const schema = JSON.stringify({
     display: flex;
     align-items: center;
     justify-content: center;
-    background: white;
+    background: var(--color-paper-2);
     border: 2px dashed rgb(var(--gray-light));
-    border-radius: 0.75rem;
+    border-radius: 0;
     color: rgb(var(--gray));
     text-align: center;
   }
@@ -310,9 +310,9 @@ const schema = JSON.stringify({
   }
   .cta-box {
     padding: 2rem;
-    background: white;
+    background: var(--color-paper-2);
     border: 1px solid rgb(var(--gray-light));
-    border-radius: 1rem;
+    border-radius: 0;
   }
   .cta-box h2 {
     margin-bottom: 0.75rem;

@@ -61,7 +61,7 @@ import Header from '../components/Header.astro';
 			}
 			.form-box {
 				background: rgb(var(--gray-light), 0.35);
-				border-radius: 8px;
+				border-radius: 0;
 				padding: 2em;
 				margin: 2em 0;
 			}
@@ -92,15 +92,13 @@ import Header from '../components/Header.astro';
 			}
 			.sample-box {
 				border: 1px solid rgb(var(--gray-light));
-				border-radius: 8px;
+				border-radius: 0;
 				padding: 1.4em 1.6em;
 				margin: 2em 0;
 			}
 			.sample-box .sample-label {
 				font-size: 0.78em;
 				font-weight: 700;
-				text-transform: uppercase;
-				letter-spacing: 0.06em;
 				color: rgb(var(--gray));
 				margin-bottom: 0.6em;
 			}
@@ -170,7 +168,7 @@ import Header from '../components/Header.astro';
 						src="https://christmantoro.substack.com/embed"
 						width="480"
 						height="320"
-						style="border: 1px solid #EEE; background: white"
+						style="border: 1px solid var(--color-rule); background: var(--color-paper-2)"
 						frameborder="0"
 						scrolling="no"
 					></iframe>

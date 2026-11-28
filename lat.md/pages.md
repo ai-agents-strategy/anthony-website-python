@@ -2,6 +2,8 @@
 
 All pages live in `src/pages/`. Static output — no SSR.
 
+Since 2026-11-28 every page except the resumes uses the Hallmark Terminal theme. `src/styles/global.css` imports `tokens.css` and maps the legacy `--black`, `--gray*` and `--accent` variables to the Terminal palette as RGB triples. Pages use token colours only: no literal hex, no shadows, square corners, no tracked-caps labels, no opacity-0 entrance animations. The header wordmark reads `anthony.id` and the nav links are lowercase. Resume and ATS pages keep their own light print styles.
+
 ## /
 
 `src/pages/index.astro` — homepage, redesigned 2026-11-28 with Hallmark (Terminal theme). Positioning (2026-11-28, from Octen research): owner language first, the title as credential.
@@ -13,12 +15,12 @@ The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta 
 Sections:
 1. **Hero (Stage)** — "Your leads aren’t the problem." plus "I build the sales system between your ads and your bank account.", book a call (cal.com) and `/stack`. Beside it the signature: a typed shell session showing the pipeline (WhatsApp inbox → CRM follow-ups → ad attribution → agents).
 2. **What happens after they message you** — completes the headline; a unified diff: removed lines (follow-up in people's heads, reports stop at clicks, nobody owns the number), added lines (one CRM, deal traced to the ad, agents do the busywork).
-3. **From my Meta campaigns** — the credential line "Marketing engineer and Meta technology partner. Ubuntu user, in the terminal daily.", real figures 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, plus the Pipeline / fintech / Afterpay background.
+3. **From my Meta campaigns** — the credential line "Marketing engineer and Meta technology partner", real figures 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, plus the Pipeline / fintech / Afterpay background.
 4. **What I build** — command rows for chatagent.so, read.ad, pseo.bot and the agents, linking to [[pages#/stack]].
 5. **Statement** — "AI works behind the scenes. People keep the relationship."
 6. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
 7. **Writing** — latest 5 non-draft posts, links use `post.id`.
-8. **Footer (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, site and social links.
+8. **Footer (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, a `cat fun-fact.txt` well (a marketer who runs Ubuntu and works in the terminal every day; the hero session header also reads `anthony@ubuntu`), site and social links.
 
 No prices. Person JSON-LD jobTitle is "Marketing Engineer". Why owner language: titles like GTM engineer, RevOps or marketing engineer are recruiter words owners do not search; owners describe the problem as not keeping up with the leads they already have. Hallmark rules: every colour and font via tokens, no tracked-caps labels, stamp on line 1 of `home.css` (the build minifier strips it from `dist`, so lint the source CSS). The Map / Set up / Run steps and "What I will not do" list were dropped in the rewrite.
 

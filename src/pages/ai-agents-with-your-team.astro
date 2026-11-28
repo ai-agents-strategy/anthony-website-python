@@ -89,7 +89,7 @@ const schema = JSON.stringify({
       }
       .split-card {
         border: 1px solid rgb(var(--gray-light));
-        border-radius: 12px;
+        border-radius: 0;
         padding: 1.3em 1.4em;
       }
       .split-card h3 {
@@ -143,8 +143,6 @@ const schema = JSON.stringify({
       }
       .gap-table th {
         font-size: 0.82em;
-        text-transform: uppercase;
-        letter-spacing: 0.04em;
         color: rgb(var(--black));
       }
       .gap-table td:first-child {
@@ -175,7 +173,7 @@ const schema = JSON.stringify({
         height: 1.8em;
         border-radius: 50%;
         background: var(--accent);
-        color: white;
+        color: var(--color-accent-ink);
         font-size: 0.8em;
         font-weight: 700;
         display: flex;
@@ -195,9 +193,9 @@ const schema = JSON.stringify({
         font-style: italic;
       }
       .cta-box {
-        background: linear-gradient(135deg, rgb(var(--gray-light), 0.6), rgb(var(--gray-light), 0.3));
+        background: var(--color-paper-2);
         border: 2px solid var(--accent);
-        border-radius: 12px;
+        border-radius: 0;
         padding: 2em;
         margin: 3em 0;
         text-align: center;
@@ -208,9 +206,9 @@ const schema = JSON.stringify({
       .cta-button {
         display: inline-block;
         background: var(--accent);
-        color: white;
+        color: var(--color-accent-ink);
         padding: 0.8em 2em;
-        border-radius: 8px;
+        border-radius: 0;
         text-decoration: none;
         font-weight: 600;
         margin-top: 1em;
@@ -218,7 +216,7 @@ const schema = JSON.stringify({
       }
       .cta-button:hover {
         transform: translateY(-2px);
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        box-shadow: none;
       }
       .note {
         font-size: 0.92em;

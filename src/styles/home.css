@@ -130,6 +130,8 @@ a:not([class]):hover { color: var(--color-accent); }
 .posts a:hover { color: var(--color-accent); }
 
 /* Footer: a statement */
+.fun-fact { margin-top: var(--space-3xl); padding: var(--space-lg); display: grid; gap: var(--space-xs); max-width: 46rem; }
+.fun-fact p:last-child { color: var(--color-ink-2); }
 .footer { padding-block: var(--section-gap-s) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
 .footer .close { font-size: var(--text-section); font-stretch: var(--stretch-display); font-weight: var(--display-weight); line-height: 1.15; max-width: 24ch; letter-spacing: var(--tracking-display); }
 .footer .actions { margin-top: var(--space-xl); }
