@@ -15,7 +15,7 @@ The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta 
 Sections:
 1. **Hero (Stage)** — "Your leads aren’t the problem." plus "I build the sales system between your ads and your bank account.", book a call (cal.com) and `/stack`. Beside it the signature: a typed shell session showing the pipeline (WhatsApp inbox → CRM follow-ups → ad attribution → agents).
 2. **What happens after they message you** — completes the headline; a unified diff: removed lines (follow-up in people's heads, reports stop at clicks, nobody owns the number), added lines (one CRM, deal traced to the ad, agents do the busywork).
-3. **From my Meta campaigns** — the credential line "Marketing engineer and Meta technology partner", real figures 4,367 leads, IDR 5,621 best CPL, 2.85% CTR, plus the Pipeline / fintech / Afterpay background.
+3. **From the first ad to the paid invoice** — credential line "Marketing engineer and Meta technology partner", then a three-column funnel (upper: impression, click; middle: chat, qualified; bottom: deal, paid) with an `ad_id … invoice` trace line, plus the Pipeline / fintech / Afterpay background. The old figures (4,367 leads, IDR 5,621 CPL, 2.85% CTR) were removed on 2026-11-28 because they read as dummy numbers; `/consulting` got the same funnel instead of its stat cards.
 4. **What I build** — command rows for chatagent.so, read.ad, pseo.bot and the agents, linking to [[pages#/stack]].
 5. **Statement** — "AI works behind the scenes. People keep the relationship."
 6. **Who this is for** — a `--fit` / `--not-a-fit` flag table.

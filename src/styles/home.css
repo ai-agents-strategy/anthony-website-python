@@ -84,12 +84,18 @@ a:not([class]):hover { color: var(--color-accent); }
 .diff .sign { color: var(--color-muted); }
 .diff .add .sign { color: var(--color-accent); }
 
-/* Figures as a tool's output */
-.figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: var(--rule-hair) solid var(--color-rule); margin: 0; }
-.figures div { padding: var(--space-xl) var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
-.figures div:first-child { border-left: 0; padding-left: 0; }
-.figures dt { font-weight: 400; font-stretch: var(--stretch-display); font-size: var(--text-display-s); line-height: 1; }
-.figures dd { margin: var(--space-sm) 0 0; color: var(--color-muted); font-size: var(--text-sm); }
+/* Funnel: one lead traced from the ad to the invoice */
+.funnel { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: var(--rule-hair) solid var(--color-rule); }
+.funnel > li { padding: var(--space-xl) var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); min-width: 0; }
+.funnel > li:first-child { border-left: 0; padding-left: 0; }
+.funnel .stage { color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-lg); }
+.funnel dl { margin: 0; display: grid; gap: var(--space-lg); }
+.funnel dt { font-size: var(--text-title); font-stretch: var(--stretch-display); color: var(--color-ink); }
+.funnel dt::before { content: "$ "; color: var(--color-muted); }
+.funnel dd { margin: var(--space-2xs) 0 0; color: var(--color-ink-2); }
+.funnel > li:last-child dt { color: var(--color-accent); }
+.trace { display: flex; align-items: center; gap: var(--space-md); margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-accent); }
+.trace .line { flex: 1; border-top: var(--rule-hair) dashed var(--color-accent); }
 .figures-note { margin-top: var(--space-xl); color: var(--color-ink-2); max-width: 70ch; }
 
 /* Reference rows */
@@ -134,9 +140,9 @@ a:not([class]):hover { color: var(--color-accent); }
 	.rows li, .posts li { gap: var(--space-xs); }
 }
 @media (max-width: 40rem) {
-	.figures { grid-template-columns: minmax(0, 1fr); }
-	.figures div { border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); padding-left: 0; }
-	.figures div:first-child { border-top: 0; }
+	.funnel { grid-template-columns: minmax(0, 1fr); }
+	.funnel > li { border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); padding-left: 0; }
+	.funnel > li:first-child { border-top: 0; }
 	.fit td:first-child { width: 8em; }
 	.diff li { grid-template-columns: 2.5em 1.25em minmax(0, 1fr); }
 }
