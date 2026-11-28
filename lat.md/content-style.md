@@ -75,3 +75,9 @@ Avoid these content types on the site.
 - Generic listicles with no personal angle
 - Posts that sound like they were written for engineers
 - Content that does not connect back to revenue, speed, or lean-team scale
+
+## Knowledge bank first
+
+Since 2026-11-28 every post draws 2 to 3 numbered entries from Anthony's knowledge bank in It's a Plan (EXP Doc 274, modelled on Article36's A36 Doc 73). Each entry becomes a 200–400 word section in his own words.
+
+A topic with fewer than 2 fitting entries is dropped until Anthony adds one. The doc also lists his real voice (taken from his LinkedIn drafts) and the robot tells the older posts show: generic openers, "not X but Y", em dashes, five-tip lists, untraceable numbers and a fake "we". Private context stays in EXP Doc 217.
