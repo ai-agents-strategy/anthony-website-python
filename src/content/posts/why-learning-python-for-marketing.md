@@ -62,7 +62,7 @@ When customers come back, Meta ads only need to fill the gap — the difference 
 
 The businesses that build this well find that their Meta spend produces better returns over time, not because the ads improve, but because the revenue per customer goes up. The same spend that once produced 50 first-time buyers now produces 50 new buyers plus 30 repeat orders from the previous month's cohort.
 
-Attribution gets cleaner too. When you know which customers came from which Meta campaign and track their repeat purchase history, you can calculate true lifetime value per campaign source. Not platform estimates. Actual customer revenue over time. That is the number that answers [the question every business owner eventually asks about their Meta ROAS](/writing/real-reason-meta-ads-roas-looks-wrong/).
+Attribution gets cleaner too. When you know which customers came from which Meta campaign and track their repeat purchase history, you can calculate true lifetime value per campaign source. Not platform estimates. Actual customer revenue over time. That is the number that answers [the question every business owner eventually asks about their Meta ROAS](/blog/real-reason-meta-ads-roas-looks-wrong/).
 
 ## Where to start
 
@@ -72,4 +72,4 @@ Those are the customers a well-built system would have already re-engaged. Some 
 
 Start there. One list. One message template. Measure the re-purchase rate. That number tells you exactly what a repeat-order system is worth before you build anything more complex.
 
-The mechanics of [how to track each customer's source from first Meta ad click through to repeat purchase](/writing/how-we-track-every-ad-dollar-to-closed-sale/) are covered in the attribution system article.
+The mechanics of [how to track each customer's source from first Meta ad click through to repeat purchase](/blog/how-we-track-every-ad-dollar-to-closed-sale/) are covered in the attribution system article.

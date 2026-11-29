@@ -48,7 +48,7 @@ Status: **Done**. `BlogPost.astro` now passes `` `${title} — Anthony` `` to `B
 ### Sitemap missing lastmod
 Status: **Done**. `astro.config.mjs` reads post frontmatter at build time via `node:fs` and maps each slug to its `updatedAt` or `publishedAt` date.
 
-The `serialize()` callback matches `/writing/[slug]/` URLs and injects `lastmod`. Non-post pages are returned unchanged.
+The `serialize()` callback matches `/blog/[slug]/` URLs and injects `lastmod`. Non-post pages are returned unchanged.
 
 ### Non-post files in src/content/posts/
 Status: **Done**. `CLAUDE.md` (duplicate of root) and `lat.md/` (stray lat.md init) were inside `src/content/posts/`. The content glob `**/*.{md,mdx}` would pick them up, failing Zod schema validation and breaking the build. Both removed.
@@ -72,7 +72,7 @@ Status: **Done**. `src/pages/case-studies/index.astro` now passes `noindex` to `
 Still linked from nav — left as-is, that's an IA decision rather than a technical SEO fix.
 
 ### No internal linking between pillar posts
-Status: **Done**. Added cross-links across all four [[pages#Pages#/writing#Revenue-first pillar posts]].
+Status: **Done**. Added cross-links across all four [[pages#Pages#/blog#Revenue-first pillar posts]].
 
 Each post links out to two related pillar posts at contextually relevant paragraphs — not as a trailing block. Every pillar post now receives inbound links from at least two others.
 

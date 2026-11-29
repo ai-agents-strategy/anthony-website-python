@@ -2,15 +2,15 @@
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, BOOK_URL } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead
-			title="Contact — Anthony"
-			description="Get in touch about Meta ads lead generation tracked to revenue — or collaboration and speaking."
+			title="Contact Anthony Christmantoro, Fractional Head of Growth"
+			description="Book a call about the leads leaking between your ads and your paid invoices. Growth marketing measured in incremental revenue, for teams that sell on WhatsApp."
 		/>
 		<style>
 			.page-title {
@@ -55,27 +55,27 @@ import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
 		<main>
 			<h1 class="page-title">Contact</h1>
 			<p class="page-desc">
-				Spending on Meta ads but your reports stop at leads and clicks? Let's track your
-				campaigns to the closed sale and find out what they actually earn.
+				Most conversations start with one question: where do your leads leak between the ad and the paid invoice?
+				Book a call, or email me, and bring three things.
 			</p>
 
 			<div class="contact-options">
 				<div class="contact-item">
-					<h2>Project Inquiry</h2>
-					<p>Tell me about your ad spend and what you can't measure past the lead form. I'll reply within 24 hours.</p>
-					<a href={`mailto:${EMAIL}`}>{EMAIL} →</a>
+					<h2>Book a 30 minute call</h2>
+					<p>Bring your ad account, your WhatsApp inbox, and the deals you closed in the last two months. I will tell you where I think the leak is, and whether I am the right person to fix it.</p>
+					<a href={BOOK_URL}>Pick a time</a>
 				</div>
 
 				<div class="contact-item">
-					<h2>GitHub</h2>
-					<p>Browse the open-source tools behind the work — campaign analytics, reporting automation, and revenue dashboards.</p>
-					<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">{GITHUB_URL} →</a>
+					<h2>Email</h2>
+					<p>Tell me how many sales people you have, which channels bring your leads, and what you cannot measure today. I reply within 24 hours.</p>
+					<a href={`mailto:${EMAIL}`}>{EMAIL}</a>
 				</div>
 
 				<div class="contact-item">
 					<h2>LinkedIn</h2>
-					<p>Connect for Meta ads, lead generation, and revenue tracking discussions.</p>
-					<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn profile →</a>
+					<p>Growth marketing measured in incremental revenue, for teams that sell on WhatsApp.</p>
+					<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
 				</div>
 			</div>
 		</main>

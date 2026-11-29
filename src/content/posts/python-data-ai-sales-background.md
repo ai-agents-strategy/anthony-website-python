@@ -79,4 +79,4 @@ A salesperson would have spotted this in week one. Most Meta reporting never sur
 
 That is what sales thinking brings to Meta ads. Not a better bid strategy. A better question. Python and AI just make it fast enough to act on.
 
-For the practical tracking system that keeps source data attached through every stage — from first WhatsApp message to closed invoice — see [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/). And for the campaign-level redesign that comes after the funnel data is clean, see [how to stop optimizing Meta ads for cheap leads](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
+For the practical tracking system that keeps source data attached through every stage — from first WhatsApp message to closed invoice — see [how we track every ad dollar to a closed sale](/blog/how-we-track-every-ad-dollar-to-closed-sale/). And for the campaign-level redesign that comes after the funnel data is clean, see [how to stop optimizing Meta ads for cheap leads](/blog/stop-optimizing-meta-ads-for-cheap-leads/).

@@ -220,6 +220,7 @@ a:not([class]):hover { color: var(--color-accent); }
 .lift-delta { font-size: var(--text-section); font-stretch: var(--stretch-display); font-weight: var(--display-weight); line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-ink); }
 .lift-delta strong { font-weight: inherit; color: var(--color-accent); }
 .lift-pct { font-size: var(--text-lg); color: var(--color-ink-2); white-space: nowrap; }
+.lift-unit { display: block; font-size: var(--text-md); color: var(--color-ink-2); letter-spacing: 0; margin-top: var(--space-2xs); }
 .lift-year { color: var(--color-ink-2); }
 .lift-note { margin-top: var(--space-xl); color: var(--color-ink-2); max-width: 70ch; }
 

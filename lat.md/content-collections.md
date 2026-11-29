@@ -5,7 +5,7 @@ Defined in `src/content.config.ts`. Four collections — two active, two ready f
 ## posts
 
 Directory: `src/content/posts/`  
-Route: `/writing/[slug]`
+Route: `/blog/[slug]`
 
 | Field | Type | Notes |
 |-------|------|-------|

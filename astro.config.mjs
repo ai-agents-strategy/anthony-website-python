@@ -80,19 +80,25 @@ export default defineConfig({
 		'/sitemap.xml': '/sitemap-index.xml',
 		// /products was merged into /stack on 2026-11-28
 		'/products': '/stack',
+		// renamed 2026-11-29: /consulting became /what-we-do (fractional offer), /writing became /blog
+		'/consulting': '/what-we-do',
+		'/writing': '/blog',
+		'/writing/[...slug]': '/blog/[...slug]',
 	},
 	integrations: [
 		mdx(),
 		sitemap({
 			filter: (page) => {
 				if (page.includes('/case-studies')) return false;
-				const slug = new URL(page).pathname.match(/^\/writing\/([^/]+)\/?$/)?.[1];
+				// /learn and /newsletter are parked (noindex) since 2026-11-29: one message, one mission
+				if (/\/(learn|newsletter)\/?$/.test(new URL(page).pathname)) return false;
+				const slug = new URL(page).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 				return !(slug && draftPostSlugs.has(slug));
 			},
 			serialize(item) {
 				const urlPath = new URL(item.url).pathname.replace(/\/$/, '') || '/';
 				// Blog posts: use frontmatter date (more accurate than file mtime)
-				const blogMatch = urlPath.match(/^\/writing\/([^/]+)$/);
+				const blogMatch = urlPath.match(/^\/blog\/([^/]+)$/);
 				if (blogMatch) {
 					const date = postDateMap.get(blogMatch[1]);
 					if (date) return { ...item, lastmod: date };

@@ -1,207 +1,192 @@
 ---
+// @lat: [[pages#/about]]
+// Built from Anthony's knowledge bank (EXP Doc 274) and the brand bank (EXP Doc 217).
+// Only facts and quotes marked publishable there. No client names.
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
+import { BOOK_URL, GITHUB_URL, LINKEDIN_URL } from '../consts';
+
+const seeDifferently = [
+	{ most: 'We need more leads.', mine: 'The next deal is usually already in your chats. It just is not readable.' },
+	{ most: 'We lost on price.', mine: 'Most deals I see die on day three, because nobody remembered to follow up.' },
+	{ most: 'Let AI talk to the customers.', mine: 'Let AI work behind the scenes. People keep the relationship.' },
+	{ most: 'We need a better strategy.', mine: 'Strategy is cheap now. Looking at the numbers every week is what nobody does.' },
+];
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead
-			title="About — Anthony, Meta Ads Lead Generation Expert"
-			description="Meta ads lead generation expert. I track every lead to the closed sale so business owners see the true ROAS of every campaign. Meta Technology Partner."
+			title="About Anthony Christmantoro, Fractional Head of Growth"
+			description="A maths kid who studied design, co-founded a lead generation agency, built chatagent.so, and now works as a fractional Head of Growth measured in incremental revenue."
 		/>
 		<style>
-			.page-title {
-				margin-bottom: 0.25em;
-			}
-			.tagline {
-				color: rgb(var(--gray));
-				font-size: 1.1em;
-				margin-top: 0;
-				margin-bottom: 2em;
-			}
-			.content h2 {
-				font-size: 1.3em;
-				margin-top: 2em;
-				margin-bottom: 0.5em;
-				color: rgb(var(--black));
+			main {
+				max-width: 46rem;
 			}
 			.lead {
-				font-size: 1.05em;
-				line-height: 1.7;
-				margin-bottom: 1.5em;
+				font-size: 1.15em;
+				color: var(--color-ink-2);
 			}
-			.problem-box {
-				background: rgb(var(--gray-light), 0.4);
-				border-left: 4px solid var(--accent);
-				padding: 1.2em 1.5em;
-				border-radius: 0 8px 8px 0;
-				margin: 1.5em 0;
+			section {
+				margin-top: 3.5rem;
+				padding-top: 2rem;
+				border-top: 1px solid var(--color-rule);
 			}
-			.problem-box p {
-				margin: 0;
-				color: rgb(var(--gray-dark));
+			blockquote {
+				margin: 1.25rem 0;
 			}
-			.problem-box strong {
-				color: rgb(var(--black));
+			.see {
+				width: 100%;
+				border-collapse: collapse;
+				margin-top: 1rem;
 			}
-			.capability-list {
+			.see th {
+				font-weight: 400;
+				font-size: 0.85em;
+				color: var(--color-muted);
+				text-align: left;
+				border-bottom: 1px solid var(--color-rule-2);
+			}
+			.see td {
+				vertical-align: top;
+				padding: 0.9rem 1rem 0.9rem 0;
+			}
+			.see td:first-child {
+				color: var(--color-muted);
+				width: 38%;
+			}
+			.see td:last-child {
+				color: var(--color-ink);
+			}
+			.creds {
 				list-style: none;
 				padding: 0;
-				margin: 0;
-				display: flex;
-				flex-direction: column;
-				gap: 1em;
+				display: grid;
+				gap: 0.5rem;
 			}
-			.capability-list li {
-				padding-left: 1.4em;
-				position: relative;
+			.creds li::before {
+				content: '+ ';
+				color: var(--color-accent);
 			}
-			.capability-list li::before {
-				content: '→';
-				position: absolute;
-				left: 0;
-				color: var(--accent);
-				font-weight: 700;
-			}
-			.capability-list .outcome {
-				display: block;
-				font-size: 0.9em;
-				color: rgb(var(--gray));
-				margin-top: 0.2em;
-			}
-			.cta-box {
-				background: var(--accent);
-				color: var(--color-accent-ink);
-				padding: 1.5em 2em;
-				border-radius: 0;
-				margin-top: 2em;
-				margin-bottom: 2em;
-			}
-			.cta-box h2 {
-				color: var(--color-accent-ink);
-				margin-top: 0;
-				font-size: 1.2em;
-			}
-			.cta-box p {
-				margin-bottom: 1em;
-				opacity: 0.9;
-			}
-			.cta-box a {
+			.fun {
 				background: var(--color-paper-2);
-				color: var(--accent);
-				padding: 0.6em 1.4em;
-				border-radius: 0;
-				text-decoration: none;
-				font-weight: 700;
-				display: inline-block;
+				border: 1px solid var(--color-rule);
+				padding: 1.25rem 1.5rem;
 			}
-			.cta-box a:hover {
-				background: rgb(var(--gray-light));
+			.fun p {
+				margin: 0;
 			}
-			.links {
+			.fun p:first-child {
+				color: var(--color-muted);
+				margin-bottom: 0.4rem;
+			}
+			.actions {
 				display: flex;
-				gap: 1.2em;
 				flex-wrap: wrap;
-				margin-top: 2em;
-				padding-top: 1.5em;
-				border-top: 1px solid rgb(var(--gray-light));
-			}
-			.links a {
-				color: var(--accent);
-				text-decoration: none;
-				font-weight: 700;
-			}
-			.links a:hover {
-				text-decoration: underline;
+				gap: 1.25rem;
 			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<h1 class="page-title">About</h1>
-			<p class="tagline">I run Meta ads that answer one question: what did they earn?</p>
+			<h1>About</h1>
+			<p class="lead">
+				I’m Anthony. I work as a fractional Head of Growth for companies whose sales happen on WhatsApp, and I
+				measure the work in incremental revenue.
+			</p>
 
-			<div class="content">
-				<p class="lead">
-					Most business owners are in the same position: ad spend keeps going up, the agency
-					reports leads and clicks, and nobody can say which campaigns produced customers who
-					actually paid. I close that gap. I run Meta lead generation and track every lead
-					from the ad click, through the follow-up, to the closed sale — so budget decisions
-					are made on revenue, not on lead counts.
+			<section aria-labelledby="start-h">
+				<h2 id="start-h">A maths kid who studied design.</h2>
+				<p>
+					In high school I won a city-level science olympiad in computing. Then I studied visual communication
+					design, because I wanted to understand advertising.
 				</p>
-
-				<div class="problem-box">
-					<p>
-						<strong>The inflection point:</strong> After managing Meta campaigns across multiple
-						accounts, I kept seeing the same blind spot — budgets judged in the middle of the
-						funnel, while the revenue data sat unconnected in CRMs and chat threads. I could
-						keep advising, or build the tracking that connects ad spend to sales. I chose to
-						build. That decision became ChatAgent.so, WhyRank, and the Meta Advertising
-						Analysis Copilot.
-					</p>
-				</div>
-
-				<p class="lead">
-					Revenue comes first; the technology follows. Behind the scenes that means direct
-					Meta Marketing API and Conversions API integrations, WhatsApp follow-up that keeps
-					each lead's ad source attached, and dashboards that report spend in and revenue out.
-					Still based in Indonesia, still working with global teams, still judging every
-					campaign by what it earned.
+				<p>
+					That mix never left. I like maths and systems, and I like the creative side. So I kept ending up where
+					data, marketing, creative and technology meet.
 				</p>
+			</section>
 
-				<h2>What I build</h2>
-				<ul class="capability-list">
-					<li>
-						<strong>ChatAgent.so</strong> — WhatsApp AI commerce platform
-						<span class="outcome">Turns leads into repeat orders through automated follow-up — without adding sales staff.</span>
-					</li>
-					<li>
-						<strong>WhyRank</strong> — SEO/GEO strategist platform
-						<span class="outcome">Captures buyers who search instead of click ads, so demand keeps arriving between campaigns.</span>
-					</li>
-					<li>
-						<strong>Meta Advertising Analysis Copilot</strong> — ROAS &amp; budget tooling
-						<span class="outcome">Shows which campaigns actually make money and moves budget toward them.</span>
-					</li>
-					<li>
-						<strong>Open source marketing tools</strong>
-						<span class="outcome">Marketing report automation and campaign analytics dashboards. Free, documented, production-ready.</span>
-					</li>
+			<section aria-labelledby="pipeline-h">
+				<h2 id="pipeline-h">Selling leads taught me where they die.</h2>
+				<p>
+					I co-founded Pipeline, a B2B lead generation agency, and ran it for four years. I built its CRM and its
+					automation, and I carried the profit and loss. Before that I led marketing at a fintech startup and at
+					Afterpay Indonesia.
+				</p>
+				<p>
+					The lesson that stuck came from a deal I lost myself. A prospect wrote that two weeks had passed without
+					news from us, and that they were already negotiating with another agency. My own note that day:
+				</p>
+				<blockquote>“We failed too late response.”</blockquote>
+				<p>
+					Since then I read sales chats differently. When I audit a team’s pipeline, the leads are usually there.
+					Nobody knows which one to follow up first.
+				</p>
+			</section>
+
+			<section aria-labelledby="chatagent-h">
+				<h2 id="chatagent-h">Then I built the system.</h2>
+				<p>
+					chatagent.so started as an AI agent for WhatsApp storefronts. Sellers did not need it: their buyers live
+					on the marketplaces. The first company that paid for it was the sales team of a logistics company. So I
+					rebuilt it around sales teams: memory for every conversation, and a follow-up that does not depend on
+					anyone’s head.
+				</p>
+				<p>
+					Today I run my companies with a team of AI agents: <a href="/stack">chatagent.so, Read.ad, pSEO.bot</a> and
+					the agents that work on them. In November that meant about $3,000 of AI usage at API prices, about 135
+					hours in 24 days, and then a burnout. Now I work a 25-hour week. Agents make you faster. They do not make
+					you rest.
+				</p>
+			</section>
+
+			<section aria-labelledby="see-h">
+				<h2 id="see-h">What I see differently.</h2>
+				<table class="see">
+					<thead><tr><th scope="col">What most people say</th><th scope="col">What I see in the chats and the numbers</th></tr></thead>
+					<tbody>
+						{
+							seeDifferently.map((r) => (
+								<tr>
+									<td>{r.most}</td>
+									<td>{r.mine}</td>
+								</tr>
+							))
+						}
+					</tbody>
+				</table>
+			</section>
+
+			<section aria-labelledby="creds-h">
+				<h2 id="creds-h">Credentials.</h2>
+				<ul class="creds">
+					<li>Fractional marketing manager for a European presentation design agency</li>
+					<li>Meta technology partner for WhatsApp</li>
+					<li>Builder of chatagent.so, Read.ad and pSEO.bot</li>
+					<li>Four years co-founding a B2B lead generation agency</li>
 				</ul>
+			</section>
 
-				<h2>Why this combination works</h2>
-				<p class="lead">
-					Most ad specialists stop at the lead — what happens after the form is someone else's
-					problem. Most developers have never spent a client's money on an ad. I do both: I run
-					the campaigns and I build the tracking behind them, so when I report ROAS, the number
-					is real — it comes from closed sales, not from platform estimates.
-				</p>
-				<p class="lead">
-					Based in Indonesia, working with teams globally. Background in B2B sales, digital
-					marketing, and marketing operations. The technical stack — Python, Meta APIs,
-					dashboards — exists to serve one thing: knowing what every ad dollar earned.
-				</p>
-
-				<div class="cta-box">
-					<h2>Want to know what your Meta ads actually earn?</h2>
-					<p>
-						I work with business owners who are spending on ads but flying blind past the lead
-						form. If your reports stop at cost-per-lead — let's track your campaigns all the
-						way to revenue.
-					</p>
-					<a href={`mailto:${EMAIL}?subject=Meta%20Ads%20ROAS%20—%20Let's%20Talk`}>Start a conversation →</a>
+			<section aria-label="Fun fact">
+				<div class="fun">
+					<p>~ $ cat fun-fact.txt</p>
+					<p>A marketer who runs Ubuntu and works in the terminal every day.</p>
 				</div>
+			</section>
 
-				<div class="links">
-					<a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub →</a>
-					<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn →</a>
-					<a href="/writing">Writing →</a>
-				</div>
-			</div>
+			<section aria-label="Contact">
+				<p class="actions">
+					<a href="/what-we-do">How I work with companies</a>
+					<a href={BOOK_URL}>Book a 30 minute call</a>
+					<a href={LINKEDIN_URL}>LinkedIn</a>
+					<a href={GITHUB_URL}>GitHub</a>
+				</p>
+			</section>
 		</main>
 		<Footer />
 	</body>

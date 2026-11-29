@@ -11,7 +11,7 @@ If your Meta Ads Manager says ROAS is 5x but your accountant says the month was 
 
 The uncomfortable truth is that ROAS in Ads Manager is not a business metric. It is a platform metric. It is built to show Meta in the best possible light, which often means taking credit for sales that would have happened anyway, ignoring refunds, and counting revenue at the moment of the event instead of when the money actually arrives.
 
-Business owners know this instinctively. They look at the dashboard, see a big green number, then look at the bank account and feel something does not add up. They are right. The root cause is often that [the account is still optimized for cheap leads, not buyer behavior](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
+Business owners know this instinctively. They look at the dashboard, see a big green number, then look at the bank account and feel something does not add up. They are right. The root cause is often that [the account is still optimized for cheap leads, not buyer behavior](/blog/stop-optimizing-meta-ads-for-cheap-leads/).
 
 ## What ROAS actually measures in Ads Manager
 
@@ -85,7 +85,7 @@ Here is the minimum version.
 
 That is it. One field. Four checkpoints. Done correctly, it gives you a real ROAS number that matches your bank account far better than Ads Manager ever will.
 
-For the full build — CRM fields, confirmation checkpoints, and closing the loop at payment — read [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
+For the full build — CRM fields, confirmation checkpoints, and closing the loop at payment — read [how we track every ad dollar to a closed sale](/blog/how-we-track-every-ad-dollar-to-closed-sale/).
 
 ## What to change in Meta
 
@@ -99,7 +99,7 @@ Even with better internal tracking, Meta still matters because that is where the
 
 ## What to tell your team
 
-The next time someone reports ROAS, ask three questions. If you are in a monthly agency review, [these five questions](/writing/five-questions-meta-ads-agency-monthly/) will move the whole conversation to revenue.
+The next time someone reports ROAS, ask three questions. If you are in a monthly agency review, [these five questions](/blog/five-questions-meta-ads-agency-monthly/) will move the whole conversation to revenue.
 
 - "Is this event revenue or banked revenue?"
 - "Have we removed returns, refunds, and failed payments?"
@@ -113,4 +113,4 @@ At the end of the month, the only ROAS that matters is the one you can defend to
 
 Platform ROAS helps you optimize the algorithm. Real ROAS helps you optimize the business. Both have a role. But if you only look at one, look at the one that shows up in your bank account.
 
-If your campaigns are still being judged by lead volume rather than revenue outcomes, [this breakdown of how to stop optimizing for cheap leads](/writing/stop-optimizing-meta-ads-for-cheap-leads/) covers the campaign redesign.
+If your campaigns are still being judged by lead volume rather than revenue outcomes, [this breakdown of how to stop optimizing for cheap leads](/blog/stop-optimizing-meta-ads-for-cheap-leads/) covers the campaign redesign.

@@ -76,7 +76,7 @@ const after = [
 					<div class="lift-bar is-after"><span>after</span><span class="lift-track"><span class="lift-fill" data-bar="r2" style={`width:${(r.r2 / max) * 100}%`}></span></span></div>
 				</div>
 				<p class="lift-delta" aria-live="polite">
-					<strong data-out="delta">+{idr(delta)}</strong> a month <span class="lift-pct" data-out="pct">+{pct(r.r1, r.r2)}%</span>
+					<strong data-out="delta">+{idr(delta)}</strong> <span class="lift-unit">incremental revenue a month</span> <span class="lift-pct" data-out="pct">+{pct(r.r1, r.r2)}%</span>
 				</p>
 				<p class="lift-year">That is <span data-out="year">{idr(delta * 12)}</span> more a year, with the same ad spend.</p>
 			</div>

@@ -1,0 +1,321 @@
+---
+// @lat: [[pages#/what-we-do]]
+import { BOOK_URL, EMAIL } from '../consts';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+
+const SITE_URL = 'https://www.anthony.id';
+const TITLE = 'Fractional Head of Growth for WhatsApp sales teams, Anthony Christmantoro';
+const DESCRIPTION =
+	'Growth marketing measured in incremental revenue. A Lead Leak Audit, the setup, then a weekly review as your fractional Head of Growth, for companies whose sales happen on WhatsApp.';
+
+const schema = JSON.stringify({
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'WebPage',
+			'@id': `${SITE_URL}/what-we-do`,
+			url: `${SITE_URL}/what-we-do`,
+			name: TITLE,
+			description: DESCRIPTION,
+		},
+		{
+			'@type': 'ProfessionalService',
+			name: 'Fractional Head of Growth',
+			provider: { '@type': 'Person', name: 'Anthony Christmantoro', url: SITE_URL, jobTitle: 'Fractional Head of Growth' },
+			description: DESCRIPTION,
+			areaServed: { '@type': 'Country', name: 'Indonesia' },
+			serviceType: ['Growth marketing', 'Lead Leak Audit', 'Fractional Head of Growth'],
+		},
+	],
+});
+
+const steps = [
+	{
+		name: 'Lead Leak Audit',
+		when: 'about two weeks',
+		body: 'I trace your leads from the ad to the paid invoice and find the stage where they leak: the first reply, the follow-up, or the quote. I also set the baseline the rest of the work is measured against.',
+		get: 'One page: where the leads leak, what it costs you, and what to fix first.',
+	},
+	{
+		name: 'Set up',
+		when: 'a few weeks',
+		body: 'The ad id carried into WhatsApp, a follow-up that does not depend on anyone’s memory, and one weekly report. AI agents pull the data; your team keeps the conversations.',
+		get: 'A system your team actually uses, in your WhatsApp and your CRM.',
+	},
+	{
+		name: 'Run it with you',
+		when: 'monthly, three months minimum',
+		body: 'I stay as your fractional Head of Growth. Every week we review one number, incremental revenue, and agree the next fix. In person or on camera.',
+		get: 'One number every week, and someone who answers for it.',
+	},
+];
+
+const faqs = [
+	{
+		q: 'How is this different from an agency?',
+		a: 'An agency runs a channel and reports that channel’s output: reach, clicks, leads. I do not sell a channel. I measure on paid invoices and work with the agency you already have.',
+	},
+	{
+		q: 'How is this different from a consultant?',
+		a: 'I do not hand over a deck and leave. The audit leads to a setup, and the setup is reviewed with you every week until the number moves.',
+	},
+	{
+		q: 'What does it cost?',
+		a: 'It depends on the size of your sales team and the channels you run, so I quote after the first call. If you continue after the audit, the audit fee is credited to the first month.',
+	},
+	{
+		q: 'Do I have to use chatagent.so?',
+		a: 'No. I built chatagent.so and use it where it fits, and I will tell you when it does. Your own CRM works too.',
+	},
+	{
+		q: 'Where does AI come in?',
+		a: 'Behind the scenes. Agents pull the data, label the chats and draft the weekly report. People keep the relationship with your customers.',
+	},
+];
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={TITLE} description={DESCRIPTION} />
+		<script type="application/ld+json" set:html={schema} />
+		<style>
+			main {
+				max-width: 52rem;
+			}
+			.lead {
+				font-size: 1.15em;
+				color: var(--color-ink-2);
+				max-width: 40em;
+			}
+			.actions {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 1rem;
+				margin: 1.5rem 0 0;
+			}
+			.btn {
+				display: inline-flex;
+				align-items: center;
+				min-height: 48px;
+				padding: 0 1.25rem;
+				font-size: 0.9rem;
+				font-weight: 500;
+				text-decoration: none;
+				border: 1px solid var(--color-accent);
+				transition: background-color 120ms steps(1), color 120ms steps(1);
+			}
+			.btn--primary {
+				background: var(--color-accent);
+				color: var(--color-accent-ink);
+			}
+			.btn--primary:hover {
+				background: var(--color-ink);
+				border-color: var(--color-ink);
+				color: var(--color-accent-ink);
+			}
+			.btn--secondary {
+				color: var(--color-ink);
+				border-color: var(--color-ink-2);
+			}
+			.btn--secondary:hover {
+				background: var(--color-paper-3);
+				border-color: var(--color-accent);
+				color: var(--color-ink);
+			}
+			section {
+				margin-top: 4rem;
+				padding-top: 2.5rem;
+				border-top: 1px solid var(--color-rule);
+			}
+			.leaks,
+			.fit {
+				list-style: none;
+				padding: 0;
+				margin: 1.25rem 0 0;
+				display: grid;
+				gap: 0.75rem;
+			}
+			.leaks li::before {
+				content: '- ';
+				color: var(--color-muted);
+			}
+			.steps {
+				list-style: none;
+				counter-reset: step;
+				padding: 0;
+				margin: 1.5rem 0 0;
+				display: grid;
+				gap: 1rem;
+			}
+			.steps > li {
+				counter-increment: step;
+				background: var(--color-paper-2);
+				border: 1px solid var(--color-rule);
+				padding: 1.5rem;
+			}
+			.steps h3 {
+				margin: 0 0 0.25rem;
+			}
+			.steps h3::before {
+				content: '$ ' counter(step) ' ';
+				color: var(--color-muted);
+			}
+			.when {
+				color: var(--color-muted);
+				font-size: 0.85em;
+				margin: 0 0 0.75rem;
+			}
+			.get {
+				margin: 0.75rem 0 0;
+				color: var(--color-accent);
+			}
+			.measure {
+				list-style: none;
+				padding: 0;
+				margin: 1.25rem 0;
+				border-top: 1px solid var(--color-rule);
+			}
+			.measure li {
+				display: grid;
+				grid-template-columns: minmax(0, 11rem) minmax(0, 1fr);
+				gap: 1rem;
+				padding: 0.9rem 0;
+				border-bottom: 1px solid var(--color-rule);
+			}
+			.measure strong {
+				color: var(--color-ink);
+			}
+			.fit li::before {
+				content: '--fit  ';
+				color: var(--color-accent);
+				font-size: 0.85em;
+			}
+			.fit li.no::before {
+				content: '--not-a-fit  ';
+				color: var(--color-muted);
+			}
+			details {
+				border-bottom: 1px solid var(--color-rule);
+				padding: 0.9rem 0;
+			}
+			summary {
+				cursor: pointer;
+				color: var(--color-ink);
+			}
+			summary:focus-visible {
+				outline: 2px solid var(--color-focus);
+				outline-offset: 2px;
+			}
+			details p {
+				margin: 0.75rem 0 0;
+			}
+			.close {
+				font-size: 1.4em;
+				color: var(--color-ink);
+				max-width: 24em;
+			}
+			@media (max-width: 40rem) {
+				.measure li {
+					grid-template-columns: minmax(0, 1fr);
+					gap: 0.25rem;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Fractional Head of Growth for teams that sell on WhatsApp.</h1>
+			<p class="lead">
+				Growth marketing measured in incremental revenue: the revenue that would not exist without the work.
+			</p>
+			<p class="actions">
+				<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
+				<a class="btn btn--secondary" href="#how">How it works</a>
+			</p>
+
+			<section aria-labelledby="leak-h">
+				<h2 id="leak-h">The leads are already there.</h2>
+				<p>
+					Most companies I talk to want more leads first. Then we read their WhatsApp chats, and the problem is
+					somewhere else. The leads they already paid for leak out in three places:
+				</p>
+				<ul class="leaks">
+					<li>the first reply comes too late, and the buyer has already asked someone else</li>
+					<li>the follow-up lives in a sales person’s memory, so it stops on day three</li>
+					<li>nobody can tell which ad brought the customers who actually paid</li>
+				</ul>
+			</section>
+
+			<section id="how" aria-labelledby="how-h">
+				<h2 id="how-h">How it works.</h2>
+				<ol class="steps">
+					{
+						steps.map((s) => (
+							<li>
+								<h3>{s.name}</h3>
+								<p class="when">{s.when}</p>
+								<p>{s.body}</p>
+								<p class="get">{s.get}</p>
+							</li>
+						))
+					}
+				</ol>
+			</section>
+
+			<section id="measure" aria-labelledby="measure-h">
+				<h2 id="measure-h">How I measure incremental revenue.</h2>
+				<p>
+					Attributed revenue often counts sales that would have happened anyway. Incremental revenue counts only
+					what the work added. This is how I measure it:
+				</p>
+				<ul class="measure">
+					<li><strong>Baseline</strong><span>Four to eight weeks before we change anything: leads, first-reply time, follow-ups, deals and paid invoices.</span></li>
+					<li><strong>Recovered deals</strong><span>Deals from leads that, under the old way of working, would not have been followed up.</span></li>
+					<li><strong>Holdout</strong><span>When the volume allows, part of the leads stays on the old process, so we can compare.</span></li>
+					<li><strong>Paid invoices</strong><span>Revenue counts when the invoice is paid, not when an ad platform reports a conversion.</span></li>
+				</ul>
+				<p>
+					If your volume is too small for a clean comparison, I will tell you, and label the estimate as an estimate.
+					Leads, CTR and cost per lead still matter to me. They are just not what I report as the result.
+				</p>
+			</section>
+
+			<section aria-labelledby="fit-h">
+				<h2 id="fit-h">Who this is for.</h2>
+				<ul class="fit">
+					<li>Your sales happen on WhatsApp, with three or more sales people.</li>
+					<li>You spend real money on ads, and nobody senior owns the number.</li>
+					<li>Deals take weeks and need a personal touch: logistics, B2B, distribution, services.</li>
+					<li class="no">Your customers buy in five minutes.</li>
+					<li class="no">You want someone to run ads and send a monthly report.</li>
+					<li class="no">You cannot share which deals closed and which invoices were paid.</li>
+				</ul>
+			</section>
+
+			<section aria-labelledby="faq-h">
+				<h2 id="faq-h">Questions owners ask.</h2>
+				{
+					faqs.map((f) => (
+						<details>
+							<summary>{f.q}</summary>
+							<p>{f.a}</p>
+						</details>
+					))
+				}
+			</section>
+
+			<section aria-label="Book a call">
+				<p class="close">Bring your ad account and your WhatsApp inbox. We start with the leak.</p>
+				<p class="actions">
+					<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
+					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Email me</a>
+				</p>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>

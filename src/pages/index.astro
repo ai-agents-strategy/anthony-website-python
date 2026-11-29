@@ -20,18 +20,17 @@ const personSchema = {
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'Marketing Engineer',
+	jobTitle: 'Fractional Head of Growth',
 	description:
-		'I build the sales system between your ads and your bank account, and AI agents keep it running.',
-	knowsAbout: ['Marketing engineering', 'Linux (Ubuntu)', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
+		'Growth marketing measured in incremental revenue, for companies whose sales happen on WhatsApp.',
+	knowsAbout: ['Growth marketing', 'Incremental revenue', 'Marketing engineering', 'Linux (Ubuntu)', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
 	sameAs: [GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL],
 };
 
-const builds = [
-	{ cmd: 'chatagent.so', href: 'https://www.chatagent.so', line: 'CRM with memory for WhatsApp sales teams. Each rep gets an AI assistant that remembers the follow-up.' },
-	{ cmd: 'read.ad', href: 'https://read.ad', line: 'Joins ad spend with closed deals, so you see which ads bring customers who pay.' },
-	{ cmd: 'pseo.bot', href: 'https://www.pseo.bot', line: 'Agents that research, write and fix a site for organic search. People approve.' },
-	{ cmd: 'agents --list', href: '/stack', line: 'The agents I run my companies with: research, briefs, site fixes.' },
+const steps = [
+	{ cmd: 'audit', title: 'Lead Leak Audit', line: 'I trace your leads from the ad to the paid invoice and find where they leak.' },
+	{ cmd: 'setup', title: 'Set up', line: 'Tracking, a follow-up that does not depend on memory, and one weekly report.' },
+	{ cmd: 'run --weekly', title: 'Run it with you', line: 'Your fractional Head of Growth. One number every week: incremental revenue.' },
 ];
 ---
 
@@ -39,8 +38,8 @@ const builds = [
 <html lang="en">
 	<head>
 		<HeadMeta
-			title="Anthony Christmantoro, Marketing Engineer: the sales system between your ads and your bank account"
-			description="Your leads aren’t the problem. What happens after they message you is. I build the sales system between your ads and your bank account, and AI agents keep it running."
+			title="Anthony Christmantoro, Fractional Head of Growth for WhatsApp sales teams"
+			description="Your leads aren’t the problem. Growth marketing measured in incremental revenue: I find where leads leak between the ad and the paid invoice, fix it, and review one number with you every week."
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -56,10 +55,10 @@ const builds = [
 				<div class="container">
 					<div class="hero-text">
 						<h1>Your leads aren’t the problem.</h1>
-						<p class="lead">I build the sales system between your ads and your bank account.</p>
+						<p class="lead">Growth marketing measured in incremental revenue, not leads.</p>
 						<p class="actions">
 							<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
-							<a class="btn btn--secondary" href="/stack">See the stack</a>
+							<a class="btn btn--secondary" href="/what-we-do">How it works</a>
 						</p>
 					</div>
 					<figure class="session well" aria-label="The system, run as commands">
@@ -106,7 +105,7 @@ const builds = [
 				<div class="container">
 					<div class="head" data-reveal>
 						<h2 id="proof-h">From the first ad to the paid invoice.</h2>
-						<p>Marketing engineer and Meta technology partner. Most reports stop at the click. Mine follow the lead to the bank.</p>
+						<p>Most reports stop at the click. I follow the lead to the bank, because that is where incremental revenue shows up.</p>
 					</div>
 					<ol class="funnel">
 						<li>
@@ -148,17 +147,18 @@ const builds = [
 			<section class="section section--l" aria-labelledby="build-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="build-h">What I build.</h2>
+						<h2 id="build-h">How it works.</h2>
+						<p>Fractional Head of Growth: part-time, in your weekly review, answering for the number.</p>
 					</div>
-					<ul class="rows" data-reveal data-stagger>
-						{builds.map((b) => (
+					<ol class="rows" data-reveal data-stagger>
+						{steps.map((st) => (
 							<li>
-								<span class="cmd"><span class="prompt">$ </span><a href={b.href}>{b.cmd}</a></span>
-								<p>{b.line}</p>
+								<span class="cmd"><span class="prompt">$ </span>{st.cmd}</span>
+								<p><strong>{st.title}.</strong> {st.line}</p>
 							</li>
 						))}
-					</ul>
-					<p class="more"><a href="/stack">Everything I have built and run</a></p>
+					</ol>
+					<p class="more"><a href="/what-we-do">How I measure incremental revenue</a></p>
 				</div>
 			</section>
 
@@ -191,7 +191,7 @@ const builds = [
 						<div class="container">
 							<div class="head">
 								<h2 id="writing-h">Writing.</h2>
-								<p><a href="/writing">All posts</a></p>
+								<p><a href="/blog">All posts</a></p>
 							</div>
 							<ul class="posts">
 								{posts.map((post) => (
@@ -199,7 +199,7 @@ const builds = [
 										<time datetime={post.data.publishedAt.toISOString()}>
 											<FormattedDate date={post.data.publishedAt} />
 										</time>
-										<a href={`/writing/${post.id}/`}>{post.data.title}</a>
+										<a href={`/blog/${post.id}/`}>{post.data.title}</a>
 									</li>
 								))}
 							</ul>

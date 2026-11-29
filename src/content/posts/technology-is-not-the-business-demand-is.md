@@ -48,7 +48,7 @@ If the problem is not real, no amount of technology will create demand. If the c
 
 I used to overcomplicate this. I would think about market sizing, competitive moats, and platform effects before I had verified the first question. Those things matter later. In the beginning, the only thing that matters is whether a specific person, in a specific situation, will pay you to make their problem go away.
 
-For more on how I measure whether demand actually converts, see [my growth audit of 2.000 leads and a revenue gap](/writing/lima-tahun-founder-2000-leads-conversion/). It took me five years and a painful dataset to understand that demand without velocity is just noise.
+For more on how I measure whether demand actually converts, see [my growth audit of 2.000 leads and a revenue gap](/blog/lima-tahun-founder-2000-leads-conversion/). It took me five years and a painful dataset to understand that demand without velocity is just noise.
 
 ## The undervalued opportunities are the boring ones
 
@@ -64,13 +64,13 @@ Not as a product. As a delivery mechanism. A well-built system can answer WhatsA
 
 The business is still cleaning, hospitality, or commerce. Technology just makes it faster, cheaper, and more reliable.
 
-This is exactly how I think about [ChatAgent.so](https://www.chatagent.so). It is not an AI product for the sake of AI. It is an AI agent for WhatsApp storefronts. The business problem it solves is demand that already exists: sellers are drowning in chat messages and losing orders because they cannot reply fast enough. The agent helps them close sales and bring customers back. The [growth framework behind it](/writing/saas-growth-framework-chatagent/) is built around revenue per order, not conversation count.
+This is exactly how I think about [ChatAgent.so](https://www.chatagent.so). It is not an AI product for the sake of AI. It is an AI agent for WhatsApp storefronts. The business problem it solves is demand that already exists: sellers are drowning in chat messages and losing orders because they cannot reply fast enough. The agent helps them close sales and bring customers back. The [growth framework behind it](/blog/saas-growth-framework-chatagent/) is built around revenue per order, not conversation count.
 
 ## Three layers, not one magic bullet
 
 I now think of a healthy business as three layers stacked together.
 
-**Digital marketing finds demand.** It tells the right people that a solution exists, in the moment they care about the problem. But marketing cannot create demand out of nothing. It can only accelerate what is already there. For the businesses I work with, [that means Meta ads measured by revenue per campaign, not cost per lead](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
+**Digital marketing finds demand.** It tells the right people that a solution exists, in the moment they care about the problem. But marketing cannot create demand out of nothing. It can only accelerate what is already there. For the businesses I work with, [that means Meta ads measured by revenue per campaign, not cost per lead](/blog/stop-optimizing-meta-ads-for-cheap-leads/).
 
 **Technology fulfills demand.** It handles the repetitive parts of delivery so the human side of the business can focus on judgment, relationships, and quality. Technology does not replace operations. It makes operations scalable.
 
@@ -120,7 +120,7 @@ If the answer is yes, you might be building a real business. The technology just
 
 If the answer is no, you might be building for the technology, not the customer. That is a hobby, not a company.
 
-This test has saved me months of wasted work. I use it for every project now, including the systems I write about on this site — from [SEO automation that fixes discovery](/writing/seo-automation-visual-sitemap/) to [marketing reports that replace manual copy-paste](/writing/automating-marketing-reports-with-python/). In each case, the technology only matters because the demand was already there.
+This test has saved me months of wasted work. I use it for every project now, including the systems I write about on this site — from [SEO automation that fixes discovery](/blog/seo-automation-visual-sitemap/) to [marketing reports that replace manual copy-paste](/blog/automating-marketing-reports-with-python/). In each case, the technology only matters because the demand was already there.
 
 ## What I am doing next
 

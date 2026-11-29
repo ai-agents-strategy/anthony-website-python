@@ -59,7 +59,7 @@ def build_weekly_revenue_report(ads_data, crm_data, start_date, end_date):
     return report.sort_values('revenue', ascending=False)
 ```
 
-The output is one table. Every campaign sorted by revenue. Spend in. Revenue out. Real ROAS next to each one — not [the platform estimate, but banked cash](/writing/real-reason-meta-ads-roas-looks-wrong/).
+The output is one table. Every campaign sorted by revenue. Spend in. Revenue out. Real ROAS next to each one — not [the platform estimate, but banked cash](/blog/real-reason-meta-ads-roas-looks-wrong/).
 
 ## What changes when reporting takes 5 minutes
 
@@ -69,7 +69,7 @@ The campaigns that looked good on Friday's agency report often look different on
 
 Speed also changes who asks the questions. When the report takes three hours, only one person ever builds it. When it runs in four minutes, the owner can run it themselves before the agency call. That changes the conversation.
 
-If you want a list of the right questions to bring into that conversation, [five questions to ask your Meta ads agency every month](/writing/five-questions-meta-ads-agency-monthly/) gives you the framework.
+If you want a list of the right questions to bring into that conversation, [five questions to ask your Meta ads agency every month](/blog/five-questions-meta-ads-agency-monthly/) gives you the framework.
 
 ## What to build first
 

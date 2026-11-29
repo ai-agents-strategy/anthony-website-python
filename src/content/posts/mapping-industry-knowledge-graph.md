@@ -168,7 +168,7 @@ If you want to try this, pick one industry you are targeting this quarter. Set a
 
 You will be surprised how many "strategic" questions disappear once the map is visible. You will also be surprised how many hidden opportunities appear.
 
-Most founders do not need more information. They need a clearer map. Their marketing teams need the same thing. In SEO, this same approach powers [how we built WHYRANK to understand topical authority and why keywords rank](/writing/whyrank-keyword-rank-topical-authority/) — the knowledge graph is the planning layer that prevents content from drifting away from what you actually sell.
+Most founders do not need more information. They need a clearer map. Their marketing teams need the same thing. In SEO, this same approach powers [how we built WHYRANK to understand topical authority and why keywords rank](/blog/whyrank-keyword-rank-topical-authority/) — the knowledge graph is the planning layer that prevents content from drifting away from what you actually sell.
 
 ---
 

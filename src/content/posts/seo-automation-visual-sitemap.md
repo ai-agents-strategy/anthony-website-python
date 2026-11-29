@@ -181,4 +181,4 @@ Remove them.
 
 Then look at your three most important pages. Are they in the sitemap? Are other pages linking to them? If not, that is your real work.
 
-Sitemaps are not sexy. But they are the floor. And if the floor is uneven, everything you build on it wobbles. For the strategy layer above the sitemap — [why topical authority and knowledge graph coverage drive rankings](/writing/whyrank-keyword-rank-topical-authority/) — that's where organic traffic compounds. And for the site performance decisions that made this work possible, see [why we moved ChatAgent from Next.js to Astro](/writing/why-we-moved-chatagent-from-nextjs-to-astro/).
+Sitemaps are not sexy. But they are the floor. And if the floor is uneven, everything you build on it wobbles. For the strategy layer above the sitemap — [why topical authority and knowledge graph coverage drive rankings](/blog/whyrank-keyword-rank-topical-authority/) — that's where organic traffic compounds. And for the site performance decisions that made this work possible, see [why we moved ChatAgent from Next.js to Astro](/blog/why-we-moved-chatagent-from-nextjs-to-astro/).

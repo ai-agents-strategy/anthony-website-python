@@ -53,7 +53,7 @@ That is where the knowledge graph comes in.
 
 A knowledge graph, in plain language, is a structured map of how concepts connect. In our SEO workflow we use it to see which topics, entities, and sub-questions cluster around the queries we want to own. Then we compare that map against the articles we have already published.
 
-I wrote earlier about how we [map industry knowledge graphs for ChatAgent](/writing/mapping-industry-knowledge-graph/) — the same approach applies here. The graph is not decoration. It is the planning layer that keeps our content from drifting away from what we actually sell.
+I wrote earlier about how we [map industry knowledge graphs for ChatAgent](/blog/mapping-industry-knowledge-graph/) — the same approach applies here. The graph is not decoration. It is the planning layer that keeps our content from drifting away from what we actually sell.
 
 The gaps become our editorial calendar.
 
@@ -132,4 +132,4 @@ Then check how many of those ten questions have dedicated articles on your site.
 
 If the answer is fewer than six, you do not have an SEO problem. You have a **coverage problem**. And coverage is something you can fix deliberately, one article at a time.
 
-That is what WHYRANK is teaching us every day. Rank #1 is not luck. It is the visible tip of an invisible structure called topical authority. For the technical infrastructure that makes all of this crawlable and indexable, see [how we automated our visual sitemap](/writing/seo-automation-visual-sitemap/) — and for the site performance decisions that made our content rankable in the first place, see [why we moved ChatAgent from Next.js to Astro](/writing/why-we-moved-chatagent-from-nextjs-to-astro/).
+That is what WHYRANK is teaching us every day. Rank #1 is not luck. It is the visible tip of an invisible structure called topical authority. For the technical infrastructure that makes all of this crawlable and indexable, see [how we automated our visual sitemap](/blog/seo-automation-visual-sitemap/) — and for the site performance decisions that made our content rankable in the first place, see [why we moved ChatAgent from Next.js to Astro](/blog/why-we-moved-chatagent-from-nextjs-to-astro/).

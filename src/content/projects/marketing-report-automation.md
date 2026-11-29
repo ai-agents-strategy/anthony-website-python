@@ -73,4 +73,4 @@ Edit `config.yaml` to set:
 
 ## Related
 
-Read the full write-up: [Automating Marketing Reports with Python](/writing/automating-marketing-reports-with-python).
+Read the full write-up: [Automating Marketing Reports with Python](/blog/automating-marketing-reports-with-python).

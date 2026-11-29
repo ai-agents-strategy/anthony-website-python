@@ -30,7 +30,7 @@ Other pages use full inline `<!doctype html>` with `<BaseHead>`, `<Header>`, `<F
 Shared UI components used across pages.
 
 - `BaseHead.astro` — meta tags, OG, canonical, font preload, RSS link
-- `Header.astro` — one shared nav for every page: stack, consulting, ai & team and a Book a call button; secondary links live in `Footer.astro`. See [[pages#Shared header and footer]].
+- `Header.astro` — one shared nav for every page: stack, what we do, ai & team and a Book a call button; secondary links live in `Footer.astro`. See [[pages#Shared header and footer]].
 - `Footer.astro` — copyright, GitHub + LinkedIn + email icon links
 - `FormattedDate.astro` — formats Date to human-readable string
 - `HeadMeta.astro` — meta tags without the site stylesheet, used by the homepage

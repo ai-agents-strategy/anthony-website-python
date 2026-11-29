@@ -7,7 +7,7 @@ featured: false
 draft: true
 ---
 
-Most agency reports are designed to keep you calm. They show green arrows, low cost per lead, and impressions in the thousands. What they rarely show is whether the business actually made money. The ROAS they do report is [a platform estimate, not a bank deposit](/writing/real-reason-meta-ads-roas-looks-wrong/).
+Most agency reports are designed to keep you calm. They show green arrows, low cost per lead, and impressions in the thousands. What they rarely show is whether the business actually made money. The ROAS they do report is [a platform estimate, not a bank deposit](/blog/real-reason-meta-ads-roas-looks-wrong/).
 
 If you are paying a Meta ads agency, the monthly review is your most important meeting. But it only works if you ask the right questions. Here are five questions that move the conversation from vanity metrics to business outcomes.
 
@@ -23,7 +23,7 @@ A bad answer sounds like this: "Campaign X had a 4.2% CTR and Campaign Y generat
 
 The first answer connects spend to revenue. The second answer connects spend to activity. Activity is cheap. Revenue is what pays the bills.
 
-If your agency cannot answer this question, they are optimizing for the platform, not for your business. That is a signal to [rebuild the account around revenue, not lead volume](/writing/stop-optimizing-meta-ads-for-cheap-leads/).
+If your agency cannot answer this question, they are optimizing for the platform, not for your business. That is a signal to [rebuild the account around revenue, not lead volume](/blog/stop-optimizing-meta-ads-for-cheap-leads/).
 
 ## 2. What percentage of leads became qualified, quoted, and sold?
 
@@ -31,7 +31,7 @@ A lead is not an outcome. It is a starting point.
 
 You need to see the funnel. Out of every hundred leads the agency generated, how many were worth following up with? How many received a quote or proposal? How many became paying customers?
 
-This number is more important than cost per lead — and the [CPQL and CAC framework](/writing/ctr-cpl-cpql-cac-the-metrics-that-matter/) is what makes the difference visible. A campaign that generates fifty cheap leads with a 2% close rate is worse than a campaign that generates ten expensive leads with a 40% close rate.
+This number is more important than cost per lead — and the [CPQL and CAC framework](/blog/ctr-cpl-cpql-cac-the-metrics-that-matter/) is what makes the difference visible. A campaign that generates fifty cheap leads with a 2% close rate is worse than a campaign that generates ten expensive leads with a 40% close rate.
 
 Ask for a simple table:
 
@@ -78,9 +78,9 @@ Ask your agency: "When a lead comes in, where does it go? Who follows up? How fa
 
 If the answer is silence, your campaign is a one-way street. Leads come in, but learning stops at the handoff.
 
-The best agencies demand feedback. They want to know which leads closed so they can train the algorithm to find more people like that. They want to know which leads were junk so they can exclude them from targeting. They want to know the average deal size so they can optimize for value, not volume. The system that enables this feedback loop is [a simple source-tracking process that follows each lead from click to closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
+The best agencies demand feedback. They want to know which leads closed so they can train the algorithm to find more people like that. They want to know which leads were junk so they can exclude them from targeting. They want to know the average deal size so they can optimize for value, not volume. The system that enables this feedback loop is [a simple source-tracking process that follows each lead from click to closed sale](/blog/how-we-track-every-ad-dollar-to-closed-sale/).
 
-If your agency is not asking you for sales data, they are not optimizing for revenue. The mechanics of how to build that feedback loop — from first WhatsApp message to closed invoice — are covered in [how we track every ad dollar to a closed sale](/writing/how-we-track-every-ad-dollar-to-closed-sale/).
+If your agency is not asking you for sales data, they are not optimizing for revenue. The mechanics of how to build that feedback loop — from first WhatsApp message to closed invoice — are covered in [how we track every ad dollar to a closed sale](/blog/how-we-track-every-ad-dollar-to-closed-sale/).
 
 ## What to do with the answers
 
@@ -104,4 +104,4 @@ Turn it around. Ask these five questions every month. The agencies that can answ
 
 Either way, your numbers get honest.
 
-If the ROAS your agency reports consistently looks better than your bank account, [this article on why Meta ads ROAS looks wrong](/writing/real-reason-meta-ads-roas-looks-wrong/) explains the gap — and how to measure it correctly.
+If the ROAS your agency reports consistently looks better than your bank account, [this article on why Meta ads ROAS looks wrong](/blog/real-reason-meta-ads-roas-looks-wrong/) explains the gap — and how to measure it correctly.
