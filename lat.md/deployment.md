@@ -14,7 +14,7 @@ The build needs Node ≥ 22.23.4 (Astro 7). On the server: `PATH=/opt/node-22.23
 
 Fixed pages (resume, learn, case-studies, …) are prerendered at build time, so changing them needs a deploy. Pages that read EmDash set `prerender = false` and render on the Worker, so a post published in the admin is live at once, with no deploy:
 
-- `/` (latest posts), `/blog/`, `/blog/<slug>/`, `/projects/<slug>/`, `/stack/` (open-source list), `/rss.xml`, `/sitemap-blog.xml`.
+- `/` (latest posts), `/blog/`, `/blog/<slug>/`, `/id/blog/`, `/id/blog/<slug>/`, `/404` (server pages rewrite to it, and Astro cannot rewrite to a prerendered page), `/projects/<slug>/`, `/stack/` (open-source list), `/rss.xml`, `/sitemap-blog.xml`.
 - The commercial pages `/what-we-do/`, `/ai-agents-with-your-team/`, `/about/`, `/contact/`, `/youtube/` (meta, H1, intro and button from the EmDash `pages` collection).
 
 ## EmDash

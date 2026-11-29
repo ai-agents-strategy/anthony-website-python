@@ -52,6 +52,9 @@ export default defineConfig({
 	// Astro 7 changed the default to 'jsx', which drops spaces between inline elements.
 	// Keep the Astro 6 behaviour so the HTML stays the same as before the move.
 	compressHTML: true,
+	// English at the root, Indonesian posts under /id/blog/ (our own routes, so routing is manual).
+	// EmDash reads the locales from here for per-language entries.
+	i18n: { locales: ['en', 'id'], defaultLocale: 'en', routing: 'manual' },
 	redirects: {
 		// /sitemap.xml is EmDash's own sitemap route now; the full index is /sitemap-index.xml.
 		// /products was merged into /stack on 2026-11-28
@@ -73,7 +76,7 @@ export default defineConfig({
 		sitemap({
 			// Prerendered pages are found by the integration. The server-rendered ones (EmDash copy)
 			// are listed here; posts and projects come from EmDash in /sitemap-blog.xml (src/pages).
-			customPages: ['/', '/blog/', '/stack/', '/what-we-do/', '/ai-agents-with-your-team/', '/about/', '/contact/', '/youtube/'].map((p) => `${site}${p}`),
+			customPages: ['/', '/blog/', '/id/blog/', '/stack/', '/what-we-do/', '/ai-agents-with-your-team/', '/about/', '/contact/', '/youtube/'].map((p) => `${site}${p}`),
 			customSitemaps: [`${site}/sitemap-blog.xml`],
 			filter: (page) => {
 				if (page.includes('/case-studies')) return false;

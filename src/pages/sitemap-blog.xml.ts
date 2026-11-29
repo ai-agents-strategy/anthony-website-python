@@ -10,10 +10,10 @@ const xml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 export const GET: APIRoute = async ({ site }) => {
 	const base = site ?? new URL('https://www.anthony.id');
-	const posts = await getListedPosts();
+	const posts = [...(await getListedPosts('en')), ...(await getListedPosts('id'))];
 	const projects = await getProjects();
 	const urls = [
-		...posts.map((p) => ({ loc: new URL(`/blog/${p.id}/`, base).href, lastmod: (p.data.updatedAt ?? p.data.publishedAt).toISOString() })),
+		...posts.map((p) => ({ loc: new URL(`${p.locale === 'id' ? '/id' : ''}/blog/${p.id}/`, base).href, lastmod: (p.data.updatedAt ?? p.data.publishedAt).toISOString() })),
 		...projects.map((p) => ({ loc: new URL(`/projects/${p.id}/`, base).href })),
 	];
 	const body =

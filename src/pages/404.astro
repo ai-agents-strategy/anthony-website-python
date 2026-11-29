@@ -1,4 +1,7 @@
 ---
+// Rendered on the Worker: server pages (posts, projects) rewrite to /404 when a slug has no
+// entry, and Astro can only rewrite to a page that is not prerendered.
+export const prerender = false;
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';

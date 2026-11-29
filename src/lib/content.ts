@@ -3,8 +3,11 @@
 // The body is Portable Text; pages render it with emdash/ui's <PortableText>.
 import { getEmDashCollection, getEmDashEntry, getTermsForEntries } from 'emdash';
 
+export type Locale = 'en' | 'id';
+
 export interface Post {
 	id: string;
+	locale: Locale;
 	data: {
 		title: string;
 		description: string;
@@ -41,12 +44,14 @@ type Entry = { id: string; data: unknown };
 
 /** The entry's database id (terms are stored by it); `entry.id` is the slug. */
 const dbId = (e: Entry) => String((e.data as Raw).id ?? e.id);
+/** The URL slug. `entry.id` carries the locale for non-default languages (`id/<slug>`). */
+const slugOf = (e: Entry) => String((e.data as Raw).slug ?? e.id.replace(/^[a-z]{2}\//, ''));
 
-async function published(collection: string): Promise<Entry[]> {
+async function published(collection: string, locale?: Locale): Promise<Entry[]> {
 	const entries: Entry[] = [];
 	let cursor: string | undefined;
 	do {
-		const page = await getEmDashCollection(collection, { status: 'published', limit: 100, cursor } as any);
+		const page = await getEmDashCollection(collection, { status: 'published', limit: 100, cursor, ...(locale && { locale }) } as any);
 		// A failed query must not look like an empty list.
 		if (page.error) throw page.error;
 		entries.push(...page.entries);
@@ -60,7 +65,8 @@ const date = (v: unknown) => (v ? new Date(String(v)) : undefined);
 function toPost(e: Entry, tags: string[]): Post {
 	const d = e.data as Raw;
 	return {
-		id: e.id,
+		id: slugOf(e),
+		locale: d.locale === 'id' ? 'id' : 'en',
 		data: {
 			title: d.title ?? '',
 			description: d.description ?? '',
@@ -77,7 +83,7 @@ function toPost(e: Entry, tags: string[]): Post {
 function toProject(e: Entry): Project {
 	const d = e.data as Raw;
 	return {
-		id: e.id,
+		id: slugOf(e),
 		data: {
 			title: d.title ?? '',
 			description: d.description ?? '',
@@ -101,30 +107,33 @@ function toProject(e: Entry): Project {
 async function tagsFor(entries: Entry[]) {
 	if (entries.length === 0) return new Map<string, string[]>();
 	const terms = await getTermsForEntries('posts', entries.map(dbId), 'tag');
-	return new Map(entries.map((e) => [e.id, (terms.get(dbId(e)) ?? []).map((t: Raw) => String(t.label ?? t.slug))]));
+	return new Map(entries.map((e) => [slugOf(e), (terms.get(dbId(e)) ?? []).map((t: Raw) => String(t.label ?? t.slug))]));
 }
 
-/** Every published post, newest first, including hidden ones (filter on `data.draft`). */
-export async function getPosts(): Promise<Post[]> {
-	const entries = await published('posts');
+/** Every published post of one language (English by default), newest first, including hidden
+ * ones (filter on `data.draft`). English posts live under /blog/, Indonesian ones under /id/blog/. */
+export async function getPosts(locale: Locale = 'en'): Promise<Post[]> {
+	const entries = await published('posts', locale);
 	const tags = await tagsFor(entries);
 	return entries
-		.map((e) => toPost(e, tags.get(e.id) ?? []))
+		.map((e) => toPost(e, tags.get(slugOf(e)) ?? []))
 		.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 }
 
 /** Published posts that show in lists, RSS and the sitemap. */
-export async function getListedPosts(): Promise<Post[]> {
-	return (await getPosts()).filter((p) => !p.data.draft);
+export async function getListedPosts(locale: Locale = 'en'): Promise<Post[]> {
+	return (await getPosts(locale)).filter((p) => !p.data.draft);
 }
 
 /** One post by slug (a preview link also shows a draft), or undefined. */
-export async function getPost(slug: string): Promise<Post | undefined> {
-	const { entry, error } = await getEmDashEntry('posts', slug);
+export async function getPost(slug: string, locale: Locale = 'en'): Promise<Post | undefined> {
+	const { entry, error } = await getEmDashEntry('posts', slug, { locale });
 	if (error) throw error;
 	if (!entry) return undefined;
+	// A slug can exist in one language only; never show an English post under /id/ or back.
+	if (((entry.data as Raw).locale ?? 'en') !== locale) return undefined;
 	const tags = await tagsFor([entry]);
-	return toPost(entry, tags.get(entry.id) ?? []);
+	return toPost(entry, tags.get(slugOf(entry)) ?? []);
 }
 
 /** Every published project, featured first, then by slug (the order the markdown files had). */

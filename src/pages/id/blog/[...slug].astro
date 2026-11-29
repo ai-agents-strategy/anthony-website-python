@@ -1,0 +1,25 @@
+---
+import { PortableText } from 'emdash/ui';
+import BlogPost from '../../../layouts/BlogPost.astro';
+import { getPost } from '../../../lib/content';
+
+// Indonesian posts (EmDash locale `id`), rendered on the Worker. Same rules as /blog/<slug>:
+// hidden posts render as noindex and stay out of every list and the sitemap.
+export const prerender = false;
+
+const slug = (Astro.params.slug ?? '').replace(/\/$/, '');
+const post = slug ? await getPost(slug, 'id') : undefined;
+if (!post) return Astro.rewrite('/404');
+---
+
+<BlogPost
+	lang="id"
+	title={post.data.title}
+	description={post.data.description}
+	publishedAt={post.data.publishedAt}
+	updatedAt={post.data.updatedAt}
+	tags={post.data.tags}
+	noindex={post.data.draft}
+>
+	<PortableText value={post.body} />
+</BlogPost>

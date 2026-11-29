@@ -12,14 +12,18 @@ interface Props {
 	updatedAt?: Date;
 	tags?: string[];
 	noindex?: boolean;
+	/** Indonesian posts live under /id/blog/ and get Indonesian chrome. */
+	lang?: 'en' | 'id';
 }
 
-const { title, description, publishedAt, updatedAt, tags = [], noindex = false } = Astro.props;
+const { title, description, publishedAt, updatedAt, tags = [], noindex = false, lang = 'en' } = Astro.props;
+const id = lang === 'id';
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
 const blogPostingSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'BlogPosting',
+	inLanguage: lang,
 	headline: title,
 	description,
 	datePublished: publishedAt.toISOString(),
@@ -29,7 +33,7 @@ const blogPostingSchema = {
 };
 ---
 
-<html lang="en">
+<html lang={lang}>
 	<head>
 		<BaseHead
 			title={`${title} — Anthony`}
@@ -126,10 +130,10 @@ const blogPostingSchema = {
 				<div class="prose">
 					<div class="title">
 						<div class="meta">
-							<FormattedDate date={publishedAt} />
+							<FormattedDate date={publishedAt} lang={lang} />
 							{updatedAt && (
 								<span class="last-updated">
-									Updated <FormattedDate date={updatedAt} />
+									{id ? 'Diperbarui' : 'Updated'} <FormattedDate date={updatedAt} lang={lang} />
 								</span>
 							)}
 						</div>
@@ -145,15 +149,27 @@ const blogPostingSchema = {
 					</div>
 					<slot />
 
-					<div class="article-cta">
-						<h2>Flying blind past the lead form?</h2>
-						<p>
-							I work with business owners who are spending on Meta ads but can't connect the
-							spend to closed sales. I track every lead from the ad click to the closed deal —
-							so budget decisions are made on revenue, not lead counts.
-						</p>
-						<a href="/contact">Start a conversation →</a>
-					</div>
+					{id ? (
+						<div class="article-cta">
+							<h2>Lead banyak, tapi omzet tidak ikut naik?</h2>
+							<p>
+								Saya bekerja sebagai fractional Head of Growth untuk bisnis yang jualan lewat WhatsApp. Saya
+								telusuri setiap lead dari iklan sampai invoice terbayar, lalu kita ukur satu angka tiap minggu:
+								incremental revenue.
+							</p>
+							<a href="/contact">Hubungi saya →</a>
+						</div>
+					) : (
+						<div class="article-cta">
+							<h2>Flying blind past the lead form?</h2>
+							<p>
+								I work with business owners who are spending on Meta ads but can't connect the
+								spend to closed sales. I track every lead from the ad click to the closed deal —
+								so budget decisions are made on revenue, not lead counts.
+							</p>
+							<a href="/contact">Start a conversation →</a>
+						</div>
+					)}
 				</div>
 			</article>
 		</main>
