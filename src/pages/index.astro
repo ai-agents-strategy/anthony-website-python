@@ -62,20 +62,22 @@ const steps = [
 							<a class="btn btn--secondary" href="/what-we-do">How it works</a>
 						</p>
 					</div>
-					<figure class="session well" aria-label="The system, run as commands">
-						<figcaption class="session-head"><span>anthony@ubuntu:~/sales-team</span></figcaption>
-<pre><span class="ln cmd"><span class="prompt">~ $</span> whatsapp inbox <span class="arg">--read</span></span>
-<span class="ln"><span class="out">  every chat parsed, intent and buying signals labelled</span></span>
+					<figure class="session well" aria-label="Example: a monthly growth report in incremental revenue">
+						<figcaption class="session-head"><span>anthony@ubuntu:~/your-company</span><span>example numbers</span></figcaption>
+<pre><span class="ln cmd"><span class="prompt">~ $</span> growth report <span class="arg">--month nov</span></span>
+<span class="ln"><span class="out">  paid invoices   oct   IDR 412M</span></span>
+<span class="ln"><span class="out">                  nov   IDR 468M</span></span>
+<span class="ln"><span class="out">  baseline        nov   IDR 431M</span></span>
+<span class="ln"><span class="ok">  incremental revenue   +IDR 37M</span></span>
 
-<span class="ln cmd"><span class="prompt">~ $</span> crm followups <span class="arg">--overdue --by-rep</span></span>
-<span class="ln"><span class="out">  each rep starts the day knowing who to contact</span></span>
+<span class="ln cmd"><span class="prompt">~ $</span> growth explain <span class="arg">--incremental</span></span>
+<span class="ln"><span class="out">  + 23 deals from chats nobody answered</span></span>
+<span class="ln"><span class="out">  + first reply: 4 hours to 12 minutes</span></span>
+<span class="ln"><span class="out">  = ad spend: unchanged</span></span>
 
-<span class="ln cmd"><span class="prompt">~ $</span> ads attribute <span class="arg">--to closed-won</span></span>
-<span class="ln"><span class="out">  every deal traced back to the ad that started it</span></span>
-
-<span class="ln cmd"><span class="prompt">~ $</span> agents run <span class="arg">--behind-the-scenes</span></span>
-<span class="ln"><span class="out">  research, reports, follow-up drafts</span></span>
-<span class="ln"><span class="ok">  people keep the relationship</span></span>
+<span class="ln cmd"><span class="prompt">~ $</span> growth next <span class="arg">--week 49</span></span>
+<span class="ln"><span class="out">  fix: follow-up stops on day 3</span></span>
+<span class="ln"><span class="ok">  review with the owner, monday 09:00</span></span>
 <span class="ln cmd"><span class="prompt">~ $</span> <span class="caret" aria-hidden="true"></span></span></pre>
 					</figure>
 				</div>
@@ -178,7 +180,7 @@ const steps = [
 						<thead class="visually-hidden"><tr><th scope="col">flag</th><th scope="col">your team</th></tr></thead>
 						<tbody>
 							<tr><td>--fit</td><td>Sales happen on WhatsApp, and leads go cold before the reply.</td></tr>
-							<tr><td>--fit</td><td>Real ad spend, nobody senior owning it.</td></tr>
+							<tr><td>--fit</td><td>Owner-led or family business that judges marketing by the bank.</td></tr>
 							<tr><td>--fit</td><td>Long sales cycles, personal touch.</td></tr>
 							<tr class="no"><td>--not-a-fit</td><td>If someone buys in five minutes, you do not need me.</td></tr>
 						</tbody>
