@@ -59,7 +59,8 @@ export default defineConfig({
 		// renamed 2026-11-29: /consulting became /what-we-do (fractional offer), /writing became /blog
 		'/consulting': '/what-we-do',
 		'/writing': '/blog',
-		'/writing/[...slug]': '/blog/[...slug]',
+		// /writing/<slug> -> /blog/<slug> is done in src/worker.ts: Astro writes a dynamic redirect
+		// as `/writing/* /blog/*/index.html`, which Cloudflare refuses as a loop.
 	},
 	integrations: [
 		react(),

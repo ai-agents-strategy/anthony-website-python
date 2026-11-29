@@ -127,9 +127,11 @@ export async function getPost(slug: string): Promise<Post | undefined> {
 	return toPost(entry, tags.get(entry.id) ?? []);
 }
 
-/** Every published project, featured first. */
+/** Every published project, featured first, then by slug (the order the markdown files had). */
 export async function getProjects(): Promise<Project[]> {
-	return (await published('projects')).map(toProject).sort((a, b) => Number(b.data.featured) - Number(a.data.featured));
+	return (await published('projects'))
+		.map(toProject)
+		.sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || a.id.localeCompare(b.id));
 }
 
 export async function getProject(slug: string): Promise<Project | undefined> {

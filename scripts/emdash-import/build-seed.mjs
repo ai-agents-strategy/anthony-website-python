@@ -12,12 +12,15 @@
  *
  * - The markdown body becomes Portable Text with EmDash's converter (./pt.mjs, shared with
  *   chatagent.so). Astro rendered these posts without `breaks`, so single newlines are spaces.
+ * - Quotes, dashes and ellipses are made typographic (“ ” ’ — …) outside code, as Astro's
+ *   markdown (smartypants) rendered them. HTML comments (private writing notes) are dropped.
  * - `draft: true` posts are published with `hidden: true`: the page stays online (noindex) so
  *   old links keep working, but it is left out of /blog, the homepage, RSS and the sitemap.
  *   That is what the static site did with them.
  */
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { smartypantsu } from 'smartypants';
 import { parse as parseYaml } from 'yaml';
 import { toPortableText } from './pt.mjs';
 
@@ -47,10 +50,31 @@ function read(dir) {
 		});
 }
 
+// Typographic punctuation per run of text, with code spans held out. The spans of one block
+// are joined with a separator first, so a quote next to a bold word still opens or closes.
+const SEP = '\uE000';
+const CODE = '\uE001';
+function smartSpans(spans) {
+	const text = spans.filter((c) => c._type === 'span' || typeof c.text === 'string');
+	const joined = text.map((c) => (c.marks?.includes('code') ? CODE : c.text)).join(SEP);
+	const parts = smartypantsu(joined, 1).split(SEP);
+	text.forEach((c, i) => {
+		if (!c.marks?.includes('code') && parts[i] !== undefined) c.text = parts[i];
+	});
+}
+function smarten(blocks) {
+	for (const b of blocks) {
+		if (b._type === 'block') smartSpans(b.children ?? []);
+		if (b._type === 'table') for (const row of b.rows ?? []) for (const cell of row.cells ?? []) smartSpans(cell.content ?? []);
+	}
+	return blocks;
+}
+const body = (markdown) => smarten(toPortableText(markdown.replace(/<!--[\s\S]*?-->\n?/g, ''), { hardBreaks: false }));
+
 const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== ''));
 
 const tagLabels = new Map();
-const posts = read('posts').map(({ slug, fm, body }) => {
+const posts = read('posts').map(({ slug, fm, body: md }) => {
 	const tags = (fm.tags ?? []).map((t) => {
 		tagLabels.set(slugify(t), String(t));
 		return slugify(t);
@@ -66,13 +90,13 @@ const posts = read('posts').map(({ slug, fm, body }) => {
 			updated: iso(fm.updatedAt),
 			featured: fm.featured === true,
 			hidden: fm.draft === true,
-			body: toPortableText(body, { hardBreaks: false }),
+			body: body(md),
 		}),
 		...(tags.length && { taxonomies: { tag: tags } }),
 	};
 });
 
-const projects = read('projects').map(({ slug, fm, body }) => ({
+const projects = read('projects').map(({ slug, fm, body: md }) => ({
 	id: `project-${slug}`,
 	slug,
 	status: 'published',
@@ -88,7 +112,7 @@ const projects = read('projects').map(({ slug, fm, body }) => ({
 		problem_statement: fm.problemStatement,
 		business_impact: fm.businessImpact,
 		before_after: fm.beforeAfter,
-		body: toPortableText(body, { hardBreaks: false }),
+		body: body(md),
 	}),
 }));
 

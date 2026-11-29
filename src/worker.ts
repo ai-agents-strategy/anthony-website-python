@@ -78,6 +78,11 @@ export default {
 			url.hostname = CANONICAL_HOST;
 			return Response.redirect(url.toString(), 301);
 		}
+		// Old post URLs (/writing/<slug>, renamed 2026-11-29). /writing itself is in _redirects.
+		if (url.pathname.startsWith('/writing/') && url.pathname.length > '/writing/'.length) {
+			url.pathname = `/blog/${url.pathname.slice('/writing/'.length)}`;
+			return Response.redirect(url.toString(), 301);
+		}
 		const gated = setupGate(req, env as Env);
 		if (gated) return gated;
 		const response = await handler.fetch!(request, env, ctx);
