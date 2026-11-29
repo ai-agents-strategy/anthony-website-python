@@ -2,7 +2,7 @@
 
 All pages live in `src/pages/`. Static output — no SSR.
 
-**One message, one mission (2026-11-29).** Every page says the same thing: growth marketing measured in incremental revenue, for teams that sell on WhatsApp, delivered as a fractional Head of Growth (Lead Leak Audit → set up → weekly review). Decided in EXP Doc 278. `/learn` and `/newsletter` (aimed at marketers, not owners) are parked: noindex, out of the footer and the sitemap.
+**One message, one mission (2026-11-29).** Every page says the same thing: growth marketing measured in incremental revenue, for teams that sell on WhatsApp, delivered as a fractional Head of Growth (Lead Leak Audit → set up → weekly review).  `/learn` and `/newsletter` (aimed at marketers, not owners) are parked: noindex, out of the footer and the sitemap.
 
 Since 2026-11-28 every page except the resumes uses the Hallmark Terminal theme. `src/styles/global.css` imports `tokens.css` and maps the legacy `--black`, `--gray*` and `--accent` variables to the Terminal palette as RGB triples. Pages use token colours only: no literal hex, no shadows, square corners, no tracked-caps labels, no opacity-0 entrance animations. The header wordmark reads `anthony.id` and the nav links are lowercase. Resume and ATS pages keep their own light print styles.
 
@@ -86,7 +86,7 @@ Python positioned as the delivery layer for Meta ads and WhatsApp commerce outco
 
 ## /about
 
-`src/pages/about.astro` — Anthony's story in his own words, built only from publishable entries in the knowledge bank (EXP Doc 274) and EXP Doc 217.
+`src/pages/about.astro` — Anthony's story in his own words, built only from publishable entries in the knowledge bank and the private knowledge bank.
 
 Sections: intro (fractional Head of Growth, incremental revenue) → maths kid who studied design → Pipeline and the deal he lost ("We failed too late response") → chatagent.so pivot and running companies with agents (the $3,000 / 135 hours / burnout / 25-hour week numbers) → "What I see differently" table → credentials (Article36 not named) → Ubuntu fun fact → links.
 
@@ -203,7 +203,7 @@ ATS pages are plain HTML, standard sections, no tables/images/icons. Each includ
 
 `src/pages/stack.astro` — English portfolio of everything Anthony built and explored, framed hyperniche: systems behind sales teams that sell on WhatsApp.
 
-Starts from the personal brand bank (It's a Plan EXP Doc 217, section 4): the problem is the forgotten follow-up and not knowing which ad brought the paying customer. Data is inline in the page (no collection).
+Starts from the personal brand bank (Anthony's private brand bank): the problem is the forgotten follow-up and not knowing which ad brought the paying customer. Data is inline in the page (no collection).
 
 Sections: **Built** (products with honest status Live / Internal / Experiment / Retired, one-line what + stack tags; Read.ad notes it began as the Meta Advertising Analysis Copilot, pSEO.bot that it was WhyRank), **Open source** (the `projects` collection, linking to `/projects/[slug]`, whose back link now points to `/stack`), **Integrations and tools I have run** (grouped by job, not vendor), **Tried and shut down** (what was retired and why), close with email/LinkedIn/GitHub. Linked from the main nav as "Stack".
 

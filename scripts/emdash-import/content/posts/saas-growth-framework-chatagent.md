@@ -8,8 +8,6 @@ featured: false
 draft: true
 ---
 
-<!-- Built from knowledge bank entries #15, #14, #8 and #11 (EXP Doc 274). Draft until Anthony reviews it. -->
-
 The first version of chatagent.so was an AI agent for WhatsApp storefronts.
 
 A seller connects their WhatsApp. The agent answers product questions, takes the order, and brings the buyer back for a second one.

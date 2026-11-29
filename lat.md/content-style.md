@@ -78,8 +78,8 @@ Avoid these content types on the site.
 
 ## Knowledge bank first
 
-Since 2026-11-28 every post draws 2 to 3 numbered entries from Anthony's knowledge bank in It's a Plan (EXP Doc 274, modelled on Article36's A36 Doc 73). Each entry becomes a 200–400 word section in his own words.
+Since 2026-11-28 every post draws 2 to 3 numbered entries from Anthony's private knowledge bank. Each entry becomes a 200–400 word section in his own words.
 
-A topic with fewer than 2 fitting entries is dropped until Anthony adds one. The doc also lists his real voice (taken from his LinkedIn drafts) and the robot tells the older posts show: generic openers, "not X but Y", em dashes, five-tip lists, untraceable numbers and a fake "we". Private context stays in EXP Doc 217.
+A topic with fewer than 2 fitting entries is dropped until Anthony adds one. The doc also lists his real voice (taken from his LinkedIn drafts) and the robot tells the older posts show: generic openers, "not X but Y", em dashes, five-tip lists, untraceable numbers and a fake "we". Private context stays in the private knowledge bank.
 
-**Draft when unsure (2026-11-28).** A post whose facts are unverified or that reads generic gets `draft: true` instead of being deleted. Drafts still build at their URL with `noindex` (so old links keep working), but they are left out of `/writing`, the homepage list, RSS and the sitemap (`buildDraftPostSlugs` in `astro.config.mjs`). After the audit (EXP Doc 275), 17 of the 19 posts are drafts. Two are rewritten from bank entries and wait for Anthony's review: `saas-growth-framework-chatagent` (the pivot story) and `how-we-track-every-ad-dollar-to-closed-sale`.
+**Draft when unsure (2026-11-28).** A post whose facts are unverified or that reads generic gets `draft: true` instead of being deleted. Drafts still build at their URL with `noindex` (so old links keep working), but they are left out of `/writing`, the homepage list, RSS and the sitemap (`buildDraftPostSlugs` in `astro.config.mjs`). After the audit, 17 of the 19 posts are drafts. Two are rewritten from bank entries and wait for Anthony's review: `saas-growth-framework-chatagent` (the pivot story) and `how-we-track-every-ad-dollar-to-closed-sale`.
