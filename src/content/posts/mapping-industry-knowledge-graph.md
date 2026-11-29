@@ -152,7 +152,7 @@ This is where marketing stops being a collection of tactics and starts being a s
 
 ## The tool does not matter (yet)
 
-I use Memgraph for graph storage and visualization because it handles real-time graph analytics well and fits my stack. But the tool is secondary. You can start with:
+I use a graph database for storage and visualization. The tool is secondary. You can start with:
 
 - A simple Markdown outline
 - A whiteboard

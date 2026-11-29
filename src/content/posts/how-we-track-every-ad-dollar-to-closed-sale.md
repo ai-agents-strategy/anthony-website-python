@@ -8,8 +8,6 @@ featured: false
 draft: true
 ---
 
-<!-- Built from knowledge bank entries #1, #7, #4 and #13 (EXP Doc 274). Draft until Anthony reviews it. -->
-
 Most owners I talk to ask for more leads first.
 
 Buy a database. Turn on more ads. Hire one more sales person.
