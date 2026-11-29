@@ -141,6 +141,7 @@ a:not([class]):hover { color: var(--color-accent); }
 	.rows li, .posts li { gap: var(--space-xs); }
 }
 @media (max-width: 40rem) {
+	.session pre { font-size: 0.72rem; white-space: pre; overflow-x: auto; overflow-wrap: normal; padding-inline: var(--space-md); }
 	.funnel { grid-template-columns: minmax(0, 1fr); }
 	.funnel > li { border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); padding-left: 0; }
 	.funnel > li:first-child { border-top: 0; }
