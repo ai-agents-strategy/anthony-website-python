@@ -1,4 +1,6 @@
 ---
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import Layout from '../layouts/Layout.astro';
 import { YOUTUBE_URL } from '../consts';
 
@@ -26,11 +28,15 @@ const schema = JSON.stringify({
     },
   },
 });
+
+// Meta, H1, intro and primary button come from EmDash (`pages/youtube`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('youtube');
 ---
 
 <Layout
-  title="YouTube: growth marketing measured in incremental revenue"
-  description="I share practical insights on how to grow a business that's profitable, scalable, and built for the long term. Topics include CAC, LTV, ROAS, cash flow, AI systems, and WhatsApp commerce."
+  title={copy.title}
+  description={copy.description}
   keywords="YouTube channel, business growth, profitability, marketing AI, WhatsApp commerce, CAC, LTV, ROAS, cash flow, business systems"
   schema={schema}
   canonical={PAGE_URL}
@@ -43,14 +49,10 @@ const schema = JSON.stringify({
   <section class="hero">
     <div class="hero-content">
       <span class="badge">YouTube Channel</span>
-      <h1>Growth marketing, measured in incremental revenue</h1>
-      <p class="lead">
-        I share practical insights on how to grow a business that's profitable, scalable, and built for the long term—not just one that gets more traffic.
-      </p>
+      <h1>{copy.heading}</h1>
+      <p class="lead">{copy.intro}</p>
 
-      <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" class="button button-primary">
-        Subscribe on YouTube
-      </a>
+      <a href={copy.ctaUrl} target="_blank" rel="noopener noreferrer" class="button button-primary">{copy.ctaLabel}</a>
     </div>
   </section>
 
@@ -148,6 +150,11 @@ const schema = JSON.stringify({
       </div>
     </div>
   </section>
+  {copy.body.length > 0 && (
+  	<section class="page-extra">
+  		<PortableText value={copy.body} />
+  	</section>
+  )}
 </Layout>
 
 <style>

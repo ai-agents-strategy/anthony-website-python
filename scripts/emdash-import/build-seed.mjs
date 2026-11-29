@@ -23,6 +23,7 @@ import { join, resolve } from 'node:path';
 import { smartypantsu } from 'smartypants';
 import { parse as parseYaml } from 'yaml';
 import { toPortableText } from './pt.mjs';
+import { PAGE_DEFAULTS } from '../../src/data/pages.ts';
 
 const root = resolve(import.meta.dirname, '../..');
 const contentDir = join(root, 'scripts/emdash-import/content');
@@ -116,6 +117,15 @@ const projects = read('projects').map(({ slug, fm, body: md }) => ({
 	}),
 }));
 
+// Commercial pages: the copy in src/data/pages.ts. Seed entries carry no SEO panel values, so
+// the pages fall back to the code meta until it is filled in the admin.
+const pages = Object.entries(PAGE_DEFAULTS).map(([slug, p]) => ({
+	id: `page-${slug}`,
+	slug,
+	status: 'published',
+	data: clean({ title: p.name, heading: p.heading, intro: p.intro, cta_label: p.ctaLabel, cta_url: p.ctaUrl }),
+}));
+
 const seed = {
 	$schema: 'https://emdashcms.com/seed.schema.json',
 	version: '1',
@@ -153,6 +163,24 @@ const seed = {
 			],
 		},
 		{
+			slug: 'pages',
+			label: 'Pages',
+			labelSingular: 'Page',
+			description: 'Commercial pages: meta (SEO panel), H1, intro and primary call to action. Slug home is /, every other slug is /<slug>. Layout and sections stay in the site code.',
+			icon: 'file',
+			supports: ['drafts', 'revisions', 'preview', 'seo'],
+			urlPattern: '/{slug}',
+			titleField: 'title',
+			fields: [
+				{ slug: 'title', label: 'Page name (admin only)', type: 'string', required: true },
+				{ slug: 'heading', label: 'H1', type: 'string' },
+				{ slug: 'intro', label: 'Intro under the H1', type: 'text', searchable: true },
+				{ slug: 'cta_label', label: 'Primary button label (pages that have one)', type: 'string' },
+				{ slug: 'cta_url', label: 'Primary button URL', type: 'url' },
+				{ slug: 'body', label: 'Extra section (optional, shown at the end of the page)', type: 'portableText', searchable: true },
+			],
+		},
+		{
 			slug: 'projects',
 			label: 'Projects',
 			labelSingular: 'Project',
@@ -187,7 +215,7 @@ const seed = {
 			terms: [...tagLabels].sort().map(([slug, label]) => ({ slug, label })),
 		},
 	],
-	content: { posts, projects },
+	content: { posts, projects, pages },
 };
 
 writeFileSync(join(root, 'seed/seed.json'), JSON.stringify(seed, null, '\t') + '\n');

@@ -77,6 +77,56 @@
 			]
 		},
 		{
+			"slug": "pages",
+			"label": "Pages",
+			"labelSingular": "Page",
+			"description": "Commercial pages: meta (SEO panel), H1, intro and primary call to action. Slug home is /, every other slug is /<slug>. Layout and sections stay in the site code.",
+			"icon": "file",
+			"supports": [
+				"drafts",
+				"revisions",
+				"preview",
+				"seo"
+			],
+			"urlPattern": "/{slug}",
+			"titleField": "title",
+			"fields": [
+				{
+					"slug": "title",
+					"label": "Page name (admin only)",
+					"type": "string",
+					"required": true
+				},
+				{
+					"slug": "heading",
+					"label": "H1",
+					"type": "string"
+				},
+				{
+					"slug": "intro",
+					"label": "Intro under the H1",
+					"type": "text",
+					"searchable": true
+				},
+				{
+					"slug": "cta_label",
+					"label": "Primary button label (pages that have one)",
+					"type": "string"
+				},
+				{
+					"slug": "cta_url",
+					"label": "Primary button URL",
+					"type": "url"
+				},
+				{
+					"slug": "body",
+					"label": "Extra section (optional, shown at the end of the page)",
+					"type": "portableText",
+					"searchable": true
+				}
+			]
+		},
+		{
 			"slug": "projects",
 			"label": "Projects",
 			"labelSingular": "Project",
@@ -19904,6 +19954,112 @@
 							]
 						}
 					]
+				}
+			}
+		],
+		"pages": [
+			{
+				"id": "page-home",
+				"slug": "home",
+				"status": "published",
+				"data": {
+					"title": "Home",
+					"heading": "Growth you can see in the bank.",
+					"intro": "Growth marketing for owners, measured in incremental revenue, not reach.",
+					"cta_label": "Book a 30 minute call",
+					"cta_url": "https://cal.com/christmantoro/30-min"
+				},
+				"seo": {
+					"title": "Anthony Christmantoro, Fractional Head of Growth for WhatsApp sales teams",
+					"description": "Growth you can see in the bank. Growth marketing for owners, measured in incremental revenue, not reach: I find where leads leak between the ad and the paid invoice, fix it, and review one number with you every week."
+				}
+			},
+			{
+				"id": "page-what-we-do",
+				"slug": "what-we-do",
+				"status": "published",
+				"data": {
+					"title": "What we do",
+					"heading": "Fractional Head of Growth for teams that sell on WhatsApp.",
+					"intro": "Growth marketing measured in incremental revenue: the revenue that would not exist without the work.",
+					"cta_label": "Book a 30 minute call",
+					"cta_url": "https://cal.com/christmantoro/30-min"
+				},
+				"seo": {
+					"title": "Fractional Head of Growth for WhatsApp sales teams, Anthony Christmantoro",
+					"description": "Growth marketing measured in incremental revenue. A Lead Leak Audit, the setup, then a weekly review as your fractional Head of Growth, for companies whose sales happen on WhatsApp."
+				}
+			},
+			{
+				"id": "page-ai-agents-with-your-team",
+				"slug": "ai-agents-with-your-team",
+				"status": "published",
+				"data": {
+					"title": "AI agents with your team",
+					"heading": "Put AI agents to work with the team you already have",
+					"intro": "Most AI projects fail for a boring reason. Companies treat the agent as a replacement, so the team quietly refuses to use it. The ones that work treat the agent as a new colleague with a narrow job and a clear handoff."
+				},
+				"seo": {
+					"title": "How to Put AI Agents to Work With Your Existing Team — Anthony Christmantoro",
+					"description": "Most AI adoption fails because companies try to replace people instead of giving them a teammate. A practical model for handing work between your team and an AI agent."
+				}
+			},
+			{
+				"id": "page-about",
+				"slug": "about",
+				"status": "published",
+				"data": {
+					"title": "About",
+					"heading": "About",
+					"intro": "I’m Anthony. I work as a fractional Head of Growth for companies whose sales happen on WhatsApp, and I measure the work in incremental revenue."
+				},
+				"seo": {
+					"title": "About Anthony Christmantoro, Fractional Head of Growth",
+					"description": "A maths kid who studied design, co-founded a lead generation agency, built chatagent.so, and now works as a fractional Head of Growth measured in incremental revenue."
+				}
+			},
+			{
+				"id": "page-contact",
+				"slug": "contact",
+				"status": "published",
+				"data": {
+					"title": "Contact",
+					"heading": "Contact",
+					"intro": "Most conversations start with one question: where do your leads leak between the ad and the paid invoice? Book a call, or email me, and bring three things."
+				},
+				"seo": {
+					"title": "Contact Anthony Christmantoro, Fractional Head of Growth",
+					"description": "Book a call about the leads leaking between your ads and your paid invoices. Growth marketing measured in incremental revenue, for teams that sell on WhatsApp."
+				}
+			},
+			{
+				"id": "page-stack",
+				"slug": "stack",
+				"status": "published",
+				"data": {
+					"title": "Stack",
+					"heading": "I build the systems behind sales teams that sell on WhatsApp.",
+					"intro": "One narrow problem: deals die on day three because nobody remembers the follow-up, and nobody can tell which ad brought the customer who paid. I work on that problem only, from the WhatsApp conversation to the CRM, back to the ad that started it, with AI agents doing the work behind the scenes and people keeping the relationship."
+				},
+				"seo": {
+					"title": "Stack: the tools behind Anthony Christmantoro’s growth work",
+					"description": "Products, integrations and AI agent infrastructure I have built and run: WhatsApp sales CRM, ads-to-revenue attribution, agentic SEO, MCP servers and the agents that operate them."
+				}
+			},
+			{
+				"id": "page-youtube",
+				"slug": "youtube",
+				"status": "published",
+				"data": {
+					"title": "YouTube",
+					"heading": "Growth marketing, measured in incremental revenue",
+					"intro": "I share practical insights on how to grow a business that's profitable, scalable, and built for the long term—not just one that gets more traffic.",
+					"cta_label": "Subscribe on YouTube",
+					"cta_url": "https://www.youtube.com/@christmantoro"
+				},
+				"seo": {
+					"title": "YouTube: growth marketing measured in incremental revenue",
+					"description": "I share practical insights on how to grow a business that's profitable, scalable, and built for the long term. Topics include CAC, LTV, ROAS, cash flow, AI systems, and WhatsApp commerce."
 				}
 			}
 		]

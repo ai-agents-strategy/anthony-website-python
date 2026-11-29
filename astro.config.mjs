@@ -71,9 +71,9 @@ export default defineConfig({
 			siteUrl: site,
 		}),
 		sitemap({
-			// Prerendered pages are found by the integration. The server-rendered ones are listed
-			// here; posts and projects come from EmDash in /sitemap-blog.xml (src/pages).
-			customPages: [`${site}/`, `${site}/blog/`, `${site}/stack/`],
+			// Prerendered pages are found by the integration. The server-rendered ones (EmDash copy)
+			// are listed here; posts and projects come from EmDash in /sitemap-blog.xml (src/pages).
+			customPages: ['/', '/blog/', '/stack/', '/what-we-do/', '/ai-agents-with-your-team/', '/about/', '/contact/', '/youtube/'].map((p) => `${site}${p}`),
 			customSitemaps: [`${site}/sitemap-blog.xml`],
 			filter: (page) => {
 				if (page.includes('/case-studies')) return false;

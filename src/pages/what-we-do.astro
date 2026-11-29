@@ -1,5 +1,7 @@
 ---
 // @lat: [[pages#/what-we-do]]
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import { BOOK_URL, EMAIL } from '../consts';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -74,12 +76,16 @@ const faqs = [
 		a: 'Behind the scenes. Agents pull the data, label the chats and draft the weekly report. People keep the relationship with your customers.',
 	},
 ];
+
+// Meta, H1, intro and primary button come from EmDash (`pages/what-we-do`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('what-we-do');
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={TITLE} description={DESCRIPTION} />
+		<BaseHead title={copy.title} description={copy.description} />
 		<script type="application/ld+json" set:html={schema} />
 		<style>
 			main {
@@ -228,12 +234,10 @@ const faqs = [
 	<body>
 		<Header />
 		<main>
-			<h1>Fractional Head of Growth for teams that sell on WhatsApp.</h1>
-			<p class="lead">
-				Growth marketing measured in incremental revenue: the revenue that would not exist without the work.
-			</p>
+			<h1>{copy.heading}</h1>
+			<p class="lead">{copy.intro}</p>
 			<p class="actions">
-				<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
+				<a class="btn btn--primary" href={copy.ctaUrl}>{copy.ctaLabel}</a>
 				<a class="btn btn--secondary" href="#how">How it works</a>
 			</p>
 
@@ -315,6 +319,11 @@ const faqs = [
 					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Email me</a>
 				</p>
 			</section>
+			{copy.body.length > 0 && (
+				<section class="page-extra">
+					<PortableText value={copy.body} />
+				</section>
+			)}
 		</main>
 		<Footer />
 	</body>

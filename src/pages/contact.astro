@@ -1,16 +1,22 @@
 ---
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { EMAIL, GITHUB_URL, LINKEDIN_URL, BOOK_URL } from '../consts';
+
+// Meta, H1, intro and primary button come from EmDash (`pages/contact`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('contact');
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead
-			title="Contact Anthony Christmantoro, Fractional Head of Growth"
-			description="Book a call about the leads leaking between your ads and your paid invoices. Growth marketing measured in incremental revenue, for teams that sell on WhatsApp."
+			title={copy.title}
+			description={copy.description}
 		/>
 		<style>
 			.page-title {
@@ -53,11 +59,8 @@ import { EMAIL, GITHUB_URL, LINKEDIN_URL, BOOK_URL } from '../consts';
 	<body>
 		<Header />
 		<main>
-			<h1 class="page-title">Contact</h1>
-			<p class="page-desc">
-				Most conversations start with one question: where do your leads leak between the ad and the paid invoice?
-				Book a call, or email me, and bring three things.
-			</p>
+			<h1 class="page-title">{copy.heading}</h1>
+			<p class="page-desc">{copy.intro}</p>
 
 			<div class="contact-options">
 				<div class="contact-item">
@@ -78,6 +81,11 @@ import { EMAIL, GITHUB_URL, LINKEDIN_URL, BOOK_URL } from '../consts';
 					<a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
 				</div>
 			</div>
+			{copy.body.length > 0 && (
+				<section class="page-extra">
+					<PortableText value={copy.body} />
+				</section>
+			)}
 		</main>
 		<Footer />
 	</body>

@@ -1,13 +1,14 @@
 ---
 // @lat: [[pages#/stack]]
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
 import { getProjects } from '../lib/content';
 
-// Rendered on the Worker: the open-source list comes from EmDash.
-export const prerender = false;
+
 
 type Status = 'live' | 'internal' | 'experiment' | 'retired';
 
@@ -160,14 +161,18 @@ const personSchema = {
 	],
 	sameAs: [GITHUB_URL, LINKEDIN_URL],
 };
+
+// Meta, H1, intro and primary button come from EmDash (`pages/stack`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('stack');
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead
-			title="Stack: the tools behind Anthony Christmantoro’s growth work"
-			description="Products, integrations and AI agent infrastructure I have built and run: WhatsApp sales CRM, ads-to-revenue attribution, agentic SEO, MCP servers and the agents that operate them."
+			title={copy.title}
+			description={copy.description}
 		/>
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 		<style>
@@ -277,13 +282,8 @@ const personSchema = {
 	<body>
 		<Header />
 		<main>
-			<h1>I build the systems behind sales teams that sell on WhatsApp.</h1>
-			<p class="lead">
-				One narrow problem: deals die on day three because nobody remembers the follow-up, and nobody can
-				tell which ad brought the customer who paid. I work on that problem only, from the WhatsApp
-				conversation to the CRM, back to the ad that started it, with AI agents doing the work behind the
-				scenes and people keeping the relationship.
-			</p>
+			<h1>{copy.heading}</h1>
+			<p class="lead">{copy.intro}</p>
 			<p class="muted">
 				These are the tools behind growth marketing measured in incremental revenue. This page is the inventory: what I built, what I connected, and what I shut down. Status is honest.
 			</p>
@@ -376,6 +376,11 @@ const personSchema = {
 					<a href={GITHUB_URL}>GitHub</a>
 				</p>
 			</div>
+			{copy.body.length > 0 && (
+				<section class="page-extra">
+					<PortableText value={copy.body} />
+				</section>
+			)}
 		</main>
 		<Footer />
 	</body>

@@ -1,5 +1,7 @@
 ---
 // @lat: [[pages#/]]
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import HeadMeta from '../components/HeadMeta.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
@@ -10,8 +12,6 @@ import '../styles/home.css';
 
 import { getListedPosts } from '../lib/content';
 
-// Rendered on the Worker so the latest posts from EmDash show without a rebuild.
-export const prerender = false;
 
 const posts = (await getListedPosts()).slice(0, 5);
 
@@ -33,14 +33,18 @@ const steps = [
 	{ cmd: 'setup', title: 'Set up', line: 'Tracking, a follow-up that does not depend on memory, and one weekly report.' },
 	{ cmd: 'run --weekly', title: 'Run it with you', line: 'Your fractional Head of Growth. One number every week: incremental revenue.' },
 ];
+
+// Meta, H1, intro and primary button come from EmDash (`pages/home`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('home');
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<HeadMeta
-			title="Anthony Christmantoro, Fractional Head of Growth for WhatsApp sales teams"
-			description="Growth you can see in the bank. Growth marketing for owners, measured in incremental revenue, not reach: I find where leads leak between the ad and the paid invoice, fix it, and review one number with you every week."
+			title={copy.title}
+			description={copy.description}
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -55,10 +59,10 @@ const steps = [
 			<section class="hero">
 				<div class="container">
 					<div class="hero-text">
-						<h1>Growth you can see in the bank.</h1>
-						<p class="lead">Growth marketing for owners, measured in incremental revenue, not reach.</p>
+						<h1>{copy.heading}</h1>
+						<p class="lead">{copy.intro}</p>
 						<p class="actions">
-							<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
+							<a class="btn btn--primary" href={copy.ctaUrl}>{copy.ctaLabel}</a>
 							<a class="btn btn--secondary" href="/what-we-do">How it works</a>
 						</p>
 					</div>
@@ -223,6 +227,11 @@ const steps = [
 				</div>
 			</div>
 			</section>
+			{copy.body.length > 0 && (
+				<section class="page-extra">
+					<PortableText value={copy.body} />
+				</section>
+			)}
 		</main>
 
 		<Footer />

@@ -28,6 +28,14 @@ Route `/projects/<slug>/`, listed on `/stack` (featured first, then by slug).
 
 Fields: title, description, stack (comma separated), project_status (`active` | `wip` | `archived`; `status` is reserved in EmDash), repo_url, demo_url, article_slug, featured, problem_statement, business_impact, before_after, body.
 
+## pages
+
+The commercial pages: `home` (`/`), `what-we-do`, `ai-agents-with-your-team`, `about`, `contact`, `stack`, `youtube` (urlPattern `/{slug}`; pSEO.bot maps slug `home` to `/`).
+
+Each entry holds only what marketing changes: the meta title and description in EmDash's SEO panel, `heading` (H1), `intro` (the paragraph under it), `cta_label` / `cta_url` (the primary button, on pages that have one) and an optional `body` shown at the end of the page. Layout, sections, the terminal session and the lift calculator stay in code.
+
+`src/lib/pages.ts` merges an entry over `src/data/pages.ts`, so an empty field or a missing entry falls back to the copy the page had in code, and the page never renders blank. These pages render on the Worker (`prerender = false`), so an edit is live without a deploy; they are listed in the sitemap through `customPages` in `astro.config.mjs`.
+
 ## case-studies and notes
 
 Not migrated: both were empty. `/case-studies` is a placeholder page.

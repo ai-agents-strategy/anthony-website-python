@@ -2,6 +2,8 @@
 // @lat: [[pages#/about]]
 // Built from Anthony's private knowledge bank.
 // Only facts and quotes marked publishable there. No client names.
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -13,14 +15,18 @@ const seeDifferently = [
 	{ most: 'Let AI talk to the customers.', mine: 'Let AI work behind the scenes. People keep the relationship.' },
 	{ most: 'We need a better strategy.', mine: 'Strategy is cheap now. Looking at the numbers every week is what nobody does.' },
 ];
+
+// Meta, H1, intro and primary button come from EmDash (`pages/about`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('about');
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead
-			title="About Anthony Christmantoro, Fractional Head of Growth"
-			description="A maths kid who studied design, co-founded a lead generation agency, built chatagent.so, and now works as a fractional Head of Growth measured in incremental revenue."
+			title={copy.title}
+			description={copy.description}
 		/>
 		<style>
 			main {
@@ -93,11 +99,8 @@ const seeDifferently = [
 	<body>
 		<Header />
 		<main>
-			<h1>About</h1>
-			<p class="lead">
-				I’m Anthony. I work as a fractional Head of Growth for companies whose sales happen on WhatsApp, and I
-				measure the work in incremental revenue.
-			</p>
+			<h1>{copy.heading}</h1>
+			<p class="lead">{copy.intro}</p>
 
 			<section aria-labelledby="start-h">
 				<h2 id="start-h">A maths kid who studied design.</h2>
@@ -187,6 +190,11 @@ const seeDifferently = [
 					<a href={GITHUB_URL}>GitHub</a>
 				</p>
 			</section>
+			{copy.body.length > 0 && (
+				<section class="page-extra">
+					<PortableText value={copy.body} />
+				</section>
+			)}
 		</main>
 		<Footer />
 	</body>

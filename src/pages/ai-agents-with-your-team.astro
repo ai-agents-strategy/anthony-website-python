@@ -1,4 +1,6 @@
 ---
+import { PortableText } from 'emdash/ui';
+import { getPageCopy } from '../lib/pages';
 import { BOOK_URL } from '../consts';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -44,14 +46,18 @@ const schema = JSON.stringify({
     },
   ],
 });
+
+// Meta, H1, intro and primary button come from EmDash (`pages/ai-agents-with-your-team`), see src/lib/pages.ts.
+export const prerender = false;
+const copy = await getPageCopy('ai-agents-with-your-team');
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <BaseHead
-      title="How to Put AI Agents to Work With Your Existing Team — Anthony Christmantoro"
-      description="Most AI adoption fails because companies try to replace people instead of giving them a teammate. A practical model for handing work between your team and an AI agent."
+      title={copy.title}
+      description={copy.description}
     />
     <script type="application/ld+json" set:html={schema} />
     <style>
@@ -232,12 +238,8 @@ const schema = JSON.stringify({
     <Header />
     <main>
       <div class="content">
-        <h1 class="page-title">Put AI agents to work with the team you already have</h1>
-        <p class="tagline">
-          Most AI projects fail for a boring reason. Companies treat the agent as a replacement,
-          so the team quietly refuses to use it. The ones that work treat the agent as a new
-          colleague with a narrow job and a clear handoff.
-        </p>
+        <h1 class="page-title">{copy.heading}</h1>
+        <p class="tagline">{copy.intro}</p>
 
         <div class="content">
           <h2>The mistake nobody admits</h2>
@@ -466,6 +468,11 @@ const schema = JSON.stringify({
           ownership, and you can apply it without buying anything.
         </p>
       </div>
+      {copy.body.length > 0 && (
+      	<section class="page-extra">
+      		<PortableText value={copy.body} />
+      	</section>
+      )}
     </main>
     <Footer />
   </body>
