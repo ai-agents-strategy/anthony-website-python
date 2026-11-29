@@ -9552,7 +9552,7 @@
 								{
 									"_type": "span",
 									"_key": "kyo",
-									"text": "I use Memgraph for graph storage and visualization because it handles real-time graph analytics well and fits my stack. But the tool is secondary. You can start with:",
+									"text": "I use a graph database for storage and visualization. The tool is secondary. You can start with:",
 									"marks": []
 								}
 							]
