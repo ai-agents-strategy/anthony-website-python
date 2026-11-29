@@ -1,0 +1,5 @@
+# Same headers Caddy sent before the move to Cloudflare (2026-11-29).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin

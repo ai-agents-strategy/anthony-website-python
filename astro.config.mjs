@@ -1,44 +1,13 @@
 // @ts-check
 
-import mdx from '@astrojs/mdx';
+import cloudflare from '@astrojs/cloudflare';
+import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
+import { d1, r2 } from '@emdash-cms/cloudflare';
+import emdash from 'emdash/astro';
 import { defineConfig, fontProviders } from 'astro/config';
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-
-function buildPostDateMap() {
-	const map = new Map();
-	const postsDir = join(process.cwd(), 'src', 'content', 'posts');
-	try {
-		for (const file of readdirSync(postsDir)) {
-			if (!file.endsWith('.md') && !file.endsWith('.mdx')) continue;
-			const content = readFileSync(join(postsDir, file), 'utf-8');
-			const match = content.match(/^---\n([\s\S]*?)\n---/);
-			if (!match) continue;
-			const fm = match[1];
-			const updatedAt = fm.match(/^updatedAt:\s*(.+)$/m)?.[1]?.trim();
-			const publishedAt = fm.match(/^publishedAt:\s*(.+)$/m)?.[1]?.trim();
-			const date = updatedAt ?? publishedAt;
-			if (!date) continue;
-			map.set(file.replace(/\.(md|mdx)$/, ''), new Date(date).toISOString());
-		}
-	} catch {}
-	return map;
-}
-
-// Draft posts are built (noindex) so old links work, but stay out of the sitemap.
-function buildDraftPostSlugs() {
-	const slugs = new Set();
-	const postsDir = join(process.cwd(), 'src', 'content', 'posts');
-	try {
-		for (const file of readdirSync(postsDir)) {
-			if (!file.endsWith('.md') && !file.endsWith('.mdx')) continue;
-			const fm = readFileSync(join(postsDir, file), 'utf-8').match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
-			if (/^draft:\s*true\s*$/m.test(fm)) slugs.add(file.replace(/\.(md|mdx)$/, ''));
-		}
-	} catch {}
-	return slugs;
-}
 
 function buildStaticPageMtimeMap() {
 	const map = new Map();
@@ -69,15 +38,22 @@ function buildStaticPageMtimeMap() {
 	return map;
 }
 
-const postDateMap = buildPostDateMap();
-const draftPostSlugs = buildDraftPostSlugs();
 const staticPageMtimeMap = buildStaticPageMtimeMap();
 
+const site = 'https://www.anthony.id';
+
 // https://astro.build/config
+// Static output with the Cloudflare adapter: fixed pages are prerendered, the pages that read
+// EmDash (home, /blog, posts, projects, /stack, RSS, the blog sitemap) set `prerender = false`
+// and render on the Worker. EmDash's admin and API (/_emdash/) also run on the Worker.
 export default defineConfig({
-	site: 'https://www.anthony.id',
+	site,
+	adapter: cloudflare(),
+	// Astro 7 changed the default to 'jsx', which drops spaces between inline elements.
+	// Keep the Astro 6 behaviour so the HTML stays the same as before the move.
+	compressHTML: true,
 	redirects: {
-		'/sitemap.xml': '/sitemap-index.xml',
+		// /sitemap.xml is EmDash's own sitemap route now; the full index is /sitemap-index.xml.
 		// /products was merged into /stack on 2026-11-28
 		'/products': '/stack',
 		// renamed 2026-11-29: /consulting became /what-we-do (fractional offer), /writing became /blog
@@ -86,23 +62,25 @@ export default defineConfig({
 		'/writing/[...slug]': '/blog/[...slug]',
 	},
 	integrations: [
-		mdx(),
+		react(),
+		emdash({
+			database: d1({ binding: 'DB' }),
+			storage: r2({ binding: 'MEDIA' }),
+			// Passkeys are bound to this host, so the admin is set up and used on www.anthony.id.
+			siteUrl: site,
+		}),
 		sitemap({
+			// Prerendered pages are found by the integration. The server-rendered ones are listed
+			// here; posts and projects come from EmDash in /sitemap-blog.xml (src/pages).
+			customPages: [`${site}/`, `${site}/blog/`, `${site}/stack/`],
+			customSitemaps: [`${site}/sitemap-blog.xml`],
 			filter: (page) => {
 				if (page.includes('/case-studies')) return false;
 				// /learn and /newsletter are parked (noindex) since 2026-11-29: one message, one mission
-				if (/\/(learn|newsletter)\/?$/.test(new URL(page).pathname)) return false;
-				const slug = new URL(page).pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
-				return !(slug && draftPostSlugs.has(slug));
+				return !/\/(learn|newsletter)\/?$/.test(new URL(page).pathname);
 			},
 			serialize(item) {
 				const urlPath = new URL(item.url).pathname.replace(/\/$/, '') || '/';
-				// Blog posts: use frontmatter date (more accurate than file mtime)
-				const blogMatch = urlPath.match(/^\/blog\/([^/]+)$/);
-				if (blogMatch) {
-					const date = postDateMap.get(blogMatch[1]);
-					if (date) return { ...item, lastmod: date };
-				}
 				// Static pages: use file modification time
 				const mtime = staticPageMtimeMap.get(urlPath);
 				if (mtime) return { ...item, lastmod: mtime };

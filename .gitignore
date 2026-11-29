@@ -44,3 +44,5 @@ skills-lock.json
 
 # lat.md local cache (vectors, parsed)
 lat.md/.cache/
+.emdash/migrations.json
+.wrangler/

@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // www.anthony.id on Cloudflare Workers with EmDash (moved from Caddy on the server, 2026-11-29).
+  // anthony.id (bare) is served by the same Worker, which redirects it to www.
+  "name": "anthony-website",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "d1_databases": [
+    { "binding": "DB", "database_name": "anthony-website", "database_id": "3870c688-87a1-49b1-86b5-a46b48fac408" }
+  ],
+  // Astro sessions (the adapter binds SESSION by default).
+  "kv_namespaces": [{ "binding": "SESSION", "id": "2cfef5f1975349be8d2efc0e5b97745f" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "anthony-website-media" }],
+  "durable_objects": { "bindings": [{ "name": "EMDASH_ROOMS", "class_name": "EmDashRoom" }] },
+  "exports": { "EmDashRoom": { "type": "durable-object", "storage": "sqlite" } },
+  "triggers": { "crons": ["* * * * *"] },
+  "observability": { "enabled": true }
+}

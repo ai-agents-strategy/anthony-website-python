@@ -1,22 +1,15 @@
 ---
-import { type CollectionEntry, getCollection, render } from 'astro:content';
+import { PortableText } from 'emdash/ui';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
 import { EMAIL } from '../../consts';
+import { getProject } from '../../lib/content';
 
-export async function getStaticPaths() {
-	const projects = await getCollection('projects');
-	return projects.map((project) => ({
-		params: { slug: project.id },
-		props: project,
-	}));
-}
+export const prerender = false;
 
-type Props = CollectionEntry<'projects'>;
-
-const project = Astro.props;
-const { Content } = await render(project);
+const project = await getProject(Astro.params.slug ?? '');
+if (!project) return Astro.rewrite('/404');
 ---
 
 <!doctype html>
@@ -259,7 +252,7 @@ const { Content } = await render(project);
 			)}
 
 			<div class="prose">
-				<Content />
+				<PortableText value={project.body} />
 			</div>
 
 			<div class="cta-box">

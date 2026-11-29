@@ -1,10 +1,13 @@
 ---
 // @lat: [[pages#/stack]]
-import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
+import { getProjects } from '../lib/content';
+
+// Rendered on the Worker: the open-source list comes from EmDash.
+export const prerender = false;
 
 type Status = 'live' | 'internal' | 'experiment' | 'retired';
 
@@ -131,7 +134,7 @@ const explored: { group: string; why: string; items: string[] }[] = [
 	},
 ];
 
-const openSource = (await getCollection('projects')).sort((a, b) => Number(b.data.featured) - Number(a.data.featured));
+const openSource = await getProjects();
 
 const retired = [
 	{ name: 'Chat-based agent gateways', note: 'Replaced by agents working from issues. A chat thread forgets; an issue keeps the context and the owner.' },

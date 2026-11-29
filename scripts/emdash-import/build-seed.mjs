@@ -1,0 +1,172 @@
+#!/usr/bin/env node
+/**
+ * Build seed/seed.json: the EmDash content model plus the posts and projects from
+ * scripts/emdash-import/content/ (the markdown the site was built from until 2026-11-29).
+ *
+ *   node scripts/emdash-import/build-seed.mjs
+ *
+ * EmDash applies the seed to an empty database during the setup wizard. The schema is always
+ * applied; the content only when setup runs with "include content", which is how the live
+ * database got its first posts. After that EmDash is the source: edit content in the admin,
+ * not here. Re-running the seed on a database that has content skips entries that exist.
+ *
+ * - The markdown body becomes Portable Text with EmDash's converter (./pt.mjs, shared with
+ *   chatagent.so). Astro rendered these posts without `breaks`, so single newlines are spaces.
+ * - `draft: true` posts are published with `hidden: true`: the page stays online (noindex) so
+ *   old links keep working, but it is left out of /blog, the homepage, RSS and the sitemap.
+ *   That is what the static site did with them.
+ */
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { parse as parseYaml } from 'yaml';
+import { toPortableText } from './pt.mjs';
+
+const root = resolve(import.meta.dirname, '../..');
+const contentDir = join(root, 'scripts/emdash-import/content');
+
+const slugify = (s) =>
+	String(s)
+		.toLowerCase()
+		.normalize('NFKD')
+		.replace(/[̀-ͯ]/g, '')
+		.replace(/&/g, ' and ')
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-+|-+$/g, '');
+
+const iso = (d) => (d ? new Date(d instanceof Date ? d : /^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T00:00:00Z` : d).toISOString() : undefined);
+
+function read(dir) {
+	return readdirSync(join(contentDir, dir))
+		.filter((f) => f.endsWith('.md'))
+		.sort()
+		.map((file) => {
+			const raw = readFileSync(join(contentDir, dir, file), 'utf-8');
+			const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+			if (!m) throw new Error(`${dir}/${file}: no frontmatter`);
+			return { slug: file.replace(/\.md$/, ''), fm: parseYaml(m[1]), body: m[2] };
+		});
+}
+
+const clean = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== ''));
+
+const tagLabels = new Map();
+const posts = read('posts').map(({ slug, fm, body }) => {
+	const tags = (fm.tags ?? []).map((t) => {
+		tagLabels.set(slugify(t), String(t));
+		return slugify(t);
+	});
+	return {
+		id: `post-${slug}`,
+		slug,
+		status: 'published',
+		data: clean({
+			title: fm.title,
+			description: fm.description,
+			date: iso(fm.publishedAt),
+			updated: iso(fm.updatedAt),
+			featured: fm.featured === true,
+			hidden: fm.draft === true,
+			body: toPortableText(body, { hardBreaks: false }),
+		}),
+		...(tags.length && { taxonomies: { tag: tags } }),
+	};
+});
+
+const projects = read('projects').map(({ slug, fm, body }) => ({
+	id: `project-${slug}`,
+	slug,
+	status: 'published',
+	data: clean({
+		title: fm.title,
+		description: fm.description,
+		stack: (fm.stack ?? []).join(', '),
+		project_status: fm.status ?? 'active',
+		repo_url: fm.repoUrl,
+		demo_url: fm.demoUrl,
+		article_slug: fm.articleSlug,
+		featured: fm.featured === true,
+		problem_statement: fm.problemStatement,
+		business_impact: fm.businessImpact,
+		before_after: fm.beforeAfter,
+		body: toPortableText(body, { hardBreaks: false }),
+	}),
+}));
+
+const seed = {
+	$schema: 'https://emdashcms.com/seed.schema.json',
+	version: '1',
+	meta: {
+		name: 'anthony.id',
+		description: 'Content model for www.anthony.id: posts (/blog/<slug>) and projects (/projects/<slug>).',
+		author: 'Anthony Christmantoro',
+	},
+	settings: {
+		title: 'Anthony Christmantoro',
+		tagline: 'Growth marketing measured in incremental revenue',
+		url: 'https://www.anthony.id',
+		timezone: 'Asia/Jakarta',
+		dateFormat: 'MMM d, yyyy',
+	},
+	collections: [
+		{
+			slug: 'posts',
+			label: 'Posts',
+			labelSingular: 'Post',
+			description: 'Writing under /blog/<slug>.',
+			icon: 'article',
+			supports: ['drafts', 'revisions', 'preview', 'search', 'seo'],
+			urlPattern: '/blog/{slug}',
+			titleField: 'title',
+			dateField: 'date',
+			fields: [
+				{ slug: 'title', label: 'Title', type: 'string', required: true, searchable: true },
+				{ slug: 'description', label: 'Description (list view and meta description)', type: 'text', required: true, searchable: true },
+				{ slug: 'date', label: 'Published date', type: 'datetime', required: true },
+				{ slug: 'updated', label: 'Last updated', type: 'datetime' },
+				{ slug: 'featured', label: 'Featured', type: 'boolean', defaultValue: false },
+				{ slug: 'hidden', label: 'Hidden: online but noindex, and left out of /blog, the homepage, RSS and the sitemap', type: 'boolean', defaultValue: false },
+				{ slug: 'body', label: 'Body', type: 'portableText', searchable: true },
+			],
+		},
+		{
+			slug: 'projects',
+			label: 'Projects',
+			labelSingular: 'Project',
+			description: 'Open-source projects under /projects/<slug>, listed on /stack.',
+			icon: 'code',
+			supports: ['drafts', 'revisions', 'preview'],
+			urlPattern: '/projects/{slug}',
+			titleField: 'title',
+			fields: [
+				{ slug: 'title', label: 'Title', type: 'string', required: true },
+				{ slug: 'description', label: 'Description', type: 'text', required: true },
+				{ slug: 'stack', label: 'Stack (comma separated)', type: 'string' },
+				{ slug: 'project_status', label: 'Status', type: 'select', defaultValue: 'active', validation: { options: ['active', 'wip', 'archived'] } },
+				{ slug: 'repo_url', label: 'Repository URL', type: 'url' },
+				{ slug: 'demo_url', label: 'Demo URL', type: 'url' },
+				{ slug: 'article_slug', label: 'Related post slug', type: 'string' },
+				{ slug: 'featured', label: 'Featured', type: 'boolean', defaultValue: false },
+				{ slug: 'problem_statement', label: 'The problem', type: 'text' },
+				{ slug: 'business_impact', label: 'Business impact', type: 'text' },
+				{ slug: 'before_after', label: 'Before → after (one pair per sentence, "before → after")', type: 'text' },
+				{ slug: 'body', label: 'Body', type: 'portableText' },
+			],
+		},
+	],
+	taxonomies: [
+		{
+			name: 'tag',
+			label: 'Tags',
+			labelSingular: 'Tag',
+			hierarchical: false,
+			collections: ['posts'],
+			terms: [...tagLabels].sort().map(([slug, label]) => ({ slug, label })),
+		},
+	],
+	content: { posts, projects },
+};
+
+writeFileSync(join(root, 'seed/seed.json'), JSON.stringify(seed, null, '\t') + '\n');
+const blockTypes = {};
+for (const e of [...posts, ...projects]) for (const b of e.data.body ?? []) blockTypes[b._type] = (blockTypes[b._type] ?? 0) + 1;
+console.log(`seed/seed.json: ${posts.length} posts (${posts.filter((p) => p.data.hidden).length} hidden), ${projects.length} projects, ${tagLabels.size} tags`, blockTypes);

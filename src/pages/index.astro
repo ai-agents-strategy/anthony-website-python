@@ -1,6 +1,5 @@
 ---
 // @lat: [[pages#/]]
-import { getCollection } from 'astro:content';
 import HeadMeta from '../components/HeadMeta.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
@@ -9,10 +8,12 @@ import LiftCalculator from '../components/LiftCalculator.astro';
 import { BOOK_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
 import '../styles/home.css';
 
-const posts = (await getCollection('posts'))
-	.filter((p) => !p.data.draft)
-	.sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf())
-	.slice(0, 5);
+import { getListedPosts } from '../lib/content';
+
+// Rendered on the Worker so the latest posts from EmDash show without a rebuild.
+export const prerender = false;
+
+const posts = (await getListedPosts()).slice(0, 5);
 
 
 const personSchema = {
