@@ -2,16 +2,17 @@
 
 Personal brand website for "Python for Marketing" — Anthony's public identity, writing, and open-source work.
 
-Built with Astro (static output), Markdown/MDX content collections, and deployed via GitHub Actions to GitHub Pages.
+Built with Astro 7 on Cloudflare Workers, with EmDash as the CMS for posts and projects. See [[deployment]] and [[content-collections]].
 
-Site URL configured in `astro.config.mjs` as `https://anthony.id`. No base path — assumes custom domain. GitHub repo: `christmantoro/anthony-id`.
+Site URL configured in `astro.config.mjs` as `https://www.anthony.id`. No base path.
 
 ## Stack
 
 Core dependencies and their roles in the build.
 
 - **Astro** — static site generator, content collections, zero-JS by default
-- **MDX** — enabled via `@astrojs/mdx` for interactive content later
+- **EmDash** — CMS for posts and projects (`emdash`, `@emdash-cms/cloudflare`), admin at `/_emdash/admin`
+- **Cloudflare adapter** — `@astrojs/cloudflare`; server-rendered pages and the admin run on the Worker
 - **Sitemap** — auto-generated via `@astrojs/sitemap`
 - **Atkinson font** — loaded locally via `astro/config` font API, woff files in `src/assets/fonts/`
 

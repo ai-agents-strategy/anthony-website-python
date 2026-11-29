@@ -9,7 +9,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "deploy": "npm run build && wrangler deploy",
+    "seed": "node scripts/emdash-import/build-seed.mjs && emdash seed seed/seed.json --validate"
   },
   "dependencies": {
     "@astrojs/cloudflare": "14.4.8",

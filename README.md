@@ -20,8 +20,8 @@ Requires Node 22.12 or newer.
 ```sh
 npm install
 npm run dev       # http://localhost:4321
-npm run build     # static output in ./dist
-npm run preview   # serve ./dist locally
+npm run build     # dist/client (static) + dist/server (Worker)
+npm run deploy    # build and upload to Cloudflare Workers
 ```
 
 ## Project layout
@@ -30,15 +30,16 @@ npm run preview   # serve ./dist locally
 src/
   pages/            routes (index.astro is the homepage)
   components/       Header, Footer, HeadMeta, LiftCalculator, ...
-  content/posts/    writing, Markdown/MDX
-  content/projects/ project pages
-  content.config.ts collection schemas (Zod)
+  lib/content.ts    posts and projects, read from EmDash
+  worker.ts         Worker entry: redirects, headers, setup gate
   lib/lift.js       funnel math shared by the server render and the browser
   scripts/          homepage behaviour: session, flow, lift, reveal
   styles/           tokens.css (design tokens), home.css, global.css
   data/             resume data for the /resume variants
 lat.md/             knowledge graph: what each page does and why
 public/             static files, llms.txt, robots.txt, OG image
+seed/seed.json      EmDash content model (and the first content)
+scripts/emdash-import/  builds the seed from the old markdown posts
 ```
 
 ## Design and motion
@@ -53,21 +54,7 @@ The motion follows three rules:
 
 ## Writing a post
 
-Add a `.md` or `.mdx` file to `src/content/posts/`:
-
-```yaml
----
-title: "Post title"
-description: "One sentence summary"
-publishedAt: 2026-11-28
-updatedAt: 2026-11-28   # optional
-tags: ["marketing-engineering"]
-featured: false
-draft: false            # drafts are built as noindex and left out of the sitemap
----
-```
-
-The URL is `/writing/<file-name>/`.
+Posts are written in the EmDash admin at `https://www.anthony.id/_emdash/admin` (passkey login). A published post is live at `/blog/<slug>/` at once, no deploy needed. Tick **Hidden** to keep a post online but noindex and out of every list, RSS and the sitemap.
 
 ## Documentation
 
@@ -79,7 +66,7 @@ npx lat.md check
 
 ## Deployment
 
-`npm run build` produces a fully static `dist/`, which Caddy serves on the production server. Pushing to `main` does not deploy by itself: the server pulls `main` and rebuilds.
+The site runs on Cloudflare Workers with EmDash (D1 + R2) as the CMS for posts and projects. `npm run deploy` builds and uploads it; pushing to `main` does not deploy by itself. Posts published in the EmDash admin are live without a deploy. See `lat.md/deployment.md`.
 
 ## License
 

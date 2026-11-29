@@ -64,7 +64,7 @@ function setupGate(request: Request, env: Env): Response | undefined {
 function withSecurityHeaders(request: Request, response: Response): Response {
 	if (new URL(request.url).pathname.startsWith('/_emdash/') || response.status === 101) return response;
 	const out = new Response(response.body, response);
-	for (const [k, v] of Object.entries(SECURITY_HEADERS)) if (!out.headers.has(k)) out.headers.set(k, v);
+	for (const [k, v] of Object.entries(SECURITY_HEADERS)) out.headers.set(k, v);
 	return out;
 }
 
@@ -78,6 +78,11 @@ export default {
 			url.hostname = CANONICAL_HOST;
 			return Response.redirect(url.toString(), 301);
 		}
+		// EmDash serves its own /sitemap.xml and /sitemap-<collection>.xml, which list hidden
+		// posts too. The site's sitemaps are /sitemap-index.xml (fixed pages + /sitemap-blog.xml),
+		// so /sitemap.xml redirects there, as it did before, and the EmDash ones are not served.
+		if (url.pathname === '/sitemap.xml') return Response.redirect(new URL('/sitemap-index.xml', url).toString(), 301);
+		if (/^\/sitemap-(posts|projects)\.xml$/.test(url.pathname)) return new Response('Not found', { status: 404 });
 		// Old post URLs (/writing/<slug>, renamed 2026-11-29). /writing itself is in _redirects.
 		if (url.pathname.startsWith('/writing/') && url.pathname.length > '/writing/'.length) {
 			url.pathname = `/blog/${url.pathname.slice('/writing/'.length)}`;

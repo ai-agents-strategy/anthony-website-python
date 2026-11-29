@@ -1,17 +1,37 @@
 # Deployment
 
-Static Astro build served by Caddy on Anthony's server; there is no CI deploy. Pushing to `main` changes nothing live until the server pulls and rebuilds.
+Since 2026-11-29 www.anthony.id runs on Cloudflare Workers with EmDash as the CMS (D1 database, R2 media). It is no longer a static folder served by Caddy.
 
-## Build
+## Build and deploy
 
-`npm run build` writes a fully static site to `./dist/`: HTML, CSS, a little homepage JS, the sitemap and the RSS feed.
+`npm run deploy` builds the site and uploads it with `wrangler deploy`. Pushing to `main` deploys nothing by itself.
 
-## Server
+The build needs Node ≥ 22.23.4 (Astro 7). On the server: `PATH=/opt/node-22.23.5/bin:$PATH`. Wrangler needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment; on the server they are in the key file named in the server's own notes (`lat search "anthony.id token" --dir /opt/ai`), never in this repo.
 
-The production checkout lives at `/opt/ai/customers/anthony-id/site`, and Caddy serves its `dist/` folder for `www.anthony.id`; the bare `anthony.id` redirects to `www`.
+`astro build` writes `dist/client/` (static files and prerendered pages, served by Workers Static Assets) and `dist/server/` (the Worker). `src/worker.ts` wraps Astro's handler: see [[deployment#Worker]].
 
-To deploy: `git pull --ff-only`, `npm ci`, `npm run build` in that checkout. The old GitHub Pages workflow was removed, and the repo has been public since 2026-11-28.
+## What renders where
 
-## Site URL
+Fixed pages (about, what-we-do, resume, …) are prerendered at build time, so changing them needs a deploy. Pages that read EmDash set `prerender = false` and render on the Worker, so a post published in the admin is live at once, with no deploy:
 
-`astro.config.mjs` sets `site: 'https://www.anthony.id'` with no `base`, so canonical URLs, the sitemap and RSS all use `www`.
+- `/` (latest posts), `/blog/`, `/blog/<slug>/`, `/projects/<slug>/`, `/stack/` (open-source list), `/rss.xml`, `/sitemap-blog.xml`.
+
+## EmDash
+
+The CMS runs on the same Worker at `/_emdash/admin` (passkey login, bound to www.anthony.id). Content model and first content: [[content-collections]].
+
+Bindings in `wrangler.jsonc`: `DB` (D1 `anthony-website`), `MEDIA` (R2 `anthony-website-media`), `SESSION` (KV), `EMDASH_ROOMS` (Durable Object for co-editing), a Cron Trigger every minute for scheduled publishing.
+
+## Worker
+
+`src/worker.ts` handles what static assets and Astro do not.
+
+- `anthony.id` → 301 to `https://www.anthony.id` (same path).
+- `/writing/<slug>` → 301 to `/blog/<slug>` (Astro writes a dynamic redirect as a looping `_redirects` rule, which Cloudflare refuses). Fixed renames (`/writing`, `/products`, `/consulting`) are Astro `redirects`, served from `_redirects`.
+- `/sitemap.xml` → 301 to `/sitemap-index.xml`; EmDash's own `/sitemap-posts.xml` and `/sitemap-projects.xml` return 404 because they would list hidden posts.
+- Security headers (nosniff, `X-Frame-Options: DENY`, referrer policy) on server-rendered pages; static files get them from `public/_headers`.
+- Setup gate: while the Worker secret `SETUP_KEY` is set, EmDash's setup endpoints only answer a browser that opened `/__setup?key=<SETUP_KEY>`, so nobody else can claim the first admin.
+
+## Domains
+
+`www.anthony.id` and `anthony.id` are Worker custom domains (`routes` in `wrangler.jsonc`), in the ChatAgent Cloudflare account. The old Caddy site block on the server is no longer reached.
