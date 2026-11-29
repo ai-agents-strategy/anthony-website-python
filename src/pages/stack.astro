@@ -42,7 +42,7 @@ const built: {
 		url: 'https://www.pseo.bot',
 		status: 'live',
 		what: 'Agentic SEO platform, formerly WhyRank. Search Console demand, topical maps, content coverage, indexing, AI-answer citations and an SEO task board, all exposed as MCP tools so agents do the work and people approve it. It grows its own site and several client sites.',
-		stack: ['Google Search Console API', 'DataForSEO', 'FastAPI', 'React + Plate editor', 'Astro + EmDash', 'Clerk OAuth MCP', 'Polar billing'],
+		stack: ['Google Search Console API', 'FastAPI', 'React + Plate editor', 'Astro + EmDash', 'Clerk OAuth MCP', 'Polar billing'],
 	},
 	{
 		name: 'Agent operations on It\'s a Plan',
@@ -60,7 +60,7 @@ const built: {
 		name: 'Lead enrichment and lookalikes',
 		status: 'internal',
 		what: 'Takes a company that already bought and finds similar companies, enriches them and scores fit. Now being folded into chatagent.so as an agent-ready layer.',
-		stack: ['Pydantic AI', 'Exa', 'Groq', 'Supabase', 'Memgraph graph DB', 'React'],
+		stack: ['Own research method', 'Graph database', 'React'],
 	},
 	{
 		name: 'YouTube growth hub',
@@ -87,7 +87,7 @@ const explored: { group: string; why: string; items: string[] }[] = [
 	{
 		group: 'Messaging and sales channels',
 		why: 'Where the deals actually happen.',
-		items: ['WhatsApp Business Platform', 'Click-to-WhatsApp Ads', 'Telegram Bot API', 'LinkedIn via HeyReach', 'Brevo email'],
+		items: ['WhatsApp Business Platform', 'Click-to-WhatsApp Ads', 'Telegram Bot API', 'LinkedIn', 'Email'],
 	},
 	{
 		group: 'Ad platforms',
@@ -97,22 +97,22 @@ const explored: { group: string; why: string; items: string[] }[] = [
 	{
 		group: 'Search and AI answers',
 		why: 'Demand that already exists, and whether AI answers cite you.',
-		items: ['Google Search Console API', 'DataForSEO', 'Octen', 'Exa', 'Tavily', 'Brave Search API'],
+		items: ['Google Search Console API', 'AI answer citation checks', 'Keyword and SERP data'],
 	},
 	{
-		group: 'Prospect and social data',
-		why: 'Who to talk to, and what they already say in public.',
-		items: ['Apollo', 'HeyReach', 'Monid', 'ScrapeCreators (27 social platforms)', 'Reddit API', 'YouTube Data API'],
+		group: 'Research before the first call',
+		why: 'Who to talk to, and what they already say in public. The method is my own, so the tools are not listed.',
+		items: ['Company and people research', 'Lookalike companies', 'Public social signals'],
 	},
 	{
 		group: 'Models',
 		why: 'The right model per job, routed and priced per client.',
-		items: ['Claude (Anthropic API, Claude Code)', 'OpenAI API', 'Ollama Cloud (GLM, DeepSeek, Kimi)', 'Groq', 'Pydantic AI'],
+		items: ['Claude (Anthropic API, Claude Code)', 'OpenAI API', 'Open-weight models'],
 	},
 	{
 		group: 'Agent infrastructure',
 		why: 'What makes agents safe to leave running.',
-		items: ['Model Context Protocol (MCP), server and client', 'LiteLLM gateway (spend per client)', 'Langfuse tracing and evals', 'Agent memory (vector + graph)', 'Memgraph', 'Hermes agent gateways'],
+		items: ['Model Context Protocol (MCP), server and client', 'AI spend tracked per client', 'Tracing and evals', 'Agent memory'],
 	},
 	{
 		group: 'Web and content',

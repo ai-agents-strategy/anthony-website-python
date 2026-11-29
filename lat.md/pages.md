@@ -8,7 +8,7 @@ Since 2026-11-28 every page except the resumes uses the Hallmark Terminal theme.
 
 ## /
 
-`src/pages/index.astro` — homepage, redesigned 2026-11-28 with Hallmark (Terminal theme). Positioning (2026-11-28, from Octen research): owner language first, the title as credential.
+`src/pages/index.astro` — homepage, redesigned 2026-11-28 with Hallmark (Terminal theme). Positioning (2026-11-28, from market research): owner language first, the title as credential.
 
 Terminal theme: dark green-cast ground, Martian Mono, one phosphor-green accent.
 
@@ -207,4 +207,4 @@ Starts from the personal brand bank (It's a Plan EXP Doc 217, section 4): the pr
 
 Sections: **Built** (products with honest status Live / Internal / Experiment / Retired, one-line what + stack tags; Read.ad notes it began as the Meta Advertising Analysis Copilot, pSEO.bot that it was WhyRank), **Open source** (the `projects` collection, linking to `/projects/[slug]`, whose back link now points to `/stack`), **Integrations and tools I have run** (grouped by job, not vendor), **Tried and shut down** (what was retired and why), close with email/LinkedIn/GitHub. Linked from the main nav as "Stack".
 
-Rules: tool names and what was built only. No client names, no cost numbers, no internal URLs or subdomains, no competitors, no secret tool recipes (e.g. the BNI profile stack), never the AI-training partner. Person JSON-LD here uses `knowsAbout` for the specialist topics.
+Rules: tool names and what was built only. Research, enrichment, outbound and agent-ops vendors are never named (Anthony's secret recipe, 2026-11-29); those groups describe the capability instead. No client names, no cost numbers, no internal URLs or subdomains, no competitors, no secret tool recipes, never the AI-training partner. Person JSON-LD here uses `knowsAbout` for the specialist topics.
