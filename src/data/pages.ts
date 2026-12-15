@@ -21,11 +21,11 @@ export interface PageCopy {
 export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	home: {
 		name: 'Beranda',
-		title: 'Anthony Christmantoro, Strategic Technical Partner untuk Owner',
+		title: 'Anthony Christmantoro, Strategic Technical Partner untuk Family Business',
 		description:
-			'Saya bantu owner mengubah pengalaman jadi proses bisnis yang rapi, menentukan bagian untuk tim dan AI agent, sampai memilih vendor teknologi yang tepat.',
+			'Saya bantu owner family business mengubah cara kerja di kepala orang lama jadi sistem yang rapi, untuk tim dan AI agent, sampai memilih vendor yang tepat.',
 		heading: 'Pengalaman kamu, jadi sistem yang bisa dijalankan tim dan AI agent.',
-		intro: 'Saya Anthony, strategic technical partner untuk owner. Saya menerjemahkan cara kerja yang selama ini ada di kepala kamu jadi proses yang rapi, sampai memilih vendor teknologi yang tepat.',
+		intro: 'Saya Anthony. Saya membantu owner family business mengubah cara kerja yang selama ini ada di kepala orang lama jadi sistem yang rapi, sampai memilih vendor teknologi yang tepat.',
 		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},

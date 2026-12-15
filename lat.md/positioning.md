@@ -6,7 +6,9 @@ Changed on 2026-12-15: the site is in Indonesian and Anthony is Trainer and Cons
 
 ## Audience
 
-Business owners and directors in Indonesia who already have a sales team, above all second-generation owners of family businesses. They know process vocabulary, but daily work still runs on Excel, WhatsApp and memory.
+Business owners and directors in Indonesia who already have a sales team, above all owners of family businesses, whichever generation runs them.
+
+The generation limit (second generation only) was dropped on 2026-12-15. Use "family business" in labels, titles and headlines, and "bisnis keluarga" as a variation in running text. They know process vocabulary, but daily work still runs on Excel, WhatsApp and memory.
 
 ## Public identity
 
