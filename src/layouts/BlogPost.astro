@@ -87,15 +87,15 @@ const blogPostingSchema = {
 				background: rgb(var(--gray-light));
 				color: rgb(var(--gray-dark));
 				padding: 0.2em 0.6em;
-				border-radius: 0;
+				border-radius: var(--radius-s);
 				font-size: 0.8em;
 				text-decoration: none;
 			}
 			.article-cta {
-				background: var(--accent);
-				color: var(--color-accent-ink);
-				padding: 1.5em 2em;
-				border-radius: 0;
+				background: var(--color-deep);
+				color: var(--color-deep-ink);
+				padding: 2em 2.25em;
+				border-radius: var(--radius-card);
 				margin-top: 2.5em;
 			}
 			.article-cta h2 {
@@ -112,7 +112,7 @@ const blogPostingSchema = {
 				background: var(--color-paper-2);
 				color: var(--accent);
 				padding: 0.6em 1.4em;
-				border-radius: 0;
+				border-radius: var(--radius-pill);
 				text-decoration: none;
 				font-weight: 700;
 				display: inline-block;
@@ -151,18 +151,17 @@ const blogPostingSchema = {
 
 					{id ? (
 						<div class="article-cta">
-							<h2>Closing masih menunggu kamu turun tangan?</h2>
+							<h2>Cara kerjanya masih ada di kepala kamu?</h2>
 							<p>
-								Saya bantu owner merapikan proses sales dulu, dari chat masuk sampai closing. Setelah itu baru AI agent dipasang di bagian yang tepat.
+								Saya bantu owner mengubah pengalaman jadi proses yang rapi. Setelah itu baru kita tentukan bagian untuk tim, AI agent, dan vendor.
 							</p>
-							<a href="/contact">Ceritakan proses sales kamu →</a>
+							<a href="/contact">Ceritakan proses kamu →</a>
 						</div>
 					) : (
 						<div class="article-cta">
 							<h2>Does your business still depend on you?</h2>
 							<p>
-								I am a trainer and consultant in Agentic BPM. I help owners fix one process first, then put AI agents
-								where they fit, and measure the result.
+								I am a technical founder. I help owners turn their experience into a clear process first, then decide what the team, AI agents and vendors should do.
 							</p>
 							<a href="/contact">Start a conversation →</a>
 						</div>

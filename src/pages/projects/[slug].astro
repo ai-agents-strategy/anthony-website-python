@@ -45,7 +45,7 @@ if (!project) return Astro.rewrite('/404');
 			.status-badge {
 				font-size: 0.78em;
 				padding: 0.2em 0.6em;
-				border-radius: 0;
+				border-radius: var(--radius-s);
 			}
 			.status-active { background: var(--color-accent-wash); color: var(--color-accent); }
 			.status-wip { background: var(--color-accent-wash); color: var(--color-ink-2); }
@@ -59,7 +59,7 @@ if (!project) return Astro.rewrite('/404');
 				background: rgb(var(--gray-light));
 				color: rgb(var(--gray-dark));
 				padding: 0.15em 0.5em;
-				border-radius: 0;
+				border-radius: var(--radius-s);
 				font-size: 0.78em;
 			}
 			.desc {
@@ -86,7 +86,7 @@ if (!project) return Astro.rewrite('/404');
 			}
 			.impact-section {
 				background: rgb(var(--gray-light), 0.4);
-				border-radius: 0;
+				border-radius: var(--radius-s);
 				padding: 1.5em 2em;
 				margin: 2em 0;
 			}
@@ -151,7 +151,7 @@ if (!project) return Astro.rewrite('/404');
 				background: var(--accent);
 				color: var(--color-accent-ink);
 				padding: 1.5em 2em;
-				border-radius: 0;
+				border-radius: var(--radius-s);
 				margin-top: 2.5em;
 			}
 			.cta-box h2 {
@@ -168,7 +168,7 @@ if (!project) return Astro.rewrite('/404');
 				background: var(--color-paper-2);
 				color: var(--accent);
 				padding: 0.6em 1.4em;
-				border-radius: 0;
+				border-radius: var(--radius-s);
 				text-decoration: none;
 				font-weight: 700;
 				display: inline-block;

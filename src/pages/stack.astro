@@ -149,7 +149,7 @@ const personSchema = {
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'Trainer & Konsultan Agentic BPM',
+	jobTitle: 'Technical Founder, Trainer & Konsultan Agentic BPM',
 	knowsAbout: [
 		'Agentic Business Process Management',
 		'WhatsApp Business Platform',
@@ -177,9 +177,7 @@ const copy = await getPageCopy('stack');
 		/>
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 		<style>
-			body {
-				background: var(--color-paper-2);
-			}
+			
 			main {
 				max-width: min(46em, calc(100% - 2em));
 				box-sizing: border-box;
@@ -192,9 +190,8 @@ const copy = await getPageCopy('stack');
 				margin-bottom: 0.6em;
 			}
 			h2 {
-				font-size: 1.05em;
-				color: rgb(var(--gray));
-				margin: 0 0 1.2em;
+				font-size: 1.6em;
+				margin: 0 0 0.8em;
 			}
 			hr {
 				border: 0;
@@ -234,7 +231,7 @@ const copy = await getPageCopy('stack');
 				font-size: 0.75em;
 				font-weight: 700;
 				padding: 0.15em 0.55em;
-				border-radius: 0;
+				border-radius: var(--radius-s);
 				border: 1px solid currentColor;
 			}
 			.status-live { color: var(--color-accent); }
@@ -253,7 +250,7 @@ const copy = await getPageCopy('stack');
 				font-size: 0.82em;
 				padding: 0.2em 0.6em;
 				background: rgb(var(--gray-light) / 0.5);
-				border-radius: 0;
+				border-radius: var(--radius-s);
 			}
 			.groups {
 				display: grid;

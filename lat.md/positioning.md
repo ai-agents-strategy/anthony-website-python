@@ -12,8 +12,9 @@ Business owners and directors in Indonesia who already have a sales team, above 
 
 Who Anthony is, what he promises and how he sounds.
 
-- Title: **Trainer & Konsultan Agentic BPM**
-- Headline: **"Sales jalan tanpa semua harus kamu kejar."**
+- Title: **Technical Founder**, with Trainer & Konsultan Agentic BPM as the service description (Anthony, 2026-12-15)
+- Core idea: he translates and bridges. The owner's experience becomes a clear process, the process becomes a system for team and AI agents, and vendor proposals become business language.
+- Headline: **"Pengalaman kamu, jadi sistem yang bisa dijalankan tim dan AI agent."**
 - Promise: find where leads are lost, fix the sales process, then put AI agents where they fit, and measure against the baseline.
 - Example: chatagent.so shows such a process running. Always say it is his own product and that another CRM works too. anthony.id is about redesigning the sales process, chatagent.so about the software.
 - Principle: agent last. A process must make sense on paper, without AI, before an agent is designed.
@@ -22,7 +23,9 @@ Who Anthony is, what he promises and how he sounds.
 
 ## Offer
 
-Two offers, no prices on the site: training for owners and teams, and consulting on one leak in the sales process at a time.
+Three offers, no prices on the site: training for owners and teams, help with choosing a technology vendor, and consulting on one leak in the sales process at a time.
+
+Vendor advice carries a disclosure: he owns chatagent.so and co-founded Pipeline, says so up front when either is an option, and always gives the owner other choices to compare.
 
 Technical building is not Anthony's offer. The client's own IT team or vendor can do it, or Pipeline; the site says that he co-founded Pipeline.
 

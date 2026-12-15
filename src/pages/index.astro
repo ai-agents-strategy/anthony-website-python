@@ -21,22 +21,40 @@ const personSchema = {
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'Trainer & Konsultan Agentic BPM',
+	jobTitle: 'Technical Founder, Trainer & Konsultan Agentic BPM',
 	description:
-		'Training dan konsultasi proses sales dengan AI agent untuk owner bisnis di Indonesia.',
+		'Technical founder yang membantu owner mengubah pengalaman jadi proses bisnis, AI agent, dan pilihan vendor yang tepat.',
 	knowsAbout: ['Agentic Business Process Management', 'Agentic sales process management', 'Sales process', 'Business process improvement', 'Process redesign', 'Incremental revenue', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
 	sameAs: [GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL],
 };
 
-const steps = [
-	{ cmd: 'training', title: 'Training', line: 'Owner dan tim sales memetakan prosesnya sendiri, menemukan di mana lead hilang, lalu membagi kerja antara orang dan agent.' },
-	{ cmd: 'konsultasi', title: 'Konsultasi', line: 'Kita ambil satu kebocoran, cari penyebabnya, rapikan alurnya, lalu bandingkan angkanya.' },
-	{ cmd: 'framework --open', title: 'Framework terbuka', line: 'Metodenya saya buka di GitHub: 12 tahap, daftar pertanyaan, dan worksheet. Kamu bebas memakainya.' },
+const roles = [
+	{ title: 'Menerjemahkan', line: 'Saya menggali cara kamu mengambil keputusan, lalu menuliskannya jadi aturan dan langkah yang dipahami tim.', get: 'Pengalaman kamu tidak hilang saat kamu tidak di tempat.' },
+	{ title: 'Merancang', line: 'Saya menyusun prosesnya: siapa memegang apa, mana yang disiapkan AI agent, dan mana yang tetap diputuskan orang.', get: 'Tim tahu tugasnya. Agent tahu batasnya.' },
+	{ title: 'Memilih vendor', line: 'Saya menerjemahkan proposal teknis ke bahasa bisnis, dan menyiapkan pertanyaan yang perlu dijawab vendor.', get: 'Kamu memutuskan dengan paham, bukan dengan menebak.' },
+];
+
+// Example numbers, labelled as such on the page.
+const funnel = [
+	{ label: 'Lead masuk', n: 500 },
+	{ label: 'Di-follow-up', n: 200, leak: '300 lead tidak pernah dihubungi' },
+	{ label: 'Dikirimi penawaran', n: 60, leak: '140 berhenti sebelum penawaran' },
+	{ label: 'Closing', n: 15, leak: '45 penawaran didiamkan' },
+];
+
+const vendorQuestions = [
+	'Masalah bisnis mana yang selesai, dan diukur dengan angka apa?',
+	'Data pelanggan disimpan di mana, dan bisa diekspor kalau kita berhenti?',
+	'Biaya apa yang muncul setelah tahun pertama?',
+	'Siapa di tim kita yang bisa menjalankannya tanpa vendor?',
 ];
 
 // Meta, H1, intro and primary button come from EmDash (`pages/home`), see src/lib/pages.ts.
 export const prerender = false;
 const copy = await getPageCopy('home');
+// The part of the H1 after the first comma carries the accent colour.
+const [h1Lead, ...h1Rest] = copy.heading.split(', ');
+const h1Accent = h1Rest.join(', ');
 ---
 
 <!doctype html>
@@ -48,8 +66,7 @@ const copy = await getPageCopy('home');
 		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<script is:inline>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){var h=document.documentElement;h.classList.add("js-motion");setTimeout(function(){h.classList.add("motion-done")},9000)}</script>
-		<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet" />
+		<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
 		<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 	</head>
 	<body>
@@ -59,139 +76,157 @@ const copy = await getPageCopy('home');
 			<section class="hero">
 				<div class="container">
 					<div class="hero-text">
-						<h1>{copy.heading}</h1>
+						<p class="badge">Technical Founder</p>
+						<h1>{h1Lead}{h1Accent && <>, <span class="hl">{h1Accent}</span></>}</h1>
 						<p class="lead">{copy.intro}</p>
 						<p class="actions">
 							<a class="btn btn--primary" href={copy.ctaUrl}>{copy.ctaLabel}</a>
-							<a class="btn btn--secondary" href="/what-we-do">Lihat cara kerjanya</a>
+							<a class="btn btn--secondary" href="/what-we-do">Lihat layanannya</a>
 						</p>
 					</div>
-					<figure class="session well" aria-label="Contoh: membaca proses sales, dari lead yang hilang sampai perbaikannya">
-						<figcaption class="session-head"><span>anthony@ubuntu:~/sales-kamu</span><span>angka contoh</span></figcaption>
-<pre><span class="ln cmd"><span class="prompt">~ $</span> proses cek <span class="arg">--nama follow-up-lead</span></span>
-<span class="ln"><span class="out">  lead masuk       500 / bulan</span></span>
-<span class="ln"><span class="out">  di-follow-up     40%</span></span>
-<span class="ln"><span class="out">  tidak disentuh   300 lead</span></span>
-
-<span class="ln cmd"><span class="prompt">~ $</span> proses cari <span class="arg">--akar-masalah</span></span>
-<span class="ln"><span class="out">  lead masuk tanpa penanggung jawab</span></span>
-<span class="ln"><span class="out">  follow-up bergantung pada ingatan</span></span>
-
-<span class="ln cmd"><span class="prompt">~ $</span> proses rombak <span class="arg">--agent paling-akhir</span></span>
-<span class="ln"><span class="out">  1. aturan pembagian lead</span></span>
-<span class="ln"><span class="out">  2. agent menyiapkan follow-up</span></span>
-<span class="ln"><span class="ok">  3. sales menyetujui, lalu kirim</span></span>
-<span class="ln cmd"><span class="prompt">~ $</span> <span class="caret" aria-hidden="true"></span></span></pre>
+					<figure class="bridge" aria-label="Contoh: dari pengalaman owner, jadi proses, lalu dibagi ke tim, AI agent, dan vendor">
+						<div class="bridge-step bridge-step--head">
+							<p class="bridge-label">Di kepala kamu</p>
+							<p class="say">“Lead dari pameran harus ditelepon hari itu juga.”</p>
+							<p class="say">“Pelanggan lama boleh dikasih tempo.”</p>
+						</div>
+						<div class="bridge-step bridge-step--card">
+							<p class="bridge-label">Jadi proses yang rapi</p>
+							<ol>
+								<li><span>Lead pameran masuk</span><span>telepon hari yang sama</span></li>
+								<li><span>Order pelanggan lama</span><span>tempo sesuai aturan</span></li>
+								<li><span>Di luar aturan</span><span>baru tanya owner</span></li>
+							</ol>
+						</div>
+						<div class="bridge-step bridge-step--who">
+							<p class="bridge-label">Dijalankan bersama</p>
+							<ul>
+								<li><strong>Tim</strong><span>bicara dan closing</span></li>
+								<li><strong>AI agent</strong><span>mencatat, mengingatkan</span></li>
+								<li><strong>Vendor</strong><span>menyediakan alatnya</span></li>
+							</ul>
+						</div>
 					</figure>
 				</div>
 			</section>
 
-			<section class="section section--l" aria-labelledby="diff-h">
+			<section class="section" aria-labelledby="roles-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="diff-h">Chat masuk setiap hari. Closing masih menunggu kamu.</h2>
+						<h2 id="roles-h">Kamu paham bisnisnya. <span class="hl">Saya menjembatani ke sistemnya.</span></h2>
+						<p>Saya pernah memegang P&amp;L agency, dan saya membangun produk saya sendiri. Jadi saya mengerti bahasa owner dan bahasa orang teknis.</p>
+					</div>
+					<ol class="roles" data-reveal>
+						{roles.map((r) => (
+							<li class="card">
+								<h3>{r.title}</h3>
+								<p>{r.line}</p>
+								<p class="get">{r.get}</p>
+							</li>
+						))}
+					</ol>
+				</div>
+			</section>
+
+			<section class="section section--tint" aria-labelledby="diff-h">
+				<div class="container">
+					<div class="head" data-reveal>
+						<h2 id="diff-h">Kalau kamu libur, <span class="hl">apa yang ikut berhenti?</span></h2>
 						<p>
-							Kalau penjualan berhenti saat kamu libur, yang kamu punya baru pekerjaan, belum bisnis. Itu pelajaran
-							Michael E. Gerber di <cite>The E-Myth Revisited</cite>. Jalan keluarnya: bangun sistemnya.
+							Bisnis yang hanya jalan saat kamu ada sebenarnya masih sebuah pekerjaan. Itu pelajaran Michael E. Gerber di
+							<cite>The E-Myth Revisited</cite>. Jalan keluarnya: bangun sistemnya.
 						</p>
 					</div>
-					<div class="diff well" data-reveal>
-						<div class="diff-head"><span>--- a/bergantung-pada-owner</span><span>+++ b/dijalankan-proses</span></div>
-						<ol data-stagger>
-							<li class="hunk"><span class="sign"></span><span>@@ satu minggu di tim sales kamu @@</span></li>
-							<li class="del"><span class="sign">-</span><span>setiap harga dan diskon menunggu owner</span></li>
-							<li class="del"><span class="sign">-</span><span>chat pelanggan tercecer di HP masing-masing sales</span></li>
-							<li class="del"><span class="sign">-</span><span>follow-up bergantung pada ingatan</span></li>
-							<li class="add"><span class="sign">+</span><span>setiap lead punya satu penanggung jawab</span></li>
-							<li class="add"><span class="sign">+</span><span>agent menyiapkan follow-up, sales yang mengirim</span></li>
-							<li class="add"><span class="sign">+</span><span>owner tahu deal mana yang macet, tanpa bertanya</span></li>
-						</ol>
+					<div class="compare" data-reveal>
+						<div class="card card--before">
+							<h3>Sekarang</h3>
+							<ul>
+								<li>Setiap harga dan diskon menunggu kamu</li>
+								<li>Chat pelanggan tercecer di HP masing-masing sales</li>
+								<li>Follow-up bergantung pada ingatan</li>
+							</ul>
+						</div>
+						<div class="card card--after">
+							<h3>Setelah dirapikan</h3>
+							<ul>
+								<li>Aturan harga tertulis, kamu hanya memutuskan pengecualian</li>
+								<li>Setiap lead punya satu penanggung jawab</li>
+								<li>AI agent menyiapkan follow-up, sales yang mengirim</li>
+							</ul>
+						</div>
 					</div>
 				</div>
 			</section>
 
-			<section class="section" aria-labelledby="proof-h" data-flow>
+			<section class="section" aria-labelledby="sales-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="proof-h">Rapikan prosesnya dulu. Agent paling akhir.</h2>
-						<p>Kalau lead tidak jelas milik siapa, AI hanya membuat berantakannya lebih cepat. Jadi urutannya begini.</p>
+						<h2 id="sales-h">Kita mulai dari sales, <span class="hl">karena hasilnya paling cepat terlihat.</span></h2>
+						<p>Lead yang sudah kamu bayar sering hilang di antara chat masuk dan closing. Kita cari dulu di mana bocornya.</p>
 					</div>
-					<ol class="funnel">
-						<li>
-							<p class="stage">1. cari yang bocor</p>
-							<dl>
-								<div data-log="60% lead tidak pernah di-follow-up"><dt>masalah</dt><dd>di tahap mana lead hilang</dd></div>
-								<div data-log="lead masuk tanpa penanggung jawab"><dt>akar</dt><dd>kenapa itu terjadi, dengan bukti</dd></div>
-							</dl>
-						</li>
-						<li>
-							<p class="stage">2. rapikan prosesnya</p>
-							<dl>
-								<div data-log="lead masuk, kualifikasi, pembagian, follow-up"><dt>sekarang</dt><dd>cara kerja tim yang sebenarnya</dd></div>
-								<div data-log="satu aturan pembagian, satu standar follow-up"><dt>baru</dt><dd>lebih sedikit langkah, aturannya jelas</dd></div>
-							</dl>
-						</li>
-						<li>
-							<p class="stage">3. pasang agent</p>
-							<dl>
-								<div data-log="agent menyiapkan follow-up, sales menyetujui"><dt>agent</dt><dd>kerjakan yang berulang, sales yang closing</dd></div>
-								<div data-log="waktu respons dan conversion dibandingkan dengan baseline"><dt>ukur</dt><dd>bandingkan dengan angka sebelumnya</dd></div>
-							</dl>
-						</li>
-					</ol>
-					<p class="trace" aria-hidden="true"><span>masalah</span><span class="line"><span class="fill"></span></span><span>hasil</span></p>
-					<div class="run well">
-						<div class="run-head"><span>$ proses jalankan --contoh</span><button type="button" class="run-replay">ulangi</button></div>
-						<p class="run-log">[6/6] ukur  waktu respons dan conversion dibandingkan dengan baseline</p>
-					</div>
+					<figure class="leak card" data-reveal>
+						<figcaption>Proses sales satu bulan <span>angka contoh</span></figcaption>
+						<ol>
+							{funnel.map((f) => (
+								<li>
+									<span class="leak-label">{f.label}</span>
+									<span class="leak-track"><span class="leak-bar" style={`width:${(f.n / funnel[0].n) * 100}%`}></span></span>
+									<span class="leak-n">{f.n}</span>
+									{f.leak && <span class="leak-note">{f.leak}</span>}
+								</li>
+							))}
+						</ol>
+					</figure>
 					<p class="figures-note">
-						Mau lihat contohnya? Saya membangun <a href="https://www.chatagent.so/id/">chatagent.so</a>, aplikasi sales untuk
-						tim yang jualan lewat WhatsApp. Di sana kamu bisa melihat chat, follow-up, dan deal dalam satu alur. Itu produk
-						saya sendiri. Kalau kamu sudah punya CRM lain, metodenya tetap bisa dipakai.
+						Mau lihat proses seperti ini berjalan? Saya membangun <a href="https://www.chatagent.so/id/">chatagent.so</a>,
+						aplikasi sales untuk tim yang jualan lewat WhatsApp. Itu produk saya sendiri. Kalau kamu sudah punya CRM lain,
+						metodenya tetap bisa dipakai.
 					</p>
 				</div>
 			</section>
 
 			<LiftCalculator />
 
-			<section class="section section--l" aria-labelledby="build-h">
-				<div class="container">
-					<div class="head" data-reveal>
-						<h2 id="build-h">Cara kita bekerja sama.</h2>
-						<p>Mulai dari satu kebocoran. Alatnya dipilih belakangan.</p>
+			<section class="section" aria-labelledby="vendor-h">
+				<div class="container vendor">
+					<div class="vendor-text" data-reveal>
+						<h2 id="vendor-h">Vendor bicara fitur. <span class="hl">Kamu butuh jawaban.</span></h2>
+						<p>Demo selalu terlihat bagus. Yang sulit adalah tahu apa yang harus ditanyakan. Saya duduk di sisi kamu, dan menerjemahkan jawabannya.</p>
+						<div class="neutral">
+							<h3>Soal produk saya sendiri</h3>
+							<p>Saya punya chatagent.so dan ikut mendirikan Pipeline. Kalau keduanya masuk pilihan, saya bilang di depan, dan kamu tetap mendapat pembanding lain.</p>
+						</div>
 					</div>
-					<ol class="rows" data-reveal data-stagger>
-						{steps.map((st) => (
-							<li>
-								<span class="cmd"><span class="prompt">$ </span>{st.cmd}</span>
-								<p><strong>{st.title}.</strong> {st.line}</p>
-							</li>
-						))}
-					</ol>
-					<p class="more"><a href="/what-we-do">Detail training dan konsultasi</a> · <a href={ABPM_REPO_URL}>Buka framework di GitHub</a></p>
+					<div class="card asks" data-reveal>
+						<h3>Empat pertanyaan sebelum tanda tangan</h3>
+						<ol>{vendorQuestions.map((q) => <li>{q}</li>)}</ol>
+					</div>
 				</div>
 			</section>
 
-			<section class="section statement" aria-label="Prinsip kerja">
-				<div class="container" data-reveal>
-					<p>Agent mengerjakan yang berulang. <span class="muted">Tim kamu yang closing.</span></p>
-				</div>
-			</section>
-
-			<section class="section" aria-labelledby="fit-h">
+			<section class="section section--tint" aria-labelledby="fit-h">
 				<div class="container">
 					<div class="head" data-reveal>
 						<h2 id="fit-h">Untuk siapa ini.</h2>
+						<p>Metodenya <a href={ABPM_REPO_URL}>terbuka di GitHub</a>. Kamu bisa memakainya sendiri, atau kita kerjakan bersama.</p>
 					</div>
-					<table class="fit" data-reveal>
-						<thead class="visually-hidden"><tr><th scope="col">tanda</th><th scope="col">bisnis kamu</th></tr></thead>
-						<tbody>
-							<tr><td>--cocok</td><td>Kamu owner dan sudah punya tim sales, tapi masih ikut mengejar deal.</td></tr>
-							<tr><td>--cocok</td><td>Kamu generasi kedua dan ingin merapikan cara jualan yang diwariskan.</td></tr>
-							<tr><td>--cocok</td><td>Data lead tersebar di WhatsApp, Excel, dan ingatan sales.</td></tr>
-							<tr class="no"><td>--belum-cocok</td><td>Kamu ingin beli AI dulu, baru mencari masalahnya.</td></tr>
-						</tbody>
-					</table>
+					<div class="compare" data-reveal>
+						<div class="card card--after">
+							<h3>Cocok</h3>
+							<ul>
+								<li>Kamu owner dan sudah punya tim, tapi keputusan masih kembali ke kamu</li>
+								<li>Kamu generasi kedua dan ingin merapikan cara kerja yang diwariskan</li>
+								<li>Kamu sedang memilih software atau vendor AI</li>
+							</ul>
+						</div>
+						<div class="card card--before">
+							<h3>Belum cocok</h3>
+							<ul>
+								<li>Kamu ingin beli AI dulu, baru mencari masalahnya</li>
+								<li>Belum ada orang di tim yang bisa memegang prosesnya</li>
+							</ul>
+						</div>
+					</div>
 				</div>
 			</section>
 
@@ -219,16 +254,15 @@ const copy = await getPageCopy('home');
 			}
 			<section class="closing" aria-label="Jadwalkan obrolan">
 				<div class="container">
-				<p class="close">Sebelum menambah lead, cari dulu di mana yang lama hilang.</p>
-				<p class="actions">
-					<a class="btn btn--primary" href={BOOK_URL}>Ngobrol 30 menit</a>
-					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Kirim email</a>
-				</p>
-				<div class="fun-fact well">
-					<p><span class="prompt">~ $</span> cat fun-fact.txt</p>
-					<p>Orang marketing yang memakai Ubuntu dan bekerja di terminal setiap hari.</p>
+					<div class="closing-box">
+						<h2>Bawa satu proses yang hanya kamu yang paham.</h2>
+						<p>Dalam 30 menit kita lihat bagian mana yang bisa dituliskan, dan mana yang memang perlu kamu.</p>
+						<p class="actions">
+							<a class="btn btn--light" href={BOOK_URL}>Ngobrol 30 menit</a>
+							<a class="btn btn--ghost" href={`mailto:${EMAIL}`}>Kirim email</a>
+						</p>
+					</div>
 				</div>
-			</div>
 			</section>
 			{copy.body.length > 0 && (
 				<section class="page-extra">

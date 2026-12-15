@@ -4,28 +4,26 @@ All pages live in `src/pages/`. Static output — no SSR.
 
 **Indonesian since 2026-12-15.** Every commercial page, the header, footer, 404, RSS and calculator are Indonesian (`lang="id"`) at the same URLs as before, so indexed addresses did not change. Every page carries one message: fix the process first, agents last, as Trainer and Consultant in Agentic BPM ([[positioning]]). English posts keep `/blog/`; Indonesian posts are at `/id/blog/`, which the footer and homepage link to. `/learn`, `/newsletter`, `/case-studies`, `/projects` and the resumes are still English. `/learn` and `/newsletter` are parked: noindex, out of the footer and the sitemap.
 
-Since 2026-11-28 every page except the resumes uses the Hallmark Terminal theme. `src/styles/global.css` imports `tokens.css` and maps the legacy `--black`, `--gray*` and `--accent` variables to the Terminal palette as RGB triples. Pages use token colours only: no literal hex, no shadows, square corners, no tracked-caps labels, no opacity-0 entrance animations. The header wordmark reads `anthony.id` and the nav links are lowercase. Resume and ATS pages keep their own light print styles.
+Light theme since 2026-12-15 (Anthony found the dark Terminal theme too dark): warm white ground, near-black ink, one deep green accent, Hanken Grotesk, rounded cards with a soft shadow, pill buttons, and one dark block per page at most. The direction came from a reference site; its colours, fonts and layout were not copied. `src/styles/global.css` imports `tokens.css` and maps the legacy `--black`, `--gray*` and `--accent` variables to the palette as RGB triples. Pages use token colours only. Resume and ATS pages keep their own print styles.
 
 ## /
 
-`src/pages/index.astro` — homepage, redesigned 2026-11-28 with Hallmark (Terminal theme). Positioning (2026-11-28, from market research): owner language first, the title as credential.
-
-Terminal theme: dark green-cast ground, Martian Mono, one phosphor-green accent.
+`src/pages/index.astro` — homepage. Message: a technical founder who bridges the owner's experience to a running system, see [[positioning]].
 
 The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. It uses the shared `Header` and `Footer` like every other page; see [[pages#Shared header and footer]].
 
 Sections (Agentic BPM version, 2026-12-15):
-1. **Hero** — "Sales jalan tanpa semua harus kamu kejar." Beside it a typed shell session, labelled "angka contoh", that reads the lead follow-up process from lost leads to the fix.
-2. **Chat masuk setiap hari. Closing masih menunggu kamu.** — credits Gerber's *The E-Myth Revisited*; a unified diff from owner-dependent to process-run sales.
-3. **Rapikan prosesnya dulu. Agent paling akhir.** — three steps (cari yang bocor, rapikan prosesnya, pasang agent) as a six-step sample run (see [[pages#/#Homepage motion]]), then chatagent.so as the disclosed example.
-4. **Berapa yang bisa kembali dari lead yang sudah ada?** — the lift calculator, see [[pages#/#Lift calculator]].
-5. **Cara kita bekerja sama** — training, konsultasi, open framework.
-6. **Statement** — "Agent mengerjakan yang berulang. Tim kamu yang closing."
-7. **Untuk siapa ini** — a `--cocok` / `--belum-cocok` table.
+1. **Hero** — badge "Technical Founder", the H1 (the part after the first comma is green) and the bridge figure: what the owner says → a written process → team, AI agent and vendor. A photo of Anthony can join it later.
+2. **Kamu paham bisnisnya. Saya menjembatani ke sistemnya.** — three roles: menerjemahkan, merancang, memilih vendor.
+3. **Kalau kamu libur, apa yang ikut berhenti?** — credits Gerber's *The E-Myth Revisited*; two cards, now and after.
+4. **Kita mulai dari sales** — a leak chart with example numbers, then chatagent.so as the disclosed example.
+5. **Berapa yang bisa kembali dari lead yang sudah ada?** — see [[pages#/#Lift calculator]].
+6. **Vendor bicara fitur. Kamu butuh jawaban.** — four questions to ask a vendor and the disclosure about his own companies.
+7. **Untuk siapa ini** — fit and not a fit.
 8. **Tulisan** — latest 5 Indonesian posts.
-9. **Closing** — "Sebelum menambah lead, cari dulu di mana yang lama hilang."
+9. **Closing** — "Bawa satu proses yang hanya kamu yang paham."
 
-No prices. Person JSON-LD jobTitle is "Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
+No prices. Person JSON-LD jobTitle is "Technical Founder, Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
 
 ### Lift calculator
 
@@ -35,17 +33,13 @@ Math in [[src/lib/lift.js#compute]]: leads × meeting rate × close rate × orde
 
 ### Homepage motion
 
-Motion borrowed from the pSEO.bot website (Flow, reveal, how-it-works patterns), all in `src/scripts/`, loaded by [[src/scripts/home.js]].
+Plain CSS and one small script, [[src/scripts/home.js]]: sections fade in once on scroll, the leak bars grow, and the lift calculator tweens its numbers.
 
-- **Typed session** ([[src/scripts/session.js#init]]): the hero commands type character by character, outputs print after. Characters only change visibility, so no layout shift. An inline head script adds `.js-motion` and a 9 s `.motion-done` failsafe; click skips.
-- **Reveal**: `[data-reveal]` blocks fade up once; `[data-stagger]` children (diff lines, build rows) follow one by one, and removed diff lines get struck through.
-- **Funnel run** ([[src/scripts/flow.js#init]]): GSAP 3.13 (same version as pSEO.bot), imported only when the funnel nears the viewport. One sample lead walks the six steps with an `ad_id → invoice` progress line and a log line from each step's `data-log`; steps are clickable, replay restarts, off-screen pauses.
-
-Rule: reduced motion or no JS shows the finished state of every section.
+Rule: reduced motion or no JS shows the finished state of every section. The typed session and the GSAP funnel run were removed with the Terminal theme.
 
 ## Shared header and footer
 
-One `Header.astro` and one `Footer.astro` serve every page, homepage included, styled with Terminal tokens only so they work under `global.css` and `home.css`.
+One `Header.astro` and one `Footer.astro` serve every page, homepage included, styled with theme tokens only so they work under `global.css` and `home.css`.
 
 Header keeps only the most important destinations: `anthony.id`, karya (`/stack`), layanan (`/what-we-do`), ai & tim, and a green "Jadwalkan obrolan" button (`BOOK_URL` in `src/consts.ts`, cal.com/christmantoro/30-min). The current page is marked with `aria-current`. Under 60rem the links fold behind a "menu" button.
 

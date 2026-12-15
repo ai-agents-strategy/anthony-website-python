@@ -1,6 +1,6 @@
 export const SITE_TITLE = 'Anthony Christmantoro';
 export const SITE_DESCRIPTION =
-	'Saya bantu owner merapikan proses sales dulu, baru memasang AI agent di bagian yang tepat.';
+	'Technical founder yang membantu owner mengubah pengalaman jadi proses bisnis yang rapi, untuk tim dan AI agent.';
 export const SITE_AUTHOR = 'Anthony Christmantoro';
 export const GITHUB_URL = 'https://github.com/christmantoro';
 export const LINKEDIN_URL = 'https://linkedin.com/in/anthony-christmantoro';

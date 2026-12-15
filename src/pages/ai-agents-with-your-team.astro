@@ -41,7 +41,7 @@ const schema = JSON.stringify({
         '@type': 'Person',
         name: 'Anthony Christmantoro',
         url: SITE_URL,
-        jobTitle: 'Trainer & Konsultan Agentic BPM',
+        jobTitle: 'Technical Founder, Trainer & Konsultan Agentic BPM',
       },
       publisher: { '@type': 'Person', name: 'Anthony Christmantoro' },
       about: ['Adopsi AI', 'AI agent', 'Proses bisnis', 'WhatsApp'],
@@ -95,9 +95,11 @@ const schema = JSON.stringify({
         margin: 1.8em 0;
       }
       .split-card {
-        border: 1px solid rgb(var(--gray-light));
-        border-radius: 0;
-        padding: 1.3em 1.4em;
+        border: 1px solid var(--color-rule);
+        border-radius: var(--radius-card);
+        background: var(--color-card);
+        box-shadow: var(--shadow-card);
+        padding: 1.4em 1.5em;
       }
       .split-card h3 {
         margin: 0 0 0.6em 0;
@@ -117,10 +119,9 @@ const schema = JSON.stringify({
         font-size: 0.95em;
       }
       .rule {
-        border-left: 4px solid var(--accent);
-        background: rgb(var(--gray-light), 0.35);
-        padding: 1em 1.3em;
-        border-radius: 0 8px 8px 0;
+        background: var(--color-paper-2);
+        padding: 1.2em 1.4em;
+        border-radius: var(--radius-card);
         margin: 1.1em 0;
       }
       .rule strong {
@@ -190,19 +191,17 @@ const schema = JSON.stringify({
         color: rgb(var(--black));
       }
       .quote {
-        border-left: 3px solid var(--accent);
-        padding: 0.2em 0 0.2em 1.2em;
-        margin: 1.8em 0;
-        font-size: 1.08em;
-        line-height: 1.65;
-        color: rgb(var(--black));
-        font-style: italic;
+        margin: 1.6em 0;
+        font-size: 1.35em;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        line-height: 1.35;
+        color: var(--color-accent);
       }
       .cta-box {
         background: var(--color-paper-2);
-        border: 2px solid var(--accent);
-        border-radius: 0;
-        padding: 2em;
+        border-radius: var(--radius-card);
+        padding: 2.5em 2em;
         margin: 3em 0;
         text-align: center;
       }
@@ -214,7 +213,7 @@ const schema = JSON.stringify({
         background: var(--accent);
         color: var(--color-accent-ink);
         padding: 0.8em 2em;
-        border-radius: 0;
+        border-radius: var(--radius-pill);
         text-decoration: none;
         font-weight: 600;
         margin-top: 1em;

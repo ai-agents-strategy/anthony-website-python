@@ -20,7 +20,7 @@ const schema = JSON.stringify({
     name: 'Anthony Christmantoro',
     url: SITE_URL,
     sameAs: [YOUTUBE_URL],
-    jobTitle: 'Trainer & Konsultan Agentic BPM',
+    jobTitle: 'Technical Founder, Trainer & Konsultan Agentic BPM',
     worksFor: {
       '@type': 'Organization',
       name: 'ChatAgent',
@@ -158,8 +158,8 @@ const copy = await getPageCopy('youtube');
   .badge {
     display: inline-block;
     padding: 0.4rem 0.9rem;
-    border-radius: 0;
-    background: rgb(var(--accent));
+    border-radius: var(--radius-pill);
+    background: var(--color-accent);
     color: var(--color-accent-ink);
     font-size: 0.85rem;
     font-weight: 700;
@@ -182,7 +182,7 @@ const copy = await getPageCopy('youtube');
     align-items: center;
     justify-content: center;
     padding: 0.75rem 1.5rem;
-    border-radius: 0;
+    border-radius: var(--radius-pill);
     font-weight: 700;
     text-decoration: none;
     transition: background 0.2s ease;
@@ -232,7 +232,7 @@ const copy = await getPageCopy('youtube');
     font-weight: 700;
   }
   .arrow {
-    color: rgb(var(--accent));
+    color: var(--color-accent);
     font-weight: 700;
   }
   .topic-grid {
@@ -252,12 +252,12 @@ const copy = await getPageCopy('youtube');
     padding: 1rem;
     background: var(--color-paper-2);
     border: 1px solid rgb(var(--gray-light));
-    border-radius: 0;
+    border-radius: var(--radius-s);
     font-weight: 500;
     color: rgb(var(--black));
   }
   .topic-marker {
-    color: rgb(var(--accent));
+    color: var(--color-accent);
     font-weight: 700;
   }
   .caption {
@@ -275,7 +275,7 @@ const copy = await getPageCopy('youtube');
     justify-content: center;
     background: var(--color-paper-2);
     border: 2px dashed rgb(var(--gray-light));
-    border-radius: 0;
+    border-radius: var(--radius-s);
     color: rgb(var(--gray));
     text-align: center;
   }
@@ -292,7 +292,7 @@ const copy = await getPageCopy('youtube');
     margin: 0 0 1.25rem;
   }
   .inline-link {
-    color: rgb(var(--accent));
+    color: var(--color-accent);
     font-weight: 700;
     text-decoration: none;
   }
@@ -307,7 +307,7 @@ const copy = await getPageCopy('youtube');
     padding: 2rem;
     background: var(--color-paper-2);
     border: 1px solid rgb(var(--gray-light));
-    border-radius: 0;
+    border-radius: var(--radius-s);
   }
   .cta-box h2 {
     margin-bottom: 0.75rem;

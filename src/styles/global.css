@@ -1,25 +1,21 @@
-/* Hallmark · shape: kept · genre: atmospheric · theme: Terminal (by request) · redesign: restyle
- * hero: kept · nav: kept · footer: kept · imagery: none · signature: every page on the same terminal surface as the homepage
- * axes: dark/mono/chromatic-green · posture: committed · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P3 H3 E4 S3 R3 V4 · weakest: S, the older pages keep their layouts; only the system changed */
 @import url("./tokens.css");
 
 /*
-  Site-wide restyle to the Terminal theme (2026-11-28). The legacy variables
-  below stay because every older page reads them as rgb(var(--x)); they now
-  hold the Terminal palette as RGB triples. Resume pages keep their own print styles.
+  Light theme for every inner page (2026-12-15). Older pages read the legacy
+  variables below as rgb(var(--x)), so they hold the palette as RGB triples.
+  Resume pages keep their own print styles.
  */
 :root {
 	--accent: var(--color-accent);
-	--accent-dark: var(--color-ink-2);
-	--accent-rgb: 126, 244, 115;
-	--black: 225, 241, 222; /* ink: headings */
-	--gray: 118, 150, 118; /* muted */
-	--gray-light: 29, 42, 31; /* rule */
-	--gray-dark: 178, 205, 175; /* ink-2: body text */
+	--accent-dark: var(--color-accent-hover);
+	--accent-rgb: 22, 99, 62;
+	--black: 20, 28, 24; /* ink: headings */
+	--gray: 98, 106, 100; /* muted */
+	--gray-light: 228, 224, 214; /* rule */
+	--gray-dark: 62, 70, 65; /* ink-2: body text */
 	--gray-gradient: var(--color-paper), var(--color-paper);
 	--box-shadow: none;
-	color-scheme: dark;
+	color-scheme: light;
 }
 html,
 body {
@@ -92,7 +88,7 @@ b {
 }
 a {
 	color: var(--color-accent);
-	text-decoration-style: dotted;
+	text-decoration-thickness: 1px;
 	text-underline-offset: 0.18em;
 }
 a:hover {
@@ -112,7 +108,7 @@ input {
 	background: var(--color-paper-2);
 	color: var(--color-ink);
 	border: 1px solid var(--color-rule-2);
-	border-radius: 0;
+	border-radius: var(--radius-s);
 }
 input {
 	width: auto;
@@ -130,18 +126,18 @@ td {
 img {
 	max-width: 100%;
 	height: auto;
-	border-radius: 0;
+	border-radius: var(--radius-s);
 }
 code {
 	padding: 2px 5px;
 	background-color: var(--color-paper-3);
 	color: var(--color-accent);
-	border-radius: 0;
+	border-radius: var(--radius-s);
 	font-family: var(--font-body);
 }
 pre {
 	padding: 1.5em;
-	border-radius: 0;
+	border-radius: var(--radius-s);
 	background: var(--color-paper-2) !important;
 	border: 1px solid var(--color-rule);
 	overflow-x: auto;
@@ -150,7 +146,7 @@ pre > code {
 	all: unset;
 }
 blockquote {
-	border-left: 1px solid var(--color-accent);
+	border-radius: var(--radius-s);
 	background: var(--color-accent-wash);
 	color: var(--color-ink);
 	padding: 0.8em 1em;
@@ -178,7 +174,7 @@ hr {
 		animation-duration: 0.01ms !important;
 	}
 }
-/* Print: the Terminal palette flips to ink on paper, so resumes and posts print black on white. */
+/* Print: the palette flips to ink on paper, so resumes and posts print black on white. */
 @media print {
 	:root {
 		--color-paper: oklch(100% 0 0); --color-paper-2: oklch(100% 0 0); --color-paper-3: oklch(96% 0 0);

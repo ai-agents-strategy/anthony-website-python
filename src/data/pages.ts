@@ -21,21 +21,21 @@ export interface PageCopy {
 export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	home: {
 		name: 'Beranda',
-		title: 'Anthony Christmantoro, Trainer & Konsultan Proses Sales dan AI Agent',
+		title: 'Anthony Christmantoro, Technical Founder untuk Proses Bisnis dan AI Agent',
 		description:
-			'Lead masuk terus, tapi closing tidak ikut naik? Saya bantu owner merapikan proses sales di WhatsApp dulu, baru memasang AI agent di bagian yang tepat.',
-		heading: 'Sales jalan tanpa semua harus kamu kejar.',
-		intro: 'Lead sudah masuk, tapi banyak yang hilang sebelum closing. Saya Anthony. Saya bantu owner merapikan proses sales dulu, baru memasang AI agent di bagian yang tepat.',
+			'Saya bantu owner mengubah pengalaman jadi proses bisnis yang rapi, menentukan bagian untuk tim dan AI agent, sampai memilih vendor teknologi yang tepat.',
+		heading: 'Pengalaman kamu, jadi sistem yang bisa dijalankan tim dan AI agent.',
+		intro: 'Saya Anthony, technical founder. Saya menerjemahkan cara kerja yang selama ini ada di kepala kamu jadi proses yang rapi, sampai memilih vendor teknologi yang tepat.',
 		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
 	'what-we-do': {
 		name: 'Layanan',
-		title: 'Training & Konsultasi Proses Sales dengan AI Agent, Anthony Christmantoro',
+		title: 'Training & Konsultasi Proses Bisnis dengan AI Agent, Anthony Christmantoro',
 		description:
-			'Training untuk owner dan tim sales, serta konsultasi untuk merapikan proses sales dari chat masuk sampai closing. Prosesnya dulu, AI agent belakangan.',
-		heading: 'Rapikan proses sales kamu, dari chat masuk sampai closing.',
-		intro: 'Saya melatih owner dan tim sales menemukan di mana lead hilang, lalu memperbaiki prosesnya. AI agent baru dipasang setelah prosesnya jelas.',
+			'Training, konsultasi proses, dan pendampingan memilih vendor teknologi untuk owner. Mulai dari proses sales, dari chat masuk sampai closing.',
+		heading: 'Dari cara kerja di kepala kamu, jadi proses yang bisa dijalankan.',
+		intro: 'Kamu paham bisnisnya. Saya paham cara membangun sistemnya. Kita mulai dari proses yang paling cepat terasa di rekening: sales.',
 		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
@@ -50,21 +50,19 @@ export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	},
 	about: {
 		name: 'Tentang',
-		title: 'Tentang Anthony Christmantoro, Trainer & Konsultan Proses Sales',
+		title: 'Tentang Anthony Christmantoro, Technical Founder',
 		description:
-			'Anak matematika yang kuliah desain, pernah kehilangan deal karena telat follow-up, lalu membangun chatagent.so dan mengajarkan cara merapikan proses sales.',
+			'Technical founder yang pernah memegang P&L agency dan membangun produknya sendiri. Sekarang membantu owner mengubah pengalaman jadi proses dan sistem.',
 		heading: 'Saya pernah kehilangan deal karena telat follow-up.',
-		intro:
-			'Saya Anthony, trainer dan konsultan Agentic BPM. Sekarang saya fokus ke satu proses yang paling cepat terasa di rekening: sales.',
+		intro: 'Saya Anthony, technical founder. Saya pernah memegang P&L, dan saya membangun produk saya sendiri. Karena itu saya bisa menjembatani owner dengan orang teknis.',
 	},
 	contact: {
 		name: 'Kontak',
-		title: 'Kontak Anthony Christmantoro, Trainer & Konsultan Proses Sales',
+		title: 'Kontak Anthony Christmantoro, Technical Founder',
 		description:
-			'Jadwalkan obrolan 30 menit tentang proses sales kamu. Untuk training tim sales atau konsultasi dari chat masuk sampai closing.',
-		heading: 'Ceritakan di mana lead kamu hilang.',
-		intro:
-			'Belum tahu jawabannya? Tidak apa-apa. Justru itu yang kita cari bersama. Pilih waktu ngobrol, atau kirim email.',
+			'Jadwalkan obrolan 30 menit tentang proses bisnis kamu. Untuk training, konsultasi proses, atau pendampingan memilih vendor teknologi.',
+		heading: 'Ceritakan apa yang masih ada di kepala kamu.',
+		intro: 'Aturan diskon, cara membaca pelanggan serius, atau vendor yang bikin bingung. Tidak perlu rapi. Merapikannya tugas kita bersama.',
 	},
 	stack: {
 		name: 'Karya',

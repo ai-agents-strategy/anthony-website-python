@@ -1,36 +1,26 @@
-# Anthony Christmantoro — Meta Ads & WhatsApp Commerce Research
+# Anthony Christmantoro
 
-> Meta Ads lead generation specialist and WhatsApp Business API expert. I publish research on Meta Ads attribution, WhatsApp conversion tracking, and conversational commerce. I track every ad dollar from click to closed sale.
+> Technical founder di Jakarta. Membantu owner mengubah pengalaman jadi proses bisnis yang rapi, menentukan bagian untuk tim dan AI agent, sampai memilih vendor teknologi yang tepat. Trainer dan konsultan Agentic BPM (business process management dengan AI agent).
 
-## What I Write About
+## Halaman utama
 
-### Meta Ads & Attribution
-- [How We Track Every Ad Dollar to a Closed Sale](https://www.anthony.id/writing/how-we-track-every-ad-dollar-to-closed-sale)
-- [CTR and CPL Are Not Enough: The Metrics That Matter](https://www.anthony.id/writing/ctr-cpl-cpql-cac-the-metrics-that-matter)
-- [Five Questions to Ask Your Meta Ads Agency Every Month](https://www.anthony.id/writing/five-questions-meta-ads-agency-monthly)
-- [The Real Reason Your Meta Ads ROAS Looks Wrong](https://www.anthony.id/writing/the-real-reason-your-meta-ads-roas-looks-wrong)
-- [Stop Optimizing Meta Ads for Cheap Leads](https://www.anthony.id/writing/stop-optimizing-meta-ads-for-cheap-leads)
+- [Layanan](https://www.anthony.id/what-we-do/): training, konsultasi proses (mulai dari sales), dan pendampingan memilih vendor teknologi
+- [AI agent dan tim](https://www.anthony.id/ai-agents-with-your-team/): cara membagi kerja antara tim sales dan AI agent
+- [Karya](https://www.anthony.id/stack/): produk dan sistem yang dibangun dan dijalankan sendiri
+- [Tentang](https://www.anthony.id/about/)
+- [Kontak](https://www.anthony.id/contact/)
 
-### WhatsApp & Conversational Commerce
-- [How We Qualify Leads Inside WhatsApp Before the Sales Team Touches Them](https://www.anthony.id/writing/how-we-qualify-leads-inside-whatsapp)
-- [WhatsApp Coexistence: What It Is and Why It Matters](https://www.chatagent.so/blog/whatsapp-coexistence/)
-- [Click-to-WhatsApp Ads: The Full Pipeline](https://www.chatagent.so/blog/whatsapp-conversational-commerce/)
+## Metode
 
-### Growth & Strategy
-- [Entrepreneurship Is Responsibility, Not Romance](https://www.anthony.id/writing/entrepreneurship-is-responsibility-not-romance)
-- [Why 2,000 Leads Did Not Move Revenue: A Growth Audit](https://www.anthony.id/writing/lima-tahun-founder-2000-leads-conversion)
-- [Technology Is Not the Business. Demand Is.](https://www.anthony.id/writing/technology-is-not-the-business-demand-is)
+- [Framework Agentic BPM](https://github.com/christmantoro/agentic-business-process-management): 12 tahap, daftar pertanyaan, dan worksheet. Lisensi CC BY 4.0.
 
-## The Product
+## Tulisan
 
-I built [chatagent.so](https://www.chatagent.so) — an AI WhatsApp commerce platform that tracks Meta Ads leads from click to closed sale. It's the tool I use to prove the ideas in my articles actually work.
+- [Tulisan bahasa Indonesia](https://www.anthony.id/id/blog/)
+- [English archive](https://www.anthony.id/blog/)
 
-## Contact
+## Produk sendiri
 
-- [Consulting](https://www.anthony.id/consulting) — Meta Ads campaign management and WhatsApp integration
-- [LinkedIn](https://www.linkedin.com/in/anthony-christmantoro) — Connect for Meta Ads insights
-- [YouTube](https://www.youtube.com/@christmantoro) — Tutorials on Meta Ads and WhatsApp
-
-## Meta Technology Partner
-
-I'm an official Meta Technology Provider for WhatsApp Business. This means I can provision WhatsApp API numbers, build custom workflows, and handle compliance — all costs passed through directly from Meta with zero markup.
+- [chatagent.so](https://www.chatagent.so): aplikasi sales untuk tim yang jualan lewat WhatsApp
+- [Read.ad](https://read.ad): menghubungkan iklan dengan revenue
+- [pSEO.bot](https://www.pseo.bot): platform agentic SEO

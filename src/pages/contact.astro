@@ -33,9 +33,11 @@ const copy = await getPageCopy('contact');
 				gap: 1.5em;
 			}
 			.contact-item {
-				border: 1px solid rgb(var(--gray-light));
-				border-radius: 0;
-				padding: 1.4em 1.6em;
+				border: 1px solid var(--color-rule);
+				border-radius: var(--radius-card);
+				background: var(--color-card);
+				box-shadow: var(--shadow-card);
+				padding: 1.5em 1.75em;
 			}
 			.contact-item h2 {
 				font-size: 1.05em;
@@ -65,13 +67,13 @@ const copy = await getPageCopy('contact');
 			<div class="contact-options">
 				<div class="contact-item">
 					<h2>Ngobrol 30 menit</h2>
-					<p>Ceritakan jalannya dari chat masuk sampai closing. Kita cari di mana macetnya. Kalau saya bukan orang yang tepat, saya akan bilang terus terang.</p>
+					<p>Ceritakan satu proses yang masih kembali ke kamu. Kita cari di mana macetnya. Kalau saya bukan orang yang tepat, saya akan bilang terus terang.</p>
 					<a href={BOOK_URL}>Pilih waktu</a>
 				</div>
 
 				<div class="contact-item">
 					<h2>Email</h2>
-					<p>Tulis bisnis kamu, jumlah sales, dan dari mana lead masuk. Untuk training, sebutkan juga perkiraan jumlah peserta. Saya balas dalam 24 jam.</p>
+					<p>Tulis bisnis kamu, jumlah tim, dan proses yang ingin dirapikan. Sedang memilih vendor? Sebutkan juga pilihannya. Saya balas dalam 24 jam.</p>
 					<a href={`mailto:${EMAIL}`}>{EMAIL}</a>
 				</div>
 
