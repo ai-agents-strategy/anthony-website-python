@@ -12,7 +12,7 @@ Business owners and directors in Indonesia who already have a sales team, above 
 
 Who Anthony is, what he promises and how he sounds.
 
-- Title: **Technical Founder**, with Trainer & Konsultan Agentic BPM as the service description (Anthony, 2026-12-15)
+- Title: **Strategic Technical Partner** (it replaced "Technical Founder" the same day), with Trainer & Konsultan Agentic BPM as the service description (Anthony, 2026-12-15)
 - Core idea: he translates and bridges. The owner's experience becomes a clear process, the process becomes a system for team and AI agents, and vendor proposals become business language.
 - Headline: **"Pengalaman kamu, jadi sistem yang bisa dijalankan tim dan AI agent."**
 - Promise: find where leads are lost, fix the sales process, then put AI agents where they fit, and measure against the baseline.

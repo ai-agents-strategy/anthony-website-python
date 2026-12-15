@@ -8,12 +8,12 @@ Light theme since 2026-12-15 (Anthony found the dark Terminal theme too dark): w
 
 ## /
 
-`src/pages/index.astro` — homepage. Message: a technical founder who bridges the owner's experience to a running system, see [[positioning]].
+`src/pages/index.astro` — homepage. Message: a strategic technical partner who bridges the owner's experience to a running system, see [[positioning]].
 
 The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. It uses the shared `Header` and `Footer` like every other page; see [[pages#Shared header and footer]].
 
 Sections (Agentic BPM version, 2026-12-15):
-1. **Hero** — badge "Technical Founder", the H1 (the part after the first comma is green) and the bridge figure: what the owner says → a written process → team, AI agent and vendor. A photo of Anthony can join it later.
+1. **Hero** — badge "Strategic Technical Partner", the H1 (the part after the first comma is green) and the bridge figure: what the owner says → a written process → team, AI agent and vendor. A photo of Anthony can join it later.
 2. **Kamu paham bisnisnya. Saya menjembatani ke sistemnya.** — three roles: menerjemahkan, merancang, memilih vendor.
 3. **Kalau kamu libur, apa yang ikut berhenti?** — credits Gerber's *The E-Myth Revisited*; two cards, now and after.
 4. **Kita mulai dari sales** — a leak chart with example numbers, then chatagent.so as the disclosed example.
@@ -23,7 +23,7 @@ Sections (Agentic BPM version, 2026-12-15):
 8. **Tulisan** — latest 5 Indonesian posts.
 9. **Closing** — "Bawa satu proses yang hanya kamu yang paham."
 
-No prices. Person JSON-LD jobTitle is "Technical Founder, Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
+No prices. Person JSON-LD jobTitle is "Strategic Technical Partner, Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
 
 ### Lift calculator
 

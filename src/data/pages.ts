@@ -21,11 +21,11 @@ export interface PageCopy {
 export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	home: {
 		name: 'Beranda',
-		title: 'Anthony Christmantoro, Technical Founder untuk Proses Bisnis dan AI Agent',
+		title: 'Anthony Christmantoro, Strategic Technical Partner untuk Owner',
 		description:
 			'Saya bantu owner mengubah pengalaman jadi proses bisnis yang rapi, menentukan bagian untuk tim dan AI agent, sampai memilih vendor teknologi yang tepat.',
 		heading: 'Pengalaman kamu, jadi sistem yang bisa dijalankan tim dan AI agent.',
-		intro: 'Saya Anthony, technical founder. Saya menerjemahkan cara kerja yang selama ini ada di kepala kamu jadi proses yang rapi, sampai memilih vendor teknologi yang tepat.',
+		intro: 'Saya Anthony, strategic technical partner untuk owner. Saya menerjemahkan cara kerja yang selama ini ada di kepala kamu jadi proses yang rapi, sampai memilih vendor teknologi yang tepat.',
 		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
@@ -50,15 +50,15 @@ export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	},
 	about: {
 		name: 'Tentang',
-		title: 'Tentang Anthony Christmantoro, Technical Founder',
+		title: 'Tentang Anthony Christmantoro, Strategic Technical Partner',
 		description:
-			'Technical founder yang pernah memegang P&L agency dan membangun produknya sendiri. Sekarang membantu owner mengubah pengalaman jadi proses dan sistem.',
+			'Strategic technical partner untuk owner. Pernah memegang P&L agency dan membangun produk sendiri, sekarang membantu owner mengubah pengalaman jadi proses dan sistem.',
 		heading: 'Saya pernah kehilangan deal karena telat follow-up.',
-		intro: 'Saya Anthony, technical founder. Saya pernah memegang P&L, dan saya membangun produk saya sendiri. Karena itu saya bisa menjembatani owner dengan orang teknis.',
+		intro: 'Saya Anthony, strategic technical partner untuk owner. Saya pernah memegang P&L, dan saya membangun produk saya sendiri. Karena itu saya bisa menjembatani owner dengan orang teknis.',
 	},
 	contact: {
 		name: 'Kontak',
-		title: 'Kontak Anthony Christmantoro, Technical Founder',
+		title: 'Kontak Anthony Christmantoro, Strategic Technical Partner',
 		description:
 			'Jadwalkan obrolan 30 menit tentang proses bisnis kamu. Untuk training, konsultasi proses, atau pendampingan memilih vendor teknologi.',
 		heading: 'Ceritakan apa yang masih ada di kepala kamu.',
