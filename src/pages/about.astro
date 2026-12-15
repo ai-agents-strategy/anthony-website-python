@@ -7,13 +7,13 @@ import { getPageCopy } from '../lib/pages';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { BOOK_URL, GITHUB_URL, LINKEDIN_URL } from '../consts';
+import { ABPM_REPO_URL, BOOK_URL, GITHUB_URL, LINKEDIN_URL } from '../consts';
 
 const seeDifferently = [
-	{ most: 'We need more leads.', mine: 'The next deal is usually already in your chats. It just is not readable.' },
-	{ most: 'We lost on price.', mine: 'Most deals I see die on day three, because nobody remembered to follow up.' },
-	{ most: 'Let AI talk to the customers.', mine: 'Let AI work behind the scenes. People keep the relationship.' },
-	{ most: 'We need a better strategy.', mine: 'Strategy is cheap now. Looking at the numbers every week is what nobody does.' },
+	{ most: 'Kita butuh AI agent.', mine: 'Sering kali yang dibutuhkan dulu adalah satu aturan dan satu penanggung jawab.' },
+	{ most: 'Kita butuh lebih banyak lead.', mine: 'Deal berikutnya biasanya sudah ada di chat. Hanya belum terbaca.' },
+	{ most: 'Biar AI yang bicara dengan pelanggan.', mine: 'Biar AI bekerja di belakang layar. Orang yang menjaga hubungannya.' },
+	{ most: 'Kita butuh strategi yang lebih bagus.', mine: 'Strategi sekarang murah. Yang jarang dilakukan adalah melihat angkanya setiap minggu.' },
 ];
 
 // Meta, H1, intro and primary button come from EmDash (`pages/about`), see src/lib/pages.ts.
@@ -22,7 +22,7 @@ const copy = await getPageCopy('about');
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="id">
 	<head>
 		<BaseHead
 			title={copy.title}
@@ -30,7 +30,7 @@ const copy = await getPageCopy('about');
 		/>
 		<style>
 			main {
-				max-width: 46rem;
+				max-width: min(46rem, calc(100% - 2em));
 			}
 			.lead {
 				font-size: 1.15em;
@@ -103,55 +103,66 @@ const copy = await getPageCopy('about');
 			<p class="lead">{copy.intro}</p>
 
 			<section aria-labelledby="start-h">
-				<h2 id="start-h">A maths kid who studied design.</h2>
+				<h2 id="start-h">Anak matematika yang kuliah desain.</h2>
 				<p>
-					In high school I won a city-level science olympiad in computing. Then I studied visual communication
-					design, because I wanted to understand advertising.
+					Waktu SMA saya menang olimpiade sains bidang komputer tingkat kota. Lalu saya kuliah desain komunikasi visual,
+					karena ingin memahami iklan.
 				</p>
 				<p>
-					That mix never left. I like maths and systems, and I like the creative side. So I kept ending up where
-					data, marketing, creative and technology meet.
+					Campuran itu tidak pernah hilang. Saya suka matematika dan sistem, saya juga suka sisi kreatif. Jadi saya
+					selalu berakhir di tempat data, marketing, kreatif, dan teknologi bertemu.
 				</p>
 			</section>
 
 			<section aria-labelledby="pipeline-h">
-				<h2 id="pipeline-h">Selling leads taught me where they die.</h2>
+				<h2 id="pipeline-h">Saya belajar proses dari deal yang hilang.</h2>
 				<p>
-					I co-founded Pipeline, a B2B lead generation agency, and ran it for four years. I built its CRM and its
-					automation, and I carried the profit and loss. Before that I led marketing at a fintech startup and at
-					Afterpay Indonesia.
+					Saya ikut mendirikan Pipeline, agency lead generation B2B, dan menjalankannya selama empat tahun. Saya
+					membangun CRM dan otomasinya, dan memegang P&amp;L-nya. Sebelum itu saya memimpin marketing di sebuah startup
+					fintech dan di Afterpay Indonesia.
 				</p>
 				<p>
-					The lesson that stuck came from a deal I lost myself. A prospect wrote that two weeks had passed without
-					news from us, and that they were already negotiating with another agency. My own note that day:
+					Pelajaran yang paling membekas datang dari deal yang saya sendiri gagal jaga. Calon klien menulis bahwa sudah
+					dua minggu tidak ada kabar dari kami, dan mereka sudah bernegosiasi dengan agency lain. Catatan saya hari itu:
 				</p>
-				<blockquote>“We failed too late response.”</blockquote>
+				<blockquote lang="en">“We failed too late response.”</blockquote>
 				<p>
-					Since then I read sales chats differently. When I audit a team’s pipeline, the leads are usually there.
-					Nobody knows which one to follow up first.
+					Orangnya ada, niatnya ada. Yang tidak ada adalah proses yang memastikan follow-up terjadi.
 				</p>
 			</section>
 
 			<section aria-labelledby="chatagent-h">
-				<h2 id="chatagent-h">Then I built the system.</h2>
+				<h2 id="chatagent-h">Lalu saya membangun sistemnya.</h2>
 				<p>
-					chatagent.so started as an AI agent for WhatsApp storefronts. Sellers did not need it: their buyers live
-					on the marketplaces. The first company that paid for it was the sales team of a logistics company. So I
-					rebuilt it around sales teams: memory for every conversation, and a follow-up that does not depend on
-					anyone’s head.
+					chatagent.so awalnya AI agent untuk toko di WhatsApp. Ternyata penjual tidak membutuhkannya, karena pembeli
+					mereka ada di marketplace. Perusahaan pertama yang membayar justru tim sales sebuah perusahaan logistik. Jadi
+					saya membangunnya ulang untuk tim sales: setiap percakapan tercatat, dan follow-up tidak bergantung pada
+					ingatan siapa pun.
 				</p>
 				<p>
-					Today I run my companies with a team of AI agents: <a href="/stack">chatagent.so, Read.ad, pSEO.bot</a> and
-					the agents that work on them. In November that meant about $3,000 of AI usage at API prices, about 135
-					hours in 24 days, and then a burnout. Now I work a 25-hour week. Agents make you faster. They do not make
-					you rest.
+					Sekarang saya menjalankan bisnis saya bersama tim AI agent: <a href="/stack">chatagent.so, Read.ad, pSEO.bot</a>,
+					dan agent yang mengerjakannya. Di bulan November itu berarti pemakaian AI senilai sekitar $3.000 menurut harga
+					API, sekitar 135 jam kerja dalam 24 hari, lalu burnout. Sekarang saya bekerja 25 jam seminggu. Agent membuat
+					Anda lebih cepat. Agent tidak membuat Anda istirahat.
+				</p>
+			</section>
+
+			<section aria-labelledby="abpm-h">
+				<h2 id="abpm-h">Sekarang saya mengajarkan cara kerjanya.</h2>
+				<p>
+					Di <cite>The E-Myth Revisited</cite>, Michael E. Gerber menulis bahwa sistem menjalankan bisnis dan orang
+					menjalankan sistem. Saya melihat satu hal berubah: agent sekarang bisa menjalankan sebagian sistem itu. Owner
+					dan tim yang menjalankan agent-nya.
+				</p>
+				<p>
+					Metodenya saya tulis di <a href={ABPM_REPO_URL}>framework Agentic BPM</a> yang terbuka untuk siapa saja.
 				</p>
 			</section>
 
 			<section aria-labelledby="see-h">
-				<h2 id="see-h">What I see differently.</h2>
+				<h2 id="see-h">Yang saya lihat berbeda.</h2>
 				<table class="see">
-					<thead><tr><th scope="col">What most people say</th><th scope="col">What I see in the chats and the numbers</th></tr></thead>
+					<thead><tr><th scope="col">Yang sering saya dengar</th><th scope="col">Yang saya lihat di proses dan angkanya</th></tr></thead>
 					<tbody>
 						{
 							seeDifferently.map((r) => (
@@ -166,26 +177,27 @@ const copy = await getPageCopy('about');
 			</section>
 
 			<section aria-labelledby="creds-h">
-				<h2 id="creds-h">Credentials.</h2>
+				<h2 id="creds-h">Pengalaman.</h2>
 				<ul class="creds">
-					<li>Fractional marketing manager for a European presentation design agency</li>
-					<li>Meta technology partner for WhatsApp</li>
-					<li>Builder of chatagent.so, Read.ad and pSEO.bot</li>
-					<li>Four years co-founding a B2B lead generation agency</li>
+					<li>Penulis framework terbuka Agentic BPM</li>
+					<li>Pembuat chatagent.so, Read.ad, dan pSEO.bot</li>
+					<li>Meta technology partner untuk WhatsApp</li>
+					<li>Fractional marketing manager untuk agency desain presentasi di Eropa</li>
+					<li>Empat tahun menjalankan agency lead generation B2B yang ikut saya dirikan</li>
 				</ul>
 			</section>
 
-			<section aria-label="Fun fact">
+			<section aria-label="Fakta kecil">
 				<div class="fun">
 					<p>~ $ cat fun-fact.txt</p>
-					<p>A marketer who runs Ubuntu and works in the terminal every day.</p>
+					<p>Orang marketing yang memakai Ubuntu dan bekerja di terminal setiap hari.</p>
 				</div>
 			</section>
 
-			<section aria-label="Contact">
+			<section aria-label="Kontak">
 				<p class="actions">
-					<a href="/what-we-do">How I work with companies</a>
-					<a href={BOOK_URL}>Book a 30 minute call</a>
+					<a href="/what-we-do">Training dan konsultasi</a>
+					<a href={BOOK_URL}>Ngobrol 30 menit</a>
 					<a href={LINKEDIN_URL}>LinkedIn</a>
 					<a href={GITHUB_URL}>GitHub</a>
 				</p>

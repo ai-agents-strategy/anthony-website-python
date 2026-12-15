@@ -5,8 +5,9 @@
 //
 // 1. Adds the collections and fields from the seed that the site does not have yet (never
 //    changes or deletes existing ones; same rule as chatagent.so's apply-schema.mjs).
-// 2. Creates and publishes each page of src/data/pages.ts that has no entry yet, with its meta
-//    in the SEO panel. Existing entries are left alone: EmDash is the source once they exist.
+// 2. Creates and publishes each page of src/data/pages.ts that has no Indonesian entry yet
+//    (locale `id`), with its meta in the SEO panel. It is linked to the English entry of the same
+//    slug when there is one. Existing entries are left alone: EmDash is the source once they exist.
 import { readFileSync } from 'node:fs';
 import { EmDashClient } from 'emdash/client';
 import { PAGE_DEFAULTS } from '../../src/data/pages.ts';
@@ -35,15 +36,19 @@ for (const { fields, ...collection } of seed.collections) {
 }
 
 const existing = new Set();
+const english = new Map();
 if (!dry || liveCollections.has('pages')) {
-	for await (const item of client.listAll('pages', { limit: 100, status: 'all' })) existing.add(item.slug);
+	for await (const item of client.listAll('pages', { limit: 100, status: 'all' })) {
+		if (item.locale === 'id') existing.add(item.slug);
+		else english.set(item.slug, item.id);
+	}
 }
 for (const [slug, p] of Object.entries(PAGE_DEFAULTS)) {
 	if (existing.has(slug)) { console.log(`page ${slug}: exists, left alone`); continue; }
 	console.log(`page ${slug}: create + publish`);
 	if (dry) continue;
 	const data = Object.fromEntries(Object.entries({ title: p.name, heading: p.heading, intro: p.intro, cta_label: p.ctaLabel, cta_url: p.ctaUrl }).filter(([, v]) => v));
-	const item = await client.create('pages', { slug, data, seo: { title: p.title, description: p.description } });
+	const item = await client.create('pages', { slug, locale: 'id', translationOf: english.get(slug), data, seo: { title: p.title, description: p.description } });
 	await client.publish('pages', item.id, {});
 }
 console.log(dry ? 'Dry run, nothing written.' : 'Done.');

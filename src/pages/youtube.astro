@@ -12,15 +12,15 @@ const schema = JSON.stringify({
   '@type': 'ProfilePage',
   '@id': PAGE_URL,
   url: PAGE_URL,
-  name: 'Anthony Christmantoro - YouTube Channel',
-  description:
-    'Building profitable businesses with marketing, AI, and systems. Practical insights on profitability, CAC, LTV, ROAS, cash flow, and WhatsApp commerce.',
+  name: 'Channel YouTube Anthony Christmantoro',
+  description: 'Menjalankan bisnis dengan proses yang rapi dan AI agent, dengan angka yang sebenarnya.',
+  inLanguage: 'id',
   mainEntity: {
     '@type': 'Person',
     name: 'Anthony Christmantoro',
     url: SITE_URL,
     sameAs: [YOUTUBE_URL],
-    jobTitle: 'Founder',
+    jobTitle: 'Trainer & Konsultan Agentic BPM',
     worksFor: {
       '@type': 'Organization',
       name: 'ChatAgent',
@@ -37,18 +37,19 @@ const copy = await getPageCopy('youtube');
 <Layout
   title={copy.title}
   description={copy.description}
-  keywords="YouTube channel, business growth, profitability, marketing AI, WhatsApp commerce, CAC, LTV, ROAS, cash flow, business systems"
+  keywords="channel YouTube, proses bisnis, AI agent untuk bisnis, Agentic BPM, sistem bisnis, SOP, owner"
+  lang="id"
   schema={schema}
   canonical={PAGE_URL}
   alternates={[
-    { hreflang: 'en', href: PAGE_URL },
+    { hreflang: 'id', href: PAGE_URL },
     { hreflang: 'x-default', href: PAGE_URL },
   ]}
 >
   <!-- Hero -->
   <section class="hero">
     <div class="hero-content">
-      <span class="badge">YouTube Channel</span>
+      <span class="badge">Channel YouTube</span>
       <h1>{copy.heading}</h1>
       <p class="lead">{copy.intro}</p>
 
@@ -59,11 +60,11 @@ const copy = await getPageCopy('youtube');
   <!-- Core belief -->
   <section class="section">
     <div class="section-content">
-      <h2>Because numbers can lie.</h2>
+      <h2>Sibuk belum tentu bisnisnya jalan.</h2>
       <ul class="belief-list">
-        <li><span class="marker">•</span> More leads don't always mean more profit.</li>
-        <li><span class="marker">•</span> High ROAS doesn't always mean a healthy business.</li>
-        <li><span class="marker">•</span> Revenue means nothing without strong margins and cash flow.</li>
+        <li><span class="marker">•</span> Lead lebih banyak tidak selalu berarti laba lebih besar.</li>
+        <li><span class="marker">•</span> SOP yang bagus tidak berguna kalau tidak dijalankan.</li>
+        <li><span class="marker">•</span> AI agent tidak memperbaiki proses yang berantakan.</li>
       </ul>
     </div>
   </section>
@@ -71,18 +72,18 @@ const copy = await getPageCopy('youtube');
   <!-- Topics -->
   <section class="section section-alt">
     <div class="section-content">
-      <h2>Topics I cover</h2>
+      <h2>Topik yang saya bahas</h2>
       <div class="topic-grid">
         {
           [
-            'Business growth & profitability',
-            'Marketing metrics that actually matter',
-            'Customer acquisition vs. retention',
-            'CAC, LTV, ROAS & cash flow',
-            'AI for sales, marketing & operations',
-            'WhatsApp as your storefront & sales engine',
-            'Business systems & automation',
-            'Data-driven decision making',
+            'Bisnis jalan tanpa owner',
+            'SOP yang benar-benar dijalankan',
+            'Membagi kerja antara tim dan AI agent',
+            'Biaya menjalankan bisnis dengan AI agent',
+            'AI agent untuk sales dan marketing',
+            'Proses sales di WhatsApp',
+            'Sistem bisnis dan otomasi',
+            'Mengambil keputusan dari angka',
           ].map((topic) => (
             <div class="topic-card">
               <span class="topic-marker">▸</span>
@@ -94,31 +95,18 @@ const copy = await getPageCopy('youtube');
     </div>
   </section>
 
-  <!-- What you'll learn -->
+  <!-- Yang akan Anda pelajari -->
   <section class="section">
     <div class="section-content">
-      <h2>What you'll learn</h2>
+      <h2>Yang akan Anda pelajari</h2>
       <ul class="learn-list">
-        <li><span class="arrow">→</span> Why businesses lose money even with successful ad campaigns</li>
-        <li><span class="arrow">→</span> How to measure the health of your business beyond revenue</li>
-        <li><span class="arrow">→</span> Why retention creates more value than constantly chasing new customers</li>
-        <li><span class="arrow">→</span> How to build systems that scale without adding unnecessary complexity</li>
-        <li><span class="arrow">→</span> How AI can automate sales, customer service, and lead qualification</li>
-        <li><span class="arrow">→</span> Practical growth frameworks based on real business experience</li>
+        <li><span class="arrow">→</span> Kenapa owner sering jadi karyawan di bisnisnya sendiri</li>
+        <li><span class="arrow">→</span> Cara memilih satu proses untuk dirapikan lebih dulu</li>
+        <li><span class="arrow">→</span> Di mana agent boleh memutuskan sendiri, dan di mana tidak</li>
+        <li><span class="arrow">→</span> Cara membuat sistem tanpa menambah kerumitan</li>
+        <li><span class="arrow">→</span> Bagian mana dari sales dan layanan pelanggan yang cocok untuk AI</li>
+        <li><span class="arrow">→</span> Apa yang rusak saat agent salah, dan cara memperbaikinya</li>
       </ul>
-    </div>
-  </section>
-
-  <!-- Featured video placeholder -->
-  <section class="section section-alt">
-    <div class="section-content">
-      <h2>Latest videos</h2>
-      <p class="caption">New videos will be embedded here as the channel grows.</p>
-      <div class="video-grid">
-        <div class="video-placeholder">
-          <p>Video embed area — ready for YouTube iframe.</p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -126,11 +114,11 @@ const copy = await getPageCopy('youtube');
   <section class="section">
     <div class="section-content">
       <p class="quote">
-        Everything I share comes from building products, running campaigns, and solving real business problems.
+        Yang saya bagikan berasal dari produk, proses, dan masalah yang saya kerjakan sendiri.
       </p>
 
       <p class="body">
-        I am currently building <a href="https://www.chatagent.so" target="_blank" rel="noopener noreferrer" class="inline-link">ChatAgent</a>, a WhatsApp commerce platform that helps businesses turn conversations into revenue. The channel connects the thinking behind the product with the business lessons I have learned along the way.
+        Saya sedang membangun <a href="https://www.chatagent.so" target="_blank" rel="noopener noreferrer" class="inline-link">ChatAgent</a>, CRM untuk tim yang jualan lewat WhatsApp. Channel ini berisi pelajaran bisnis yang saya dapat selama mengerjakannya.
       </p>
 
       <p class="location">📍 Jakarta, Indonesia</p>
@@ -141,11 +129,11 @@ const copy = await getPageCopy('youtube');
   <section class="section section-alt">
     <div class="section-content">
       <div class="cta-box">
-        <h2>Subscribe for practical business insights</h2>
-        <p>New videos on marketing, AI, systems, and building a business that actually makes money.</p>
+        <h2>Ikuti channel-nya</h2>
+        <p>Video tentang proses bisnis, AI agent, dan apa yang terjadi saat keduanya dipakai sungguhan.</p>
 
         <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" class="button button-primary">
-          Subscribe on YouTube
+          Subscribe di YouTube
         </a>
       </div>
     </div>

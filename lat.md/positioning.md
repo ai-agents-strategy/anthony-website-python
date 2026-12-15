@@ -2,88 +2,44 @@
 
 Public-facing identity and messaging for anthony.id. This positioning drives all copy, content, and product narrative on the site.
 
+Changed on 2026-12-15: the site is in Indonesian and Anthony is Trainer and Consultant in Agentic BPM. It replaces "Fractional Head of Growth" and the older "T-shaped Meta marketer" direction.
+
 ## Audience
 
-Primary: **digital marketers who want to become T-shaped specialists** — broad understanding across the full digital marketing mix, with deep vertical expertise in the Meta Ecosystem, focused on CTWA (Click-to-WhatsApp Ads) as the core specialization.
-
-Secondary: **business owners and founders** running Meta ads for lead generation who discover the site through learning content and become consulting clients. Consulting is inbound only — they come to you, not the other way around.
-
-Removed audience: hiring managers. The site no longer positions for employment. Resume pages are archived, not featured.
+Business owners and directors in Indonesia who already have a team, above all second-generation owners of family businesses. They know process vocabulary, but daily work still runs on Excel, WhatsApp and memory.
 
 ## Public identity
 
-- Title: **Marketing and Sales Operations | Meta Technology Partner**
-- Headline: **"Anyone can write a strategy. Almost nobody will watch your numbers every week."**
-- Promise: set up marketing and sales operations, then run them week by week — so the owner knows which channel produces customers and someone answers for the number.
-- Differentiator: **weekly attention plus accountability**, not advice. Strategy is now cheap because AI generates it. Consistent monitoring is scarce because it requires a named person who shows up. The offer is Map → Set up → Run it (weekly), and step three is the moat.
-- Language: **plain, business-owner language.** Short sentences. No jargon. No acronyms the buyer does not already use.
-- Scope guard: **sales and marketing operations only.** Not HR, finance, inventory or general operations work.
+Who Anthony is, what he promises and how he sounds.
 
-"Fractional CMO" and "Fractional Growth Marketing Manager" are not used on the public website. They describe the commercial shape, not the promise.
+- Title: **Trainer & Konsultan Agentic BPM**
+- Headline: **"Bisnis jalan tanpa semua harus lewat Anda."**
+- Promise: fix one process first, then put AI agents where they fit, and measure against the baseline.
+- Principle: agent last. A process must make sense on paper, without AI, before an agent is designed.
+- Proof: he runs his own businesses with AI agents, and the method is open on GitHub.
+- Language: Indonesian, "saya" and "Anda", short sentences. Keep English business terms that have no natural Indonesian equivalent (incremental revenue, follow-up, lead, baseline).
 
-## Week-by-week model
+## Offer
 
-The business is built on recurring attention, not on advice or one-off projects.
+Two offers, no prices on the site: training for owners and teams, and consulting on one process at a time.
 
-1. Map — 2 week audit, one-time. Finds where the money leaks.
-2. Set up — tracking, lead routing, dashboard, one owner per step.
-3. Run it — weekly 30 minute review plus a one page monthly report. Recurring.
+Technical building is not Anthony's offer. The client's own IT team or vendor can do it, or Pipeline; the site says that he co-founded Pipeline.
 
-Step three is the differentiator and the recurring revenue. Anyone can be hired for steps one and two.
+## Method and sources
 
-## Teach-to-attract model
+The method is the public framework at github.com/christmantoro/agentic-business-process-management: 12 stages in three layers. Use its stage names; do not invent others.
 
-The consulting pipeline flows from the learning center, not from outbound pitching.
-
-1. Publish learning content (blog, learn paths, case studies, resources)
-2. Readers build trust by applying the frameworks
-3. Business owners who want implementation hire for consulting — inbound only
-4. No "hire me" or "I'm available" language anywhere on the site
-
-Consulting page (`/contact`) remains but frames as: "I take limited clients who want to implement what I teach."
-
-## Core message architecture
-
-The messaging hierarchy from outcome down to proof.
-
-| Layer | Statement |
-|-------|-----------|
-| Outcome | Become the marketer who understands the full Meta Ecosystem and drives revenue through CTWA. |
-| Mechanism | T-shaped curriculum: broad Meta/digital foundations + deep CTWA specialization + live attribution tracking. |
-| Proof | Real campaigns, proprietary tools, case studies with before/after results. |
-| Credibility | Meta Technology Partner. Practitioner, not theorist. |
-| Personality | Builder-educator. Indonesia-based, global reach. Teach first, consult when invited. |
-
-## Three proprietary products
-
-All product narratives must tie back to the practitioner-educator proof layer.
-
-1. **ChatAgent.so** — WhatsApp AI commerce that turns CTWA leads into repeat orders without adding sales staff.
-2. **WhyRank** — SEO/GEO strategy system that captures demand automatically.
-3. **Meta Advertising Analysis Copilot** — attribution and budget tooling that makes every dollar accountable.
+Michael E. Gerber's *The E-Myth Revisited* is a named reference: a business that depends on its owner is a job, the system runs the business and people run the system, work on the business and not only in it. Anthony's addition: agents can now run part of the system, and owner and team run the agents. Paraphrase and credit the author. Never use "E-Myth" as the name of a program, and never link to a copy of the book.
 
 ## What to avoid in public copy
 
-Phrases and positioning that weaken the educator-founder message.
+Phrases and positioning that weaken the message.
 
-- "Hire me" / "I'm available" / any job-seeking language
-- "Fractional CMO"
-- "Python" as the headline promise (Python is the proof mechanism, not the customer promise)
-- Leads, clicks, CPL, or CTR as the headline metric — revenue is the headline; everything else is an intermediate step
-- "AI workflows" or "marketing automation" as the customer promise (mechanism, not promise)
-- Abstract capability language like "attribution to automation"
-- Heavy jargon without a business translation
-- Positioning that sounds like a generic agency or consulting shop
-- Resume pages as primary content — they contradict the educator identity
-
-## Service model (underground only)
-
-When consulting directly, use a 3-phase model:
-1. Audit — $2-3k USD
-2. Strategy/build
-3. Execution retainer — $2,500-4,500/mo USD, max 2 engagements
-
-This pricing is private. Do not publish on the website.
+- "Hire me" or any job-seeking language
+- Starting from tools or AI instead of the business problem
+- Promised results or numbers without a source; label example numbers as examples
+- Prices, client names, and the tools or prompts behind the method
+- Heavy jargon without a plain explanation
 
 ## Content types
 

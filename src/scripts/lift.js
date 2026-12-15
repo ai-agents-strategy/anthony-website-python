@@ -11,8 +11,8 @@ const FMT = {
 	leads: (v) => String(v),
 	meet: (v) => `${v}%`,
 	close: (v) => `${v}%`,
-	aov: (v) => `IDR ${v}M`,
-	meetLift: (v) => `+${v} pts`,
+	aov: (v) => `Rp ${v} jt`,
+	meetLift: (v) => `+${v} poin`,
 	aovLift: (v) => `+${v}%`,
 };
 

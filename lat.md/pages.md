@@ -2,7 +2,7 @@
 
 All pages live in `src/pages/`. Static output — no SSR.
 
-**One message, one mission (2026-11-29).** Every page says the same thing: growth marketing measured in incremental revenue, for teams that sell on WhatsApp, delivered as a fractional Head of Growth (Lead Leak Audit → set up → weekly review).  `/learn` and `/newsletter` (aimed at marketers, not owners) are parked: noindex, out of the footer and the sitemap.
+**Indonesian since 2026-12-15.** Every commercial page, the header, footer, 404, RSS and calculator are Indonesian (`lang="id"`) at the same URLs as before, so indexed addresses did not change. Every page carries one message: fix the process first, agents last, as Trainer and Consultant in Agentic BPM ([[positioning]]). English posts keep `/blog/`; Indonesian posts are at `/id/blog/`, which the footer and homepage link to. `/learn`, `/newsletter`, `/case-studies`, `/projects` and the resumes are still English. `/learn` and `/newsletter` are parked: noindex, out of the footer and the sitemap.
 
 Since 2026-11-28 every page except the resumes uses the Hallmark Terminal theme. `src/styles/global.css` imports `tokens.css` and maps the legacy `--black`, `--gray*` and `--accent` variables to the Terminal palette as RGB triples. Pages use token colours only: no literal hex, no shadows, square corners, no tracked-caps labels, no opacity-0 entrance animations. The header wordmark reads `anthony.id` and the nav links are lowercase. Resume and ATS pages keep their own light print styles.
 
@@ -14,18 +14,18 @@ Terminal theme: dark green-cast ground, Martian Mono, one phosphor-green accent.
 
 The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. It uses the shared `Header` and `Footer` like every other page; see [[pages#Shared header and footer]].
 
-Sections:
-1. **Hero (Stage)** — "Growth you can see in the bank." plus "Growth marketing for owners, measured in incremental revenue, not reach." (owner and family-business language, chosen 2026-11-29 so it does not read as brand awareness), book a call and How it works (`/what-we-do`). Beside it the signature: a typed shell session, labelled "example numbers", that reads like an owner's monthly growth report: paid invoices last month vs this month, the baseline, incremental revenue, what produced it (deals from chats nobody answered, faster first reply, ad spend unchanged) and next week's fix with the owner review (changed 2026-11-29 from a WhatsApp-tooling session).
-2. **Your leads aren’t the problem.** — the former hero line, now the problem opener ("What happens after they message you is."); a unified diff: removed lines (follow-up in people's heads, reports stop at clicks, nobody owns the number), added lines (one CRM, deal traced to the ad, agents do the busywork).
-3. **From the first ad to the paid invoice** — plays as a sample lead run (see [[pages#/#Homepage motion]]); credential line "Marketing engineer and Meta technology partner", then a three-column funnel (upper: impression, click; middle: chat, qualified; bottom: deal, paid) with an `ad_id … invoice` trace line, plus the Pipeline / fintech / Afterpay background. The old figures (4,367 leads, IDR 5,621 CPL, 2.85% CTR) were removed on 2026-11-28 because they read as dummy numbers; `/consulting` got the same funnel instead of its stat cards.
-4. **Same leads. More revenue.** — the before/after lift calculator, see [[pages#/#Lift calculator]].
-5. **How it works** — command rows for the three steps (audit, setup, run --weekly) linking to [[pages#/what-we-do]]; the product list moved to [[pages#/stack]]. The lift calculator labels its delta as incremental revenue.
-6. **Statement** — "AI works behind the scenes. People keep the relationship."
-7. **Who this is for** — a `--fit` / `--not-a-fit` flag table.
-8. **Writing** — latest 5 non-draft posts, links use `post.id`.
-9. **Closing (statement)** — "Bring your ad account and your WhatsApp inbox", book a call, email, a `cat fun-fact.txt` well (a marketer who runs Ubuntu and works in the terminal every day; the hero session header also reads `anthony@ubuntu`), then the shared footer.
+Sections (Agentic BPM version, 2026-12-15):
+1. **Hero** — "Bisnis jalan tanpa semua harus lewat Anda." Beside it a typed shell session, labelled "angka contoh", that reads one process (lead follow-up, numbers from the public framework's example) from problem to redesign.
+2. **Punya bisnis, atau punya pekerjaan?** — credits Gerber's *The E-Myth Revisited*; a unified diff from owner-dependent to system-run.
+3. **Rapikan prosesnya dulu. Agent paling akhir.** — the framework's three layers as a six-step sample run (see [[pages#/#Homepage motion]]).
+4. **Berapa nilai proses yang lebih rapi?** — the lift calculator, see [[pages#/#Lift calculator]].
+5. **Cara kita bekerja sama** — training, konsultasi, open framework.
+6. **Statement** — "Agent menjalankan sistem. Owner dan tim menjalankan agent-nya."
+7. **Untuk siapa ini** — a `--cocok` / `--belum-cocok` table.
+8. **Tulisan** — latest 5 Indonesian posts.
+9. **Closing** — "Bawa satu proses yang selalu kembali ke meja Anda."
 
-No prices. Person JSON-LD jobTitle is "Marketing Engineer". Why owner language: titles like GTM engineer, RevOps or marketing engineer are recruiter words owners do not search; owners describe the problem as not keeping up with the leads they already have. Hallmark rules: every colour and font via tokens, no tracked-caps labels, stamp on line 1 of `home.css` (the build minifier strips it from `dist`, so lint the source CSS). The Map / Set up / Run steps and "What I will not do" list were dropped in the rewrite.
+No prices. Person JSON-LD jobTitle is "Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
 
 ### Lift calculator
 
@@ -47,7 +47,7 @@ Rule: reduced motion or no JS shows the finished state of every section.
 
 One `Header.astro` and one `Footer.astro` serve every page, homepage included, styled with Terminal tokens only so they work under `global.css` and `home.css`.
 
-Header keeps only the most important destinations: `anthony.id`, stack, what we do (`/what-we-do`, the fractional offer, named so other fractional Heads of Growth can join later), ai & team, and a green "Book a call" button (`BOOK_URL` in `src/consts.ts`, cal.com/christmantoro/30-min). The current page is marked with `aria-current`. Under 60rem the links fold behind a "menu" button.
+Header keeps only the most important destinations: `anthony.id`, karya (`/stack`), layanan (`/what-we-do`), ai & tim, and a green "Jadwalkan obrolan" button (`BOOK_URL` in `src/consts.ts`, cal.com/christmantoro/30-min). The current page is marked with `aria-current`. Under 60rem the links fold behind a "menu" button.
 
 Footer holds everything else: writing, about, learn, newsletter, youtube, contact, then LinkedIn, GitHub, the YouTube channel and email, and the copyright line. Rule: when a link does not earn a place in the header, it goes to the footer.
 
@@ -88,7 +88,7 @@ Python positioned as the delivery layer for Meta ads and WhatsApp commerce outco
 
 `src/pages/about.astro` — Anthony's story in his own words, built only from publishable entries in the knowledge bank and the private knowledge bank.
 
-Sections: intro (fractional Head of Growth, incremental revenue) → maths kid who studied design → Pipeline and the deal he lost ("We failed too late response") → chatagent.so pivot and running companies with agents (the $3,000 / 135 hours / burnout / 25-hour week numbers) → "What I see differently" table → credentials (Article36 not named) → Ubuntu fun fact → links.
+Sections: intro → maths kid who studied design → Pipeline and the deal he lost ("We failed too late response") → chatagent.so and running companies with agents (the $3,000 / 135 hours / burnout / 25-hour week numbers) → why he teaches it now (Gerber, the open framework) → "Yang saya lihat berbeda" table → experience (no client names) → fun fact → links.
 
 ## /products
 
@@ -96,13 +96,13 @@ Merged into [[pages#/stack]] on 2026-11-28: the old product grid (ChatAgent, Met
 
 ## /what-we-do
 
-`src/pages/what-we-do.astro` (was `/consulting`, which now redirects here) — the offer page: Fractional Head of Growth for teams that sell on WhatsApp, growth marketing measured in incremental revenue.
+`src/pages/what-we-do.astro` (was `/consulting`, which now redirects here) — the offer page: training and consulting in Agentic BPM.
 
-Sections: the three leaks (late first reply, follow-up in memory, no ad-to-paid link) → How it works (Lead Leak Audit about two weeks → Set up → Run it with you, three months minimum) → How I measure incremental revenue (`#measure`: baseline 4–8 weeks, recovered deals, holdout when volume allows, paid invoices only, estimates labelled) → fit / not a fit → FAQ (vs agency, vs consultant, price on request with audit credited, chatagent.so optional, AI behind the scenes) → close. No prices.
+Sections: why AI projects disappoint → the two offers → the method (`#measure`: three layers, 12 stages, link to the public framework) → Gerber as reference → fit / not a fit → FAQ (what Agentic BPM is, software, who builds it, jobs, cost) → close. No prices.
 
 ## /contact
 
-`src/pages/contact.astro` — three ways in: book a 30-minute call (bring the ad account, the WhatsApp inbox and two months of closed deals), email (sales team size, lead channels, what cannot be measured), LinkedIn.
+`src/pages/contact.astro` — three ways in: book a 30-minute call (bring one process that depends on the owner), email (business, team size, process or number of trainees), LinkedIn.
 
 ## /ai-agents-with-your-team
 
@@ -133,7 +133,7 @@ Data lives inline in `src/pages/ats.astro`.
 
 ## /learn
 
-`src/pages/learn/index.astro` — learning center hub for T-shaped Meta/CTWA marketers. Per [[positioning#Site Positioning#Teach-to-attract model]].
+`src/pages/learn/index.astro` — learning center hub for T-shaped Meta/CTWA marketers. Parked since 2026-11-29; it belongs to the older positioning.
 
 Sections:
 1. **Hero** — "Become a T-Shaped Meta Marketer" headline, tagline about going deep on CTWA.
@@ -197,11 +197,11 @@ ATS pages are plain HTML, standard sections, no tables/images/icons. Each includ
 
 ## /rss.xml
 
-`src/pages/rss.xml.js` — RSS feed of all non-draft posts. Uses `@astrojs/rss`. Items link to `/blog/[slug]/`.
+`src/pages/rss.xml.js` — RSS feed of the Indonesian non-draft posts. Uses `@astrojs/rss`. Items link to `/id/blog/[slug]/`.
 
 ## /stack
 
-`src/pages/stack.astro` — English portfolio of everything Anthony built and explored, framed hyperniche: systems behind sales teams that sell on WhatsApp.
+`src/pages/stack.astro` — Indonesian portfolio ("Karya") of everything Anthony built and explored, as proof that he works the way he teaches.
 
 Starts from the personal brand bank (Anthony's private brand bank): the problem is the forgotten follow-up and not knowing which ad brought the paying customer. Data is inline in the page (no collection).
 

@@ -13,9 +13,10 @@ export async function getPageCopy(slug: string): Promise<PageCopy & { body: unkn
 	if (!base) throw new Error(`No default copy for page "${slug}"`);
 	let d: Raw = {};
 	try {
-		const { entry, error } = await getEmDashEntry('pages', slug);
+		const { entry, error } = await getEmDashEntry('pages', slug, { locale: 'id' });
 		if (error) throw error;
-		if (entry) d = entry.data as Raw;
+		// The site is Indonesian: never let an older English entry win over the code copy.
+		if (entry && (entry.data as Raw).locale === 'id') d = entry.data as Raw;
 	} catch (err) {
 		// The page must still render if EmDash is unreachable: log it and use the code copy.
 		console.error(`pages/${slug}:`, err);

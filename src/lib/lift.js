@@ -25,13 +25,13 @@ export function compute({ leads, meet, close, aov, meetLift, aovLift }) {
 export function idr(v) {
 	const sign = v < 0 ? '-' : '';
 	const a = Math.abs(v);
-	if (a >= 1e9) return `${sign}IDR ${(a / 1e9).toFixed(2).replace(/\.?0+$/, '')}B`;
-	if (a >= 1e6) return `${sign}IDR ${(a / 1e6).toFixed(1).replace(/\.0$/, '')}M`;
-	return `${sign}IDR ${Math.round(a / 1e3)}K`;
+	if (a >= 1e9) return `${sign}Rp ${(a / 1e9).toFixed(2).replace(/\.?0+$/, '').replace('.', ',')} M`;
+	if (a >= 1e6) return `${sign}Rp ${(a / 1e6).toFixed(1).replace(/\.0$/, '').replace('.', ',')} jt`;
+	return `${sign}Rp ${Math.round(a / 1e3)} rb`;
 }
 
 export function count(v) {
-	return v < 100 ? v.toFixed(1).replace(/\.0$/, '') : Math.round(v).toLocaleString('en-US');
+	return v < 100 ? v.toFixed(1).replace(/\.0$/, '').replace('.', ',') : Math.round(v).toLocaleString('id-ID');
 }
 
 export function pct(r1, r2) {

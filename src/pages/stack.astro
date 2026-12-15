@@ -5,7 +5,7 @@ import { getPageCopy } from '../lib/pages';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
+import { ABPM_REPO_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_AUTHOR } from '../consts';
 import { getProjects } from '../lib/content';
 
 
@@ -13,10 +13,10 @@ import { getProjects } from '../lib/content';
 type Status = 'live' | 'internal' | 'experiment' | 'retired';
 
 const statusLabel: Record<Status, string> = {
-	live: 'Live',
+	live: 'Aktif',
 	internal: 'Internal',
-	experiment: 'Experiment',
-	retired: 'Retired',
+	experiment: 'Eksperimen',
+	retired: 'Dihentikan',
 };
 
 // Things I built. Honest status, no client names, no internal URLs.
@@ -31,57 +31,57 @@ const built: {
 		name: 'chatagent.so',
 		url: 'https://www.chatagent.so',
 		status: 'live',
-		what: 'CRM with memory for sales teams that sell over WhatsApp. It reads the conversations a team already has, labels intent and buying signals, and gives every rep a personal AI assistant that remembers the follow-up. Paying customers in logistics.',
+		what: 'CRM yang punya ingatan untuk tim yang jualan lewat WhatsApp. Membaca percakapan yang sudah ada, memberi label minat dan sinyal beli, dan memberi setiap sales asisten AI pribadi yang ingat follow-up. Sudah dipakai pelanggan berbayar di bidang logistik.',
 		stack: ['WhatsApp Business Platform', 'REST API for agents', 'OpenAI API', 'Astro + EmDash site'],
 	},
 	{
 		name: 'Read.ad',
 		url: 'https://read.ad',
 		status: 'live',
-		what: 'Ads-to-revenue layer, first built as the Meta Advertising Analysis Copilot. Joins Meta, Google and TikTok ad data with closed deals in the CRM, so the question is "which ads bring customers who pay", not "which ads bring cheap leads". Sends offline conversions back to Google Ads. Has its own MCP server, so Claude can read the numbers directly.',
+		what: 'Menghubungkan iklan dengan revenue. Awalnya bernama Meta Advertising Analysis Copilot. Menggabungkan data iklan Meta, Google, dan TikTok dengan deal di CRM, supaya terlihat iklan mana yang membawa pelanggan yang membayar. Mengirim offline conversion kembali ke Google Ads, dan punya MCP server sendiri supaya Claude bisa membaca angkanya langsung.',
 		stack: ['Meta Marketing API + Lead Ads', 'Google Ads API', 'TikTok Ads API (read-only)', 'FastAPI', 'React', 'Clerk', 'MCP', 'Starlight docs'],
 	},
 	{
 		name: 'pSEO.bot',
 		url: 'https://www.pseo.bot',
 		status: 'live',
-		what: 'Agentic SEO platform, formerly WhyRank. Search Console demand, topical maps, content coverage, indexing, AI-answer citations and an SEO task board, all exposed as MCP tools so agents do the work and people approve it. It grows its own site and several client sites.',
+		what: 'Platform agentic SEO, dulu bernama WhyRank. Data Search Console, peta topik, cakupan konten, indexing, kutipan di jawaban AI, dan papan tugas SEO, semuanya tersedia sebagai MCP tool. Agent yang mengerjakan, orang yang menyetujui. Dipakai untuk situsnya sendiri dan beberapa situs klien.',
 		stack: ['Google Search Console API', 'FastAPI', 'React + Plate editor', 'Astro + EmDash', 'Clerk OAuth MCP', 'Polar billing'],
 	},
 	{
-		name: 'Agent operations',
+		name: 'Operasional agent',
 		status: 'internal',
-		what: 'How my AI agents and I work: each agent has one job, works from the same task list as me, and a person reviews before anything ships.',
-		stack: ['Claude Code', 'Scheduled runs', 'Review gates'],
+		what: 'Cara saya bekerja bersama AI agent: setiap agent punya satu tugas, memakai daftar tugas yang sama dengan saya, dan pekerjaan penting diperiksa orang dulu.',
+		stack: ['Claude Code', 'Jadwal otomatis', 'Persetujuan manusia'],
 	},
 	{
 		name: 'RedSignal',
 		status: 'internal',
-		what: 'Watches Reddit for buying questions and pain points in a niche, scores them with an LLM, and gives agents read-only access to the signals.',
+		what: 'Memantau pertanyaan pembeli dan keluhan di Reddit untuk satu niche, menilainya dengan LLM, lalu memberi agent akses baca ke sinyalnya.',
 		stack: ['Reddit API', 'Hono', 'FastAPI', 'Neon Postgres', 'Anthropic + OpenAI APIs'],
 	},
 	{
-		name: 'Lead enrichment and lookalikes',
+		name: 'Riset dan pencarian perusahaan serupa',
 		status: 'internal',
-		what: 'Takes a company that already bought and finds similar companies, enriches them and scores fit. Now being folded into chatagent.so as an agent-ready layer.',
-		stack: ['Own research method', 'Graph database', 'React'],
+		what: 'Berangkat dari perusahaan yang sudah membeli, lalu mencari perusahaan serupa, melengkapi datanya, dan menilai kecocokannya. Sedang digabungkan ke chatagent.so.',
+		stack: ['Metode riset sendiri', 'Graph database', 'React'],
 	},
 	{
 		name: 'YouTube growth hub',
 		status: 'experiment',
-		what: 'Research tool for a YouTube channel: competitor videos, topics and ideas in one place, with an API key so agents can use it.',
+		what: 'Alat riset untuk channel YouTube: video, topik, dan ide di satu tempat, dengan API key supaya agent bisa memakainya.',
 		stack: ['YouTube Data API', 'FastAPI', 'Supabase', 'Clerk', 'BlockNote'],
 	},
 	{
 		name: 'Calendar MCP',
 		status: 'experiment',
-		what: 'Google Calendar as an MCP server, so an agent can read my schedule before it plans the week.',
+		what: 'Google Calendar sebagai MCP server, supaya agent bisa membaca jadwal saya sebelum menyusun rencana mingguan.',
 		stack: ['Google Calendar API', 'MCP'],
 	},
 	{
-		name: 'Explainer video generator',
+		name: 'Pembuat video explainer',
 		status: 'retired',
-		what: 'Tried to generate whiteboard explainer videos from a script. The output was not good enough to sell. Code kept, service shut down.',
+		what: 'Mencoba membuat video whiteboard dari naskah. Hasilnya belum cukup bagus untuk dijual. Kodenya disimpan, layanannya dimatikan.',
 		stack: ['Video generation APIs'],
 	},
 ];
@@ -89,59 +89,59 @@ const built: {
 // Integrations and tools I have connected, tested or run in production.
 const explored: { group: string; why: string; items: string[] }[] = [
 	{
-		group: 'Messaging and sales channels',
-		why: 'Where the deals actually happen.',
+		group: 'Channel percakapan dan sales',
+		why: 'Tempat deal benar-benar terjadi.',
 		items: ['WhatsApp Business Platform', 'Click-to-WhatsApp Ads', 'Telegram Bot API', 'LinkedIn', 'Email'],
 	},
 	{
-		group: 'Ad platforms',
-		why: 'Spend in, revenue out. Meta Official Tech Provider.',
+		group: 'Platform iklan',
+		why: 'Biaya masuk, revenue keluar. Meta Official Tech Provider.',
 		items: ['Meta Marketing API', 'Meta Lead Ads', 'Google Ads API (offline conversions)', 'TikTok Ads API'],
 	},
 	{
-		group: 'Search and AI answers',
-		why: 'Demand that already exists, and whether AI answers cite you.',
-		items: ['Google Search Console API', 'AI answer citation checks', 'Keyword and SERP data'],
+		group: 'Search dan jawaban AI',
+		why: 'Permintaan yang sudah ada, dan apakah jawaban AI mengutip Anda.',
+		items: ['Google Search Console API', 'Cek kutipan di jawaban AI', 'Data keyword dan SERP'],
 	},
 	{
-		group: 'Research before the first call',
-		why: 'Who to talk to, and what they already say in public. The method is my own, so the tools are not listed.',
-		items: ['Company and people research', 'Lookalike companies', 'Public social signals'],
+		group: 'Riset sebelum obrolan pertama',
+		why: 'Siapa yang perlu diajak bicara, dan apa yang sudah mereka sampaikan di publik. Metodenya milik saya, jadi alatnya tidak saya tulis.',
+		items: ['Riset perusahaan dan orang', 'Perusahaan serupa', 'Sinyal publik di media sosial'],
 	},
 	{
-		group: 'Models',
-		why: 'The right model per job, routed and priced per client.',
-		items: ['Claude (Anthropic API, Claude Code)', 'OpenAI API', 'Open-weight models'],
+		group: 'Model AI',
+		why: 'Model yang sesuai untuk setiap tugas.',
+		items: ['Claude (Anthropic API, Claude Code)', 'OpenAI API', 'Model open-weight'],
 	},
 	{
-		group: 'Agent infrastructure',
-		why: 'What makes agents safe to leave running.',
-		items: ['Model Context Protocol (MCP), server and client', 'AI spend tracked per client', 'Tracing and evals', 'Agent memory'],
+		group: 'Infrastruktur agent',
+		why: 'Yang membuat agent aman dibiarkan bekerja.',
+		items: ['Model Context Protocol (MCP), server dan client', 'Pencatatan biaya AI', 'Tracing dan evaluasi', 'Ingatan agent'],
 	},
 	{
-		group: 'Web and content',
-		why: 'Sites that agents can edit and ship.',
+		group: 'Web dan konten',
+		why: 'Situs yang bisa diedit dan dirilis agent.',
 		items: ['Astro', 'EmDash CMS', 'Starlight', 'GSAP', 'Tailwind', 'beehiiv', 'Substack'],
 	},
 	{
-		group: 'App stack',
-		why: 'The default I reach for, so each new product starts in days.',
+		group: 'Stack aplikasi',
+		why: 'Pilihan bawaan saya, supaya produk baru cepat dimulai.',
 		items: ['FastAPI', 'React', 'Hono', 'Bun', 'Clerk auth', 'Polar billing', 'PostgreSQL', 'Supabase', 'Neon'],
 	},
 	{
-		group: 'Hosting and ops',
-		why: 'One Ubuntu server for most things, edge where it pays.',
-		items: ['Ubuntu Linux, daily in the terminal', 'Dokploy', 'Docker', 'Caddy', 'Cloudflare Workers, D1, R2', 'Vercel', 'GitHub Actions', 'PostHog', 'Jam'],
+		group: 'Hosting dan operasional',
+		why: 'Satu server Ubuntu untuk hampir semuanya, edge kalau memang perlu.',
+		items: ['Ubuntu Linux, setiap hari di terminal', 'Dokploy', 'Docker', 'Caddy', 'Cloudflare Workers, D1, R2', 'Vercel', 'GitHub Actions', 'PostHog', 'Jam'],
 	},
 ];
 
 const openSource = await getProjects();
 
 const retired = [
-	{ name: 'Chat-based agent gateways', note: 'Replaced by agents working from issues. A chat thread forgets; an issue keeps the context and the owner.' },
-	{ name: 'A separate agent office UI', note: 'Looked good, nobody used it. Deleted.' },
-	{ name: 'Browser-based coding workspace', note: 'Claude Code in the terminal already did the job. Stopped to free memory on the server.' },
-	{ name: 'Machine translation for Indonesian copy', note: 'Read like a translation. Agents now write Indonesian natively from Indonesian sources.' },
+	{ name: 'Agent lewat chat', note: 'Diganti agent yang bekerja dari daftar tugas. Chat mudah lupa, tugas menyimpan konteks dan penanggung jawabnya.' },
+	{ name: 'Tampilan kantor khusus agent', note: 'Bagus dilihat, tidak ada yang memakai. Dihapus.' },
+	{ name: 'Workspace coding di browser', note: 'Claude Code di terminal sudah cukup. Dihentikan untuk menghemat memori server.' },
+	{ name: 'Terjemahan mesin untuk teks Indonesia', note: 'Terbaca seperti terjemahan. Sekarang agent menulis langsung dalam bahasa Indonesia dari sumber Indonesia.' },
 ];
 
 const personSchema = {
@@ -149,8 +149,9 @@ const personSchema = {
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'AI agent systems for WhatsApp sales teams',
+	jobTitle: 'Trainer & Konsultan Agentic BPM',
 	knowsAbout: [
+		'Agentic Business Process Management',
 		'WhatsApp Business Platform',
 		'Meta Marketing API',
 		'Model Context Protocol',
@@ -168,7 +169,7 @@ const copy = await getPageCopy('stack');
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="id">
 	<head>
 		<BaseHead
 			title={copy.title}
@@ -180,7 +181,7 @@ const copy = await getPageCopy('stack');
 				background: var(--color-paper-2);
 			}
 			main {
-				max-width: 46em;
+				max-width: min(46em, calc(100% - 2em));
 				padding: 2em 1.2em 4em;
 			}
 			h1 {
@@ -285,12 +286,12 @@ const copy = await getPageCopy('stack');
 			<h1>{copy.heading}</h1>
 			<p class="lead">{copy.intro}</p>
 			<p class="muted">
-				These are the tools behind growth marketing measured in incremental revenue. This page is the inventory: what I built, what I connected, and what I shut down. Status is honest.
+				Halaman ini inventarisnya: apa yang saya bangun, apa yang saya sambungkan, dan apa yang saya matikan. Statusnya apa adanya.
 			</p>
 
 			<hr />
 
-			<h2>Built</h2>
+			<h2>Yang saya bangun</h2>
 			{
 				built.map((b) => (
 					<section class="build">
@@ -311,13 +312,16 @@ const copy = await getPageCopy('stack');
 			<hr />
 
 			<h2>Open source</h2>
-			<p class="muted">Small tools from client work, free on GitHub.</p>
+			<p class="muted">
+				<a href={ABPM_REPO_URL}>Framework Agentic BPM</a>: 12 tahap, daftar pertanyaan, dan worksheet untuk merombak proses bisnis.
+				Di bawahnya, alat kecil dari pekerjaan klien (deskripsi dalam bahasa Inggris).
+			</p>
 			{
 				openSource.map((p) => (
 					<section class="build">
 						<div class="build-head">
 							<h3><a href={`/projects/${p.id}/`}>{p.data.title}</a></h3>
-							<span class={`status status-${p.data.status === 'wip' ? 'experiment' : 'live'}`}>{p.data.status === 'wip' ? 'Experiment' : 'Live'}</span>
+							<span class={`status status-${p.data.status === 'wip' ? 'experiment' : 'live'}`}>{p.data.status === 'wip' ? 'Eksperimen' : 'Aktif'}</span>
 						</div>
 						<p>{p.data.description}</p>
 						<ul class="tags">
@@ -331,8 +335,8 @@ const copy = await getPageCopy('stack');
 
 			<hr />
 
-			<h2>Integrations and tools I have run</h2>
-			<p class="muted">Connected, tested or in production. Grouped by the job they do, not by vendor.</p>
+			<h2>Integrasi dan alat yang pernah saya jalankan</h2>
+			<p class="muted">Tersambung, pernah diuji, atau dipakai di produksi. Dikelompokkan menurut tugasnya.</p>
 			<div class="groups">
 				{
 					explored.map((g) => (
@@ -351,8 +355,8 @@ const copy = await getPageCopy('stack');
 
 			<hr />
 
-			<h2>Tried and shut down</h2>
-			<p class="muted">Exploring means most things don't stay. These taught me the most.</p>
+			<h2>Dicoba lalu dihentikan</h2>
+			<p class="muted">Tidak semua percobaan bertahan. Ini yang paling banyak mengajari saya.</p>
 			<dl class="retired">
 				{
 					retired.map((r) => (
@@ -368,11 +372,10 @@ const copy = await getPageCopy('stack');
 
 			<div class="close">
 				<p class="lead">
-					If your team sells over WhatsApp and the follow-up lives in people's heads, that's the problem I
-					work on.
+					Ingin cara kerja seperti ini di bisnis Anda? Mulai dari satu proses dulu.
 				</p>
 				<p>
-					<a href={`mailto:${EMAIL}`}>Email me</a> · <a href={LINKEDIN_URL}>LinkedIn</a> ·
+					<a href={`mailto:${EMAIL}`}>Kirim email</a> · <a href={LINKEDIN_URL}>LinkedIn</a> ·
 					<a href={GITHUB_URL}>GitHub</a>
 				</p>
 			</div>

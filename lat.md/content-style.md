@@ -6,6 +6,10 @@ Writing rules for all content on anthony.id, especially blog posts and long-form
 
 Non-technical founders and lean marketing teams. They care about outcomes, decisions, and speed — not implementation details.
 
+## Language
+
+Every page and new post is written in Indonesian since 2026-12-15, natively and not as a translation. English posts under /blog/ stay as they are. See [[positioning#Site Positioning#Public identity]].
+
 ## Tone
 
 Set the right voice for the site.

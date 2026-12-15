@@ -1,4 +1,4 @@
-// The editable copy of the commercial pages: meta title and description (EmDash SEO panel),
+// The editable copy of the commercial pages, in Indonesian since 2026-12-15 (EmDash locale `id`): meta title and description (EmDash SEO panel),
 // the H1, the intro under it and the primary call to action. EmDash's `pages` collection
 // holds the live values; these are the values the pages had when the collection was made.
 // They are the seed (scripts/emdash-import/build-seed.mjs) and the fallback when an entry or
@@ -20,70 +20,70 @@ export interface PageCopy {
 /** Keyed by EmDash slug; `home` is `/`, every other slug is `/<slug>`. */
 export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	home: {
-		name: 'Home',
-		title: 'Anthony Christmantoro, Fractional Head of Growth for WhatsApp sales teams',
+		name: 'Beranda',
+		title: 'Anthony Christmantoro, Trainer & Konsultan Agentic BPM',
 		description:
-			'Growth you can see in the bank. Growth marketing for owners, measured in incremental revenue, not reach: I find where leads leak between the ad and the paid invoice, fix it, and review one number with you every week.',
-		heading: 'Growth you can see in the bank.',
-		intro: 'Growth marketing for owners, measured in incremental revenue, not reach.',
-		ctaLabel: 'Book a 30 minute call',
+			'Saya bantu owner merapikan proses bisnis dulu, baru memasang AI agent di bagian yang tepat. Training dan konsultasi Agentic BPM, supaya bisnis jalan tanpa semua harus lewat Anda.',
+		heading: 'Bisnis jalan tanpa semua harus lewat Anda.',
+		intro: 'Saya Anthony, trainer dan konsultan Agentic BPM. Saya bantu owner merapikan proses dulu, baru memasang AI agent di bagian yang tepat.',
+		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
 	'what-we-do': {
-		name: 'What we do',
-		title: 'Fractional Head of Growth for WhatsApp sales teams, Anthony Christmantoro',
+		name: 'Layanan',
+		title: 'Training & Konsultasi Agentic BPM, Anthony Christmantoro',
 		description:
-			'Growth marketing measured in incremental revenue. A Lead Leak Audit, the setup, then a weekly review as your fractional Head of Growth, for companies whose sales happen on WhatsApp.',
-		heading: 'Fractional Head of Growth for teams that sell on WhatsApp.',
-		intro: 'Growth marketing measured in incremental revenue: the revenue that would not exist without the work.',
-		ctaLabel: 'Book a 30 minute call',
+			'Training untuk owner dan tim, serta konsultasi untuk merombak satu proses sampai hasilnya terukur. Mulai dari masalah bisnis, baru ke AI agent.',
+		heading: 'Training dan konsultasi Agentic BPM.',
+		intro: 'Agentic BPM adalah cara mengelola proses bisnis ketika sebagian pekerjaannya dijalankan AI agent. Saya mulai dari masalah bisnisnya. Agent datang paling akhir.',
+		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
 	'ai-agents-with-your-team': {
-		name: 'AI agents with your team',
-		title: 'How to Put AI Agents to Work With Your Existing Team — Anthony Christmantoro',
+		name: 'AI agent dan tim Anda',
+		title: 'Cara Memakai AI Agent Bersama Tim yang Sudah Ada, Anthony Christmantoro',
 		description:
-			'Most AI adoption fails because companies try to replace people instead of giving them a teammate. A practical model for handing work between your team and an AI agent.',
-		heading: 'Put AI agents to work with the team you already have',
+			'Banyak adopsi AI gagal karena agent dianggap pengganti orang. Ini cara praktis membagi kerja antara tim Anda dan AI agent.',
+		heading: 'Pakai AI agent bersama tim yang sudah Anda punya',
 		intro:
-			'Most AI projects fail for a boring reason. Companies treat the agent as a replacement, so the team quietly refuses to use it. The ones that work treat the agent as a new colleague with a narrow job and a clear handoff.',
+			'Banyak proyek AI gagal karena alasan yang sederhana. Agent diperlakukan sebagai pengganti, jadi tim diam-diam menolak memakainya. Yang berhasil memperlakukan agent sebagai rekan kerja baru: tugasnya sempit, serah terimanya jelas.',
 	},
 	about: {
-		name: 'About',
-		title: 'About Anthony Christmantoro, Fractional Head of Growth',
+		name: 'Tentang',
+		title: 'Tentang Anthony Christmantoro, Trainer & Konsultan Agentic BPM',
 		description:
-			'A maths kid who studied design, co-founded a lead generation agency, built chatagent.so, and now works as a fractional Head of Growth measured in incremental revenue.',
-		heading: 'About',
+			'Anak matematika yang kuliah desain, ikut mendirikan agency lead generation, membangun chatagent.so, dan sekarang menjalankan bisnisnya bersama AI agent.',
+		heading: 'Tentang saya',
 		intro:
-			'I’m Anthony. I work as a fractional Head of Growth for companies whose sales happen on WhatsApp, and I measure the work in incremental revenue.',
+			'Saya Anthony, trainer dan konsultan Agentic BPM. Yang saya ajarkan adalah cara kerja yang saya pakai sendiri untuk menjalankan bisnis saya.',
 	},
 	contact: {
-		name: 'Contact',
-		title: 'Contact Anthony Christmantoro, Fractional Head of Growth',
+		name: 'Kontak',
+		title: 'Kontak Anthony Christmantoro, Trainer & Konsultan Agentic BPM',
 		description:
-			'Book a call about the leads leaking between your ads and your paid invoices. Growth marketing measured in incremental revenue, for teams that sell on WhatsApp.',
-		heading: 'Contact',
+			'Jadwalkan obrolan 30 menit tentang satu proses yang masih bergantung pada Anda. Untuk training tim atau konsultasi Agentic BPM.',
+		heading: 'Kontak',
 		intro:
-			'Most conversations start with one question: where do your leads leak between the ad and the paid invoice? Book a call, or email me, and bring three things.',
+			'Obrolan biasanya mulai dari satu pertanyaan: pekerjaan apa yang langsung berhenti kalau Anda tidak ada? Jadwalkan waktu, atau kirim email.',
 	},
 	stack: {
-		name: 'Stack',
-		title: 'Stack: the tools behind Anthony Christmantoro’s growth work',
+		name: 'Karya',
+		title: 'Karya: sistem dan AI agent yang dibangun Anthony Christmantoro',
 		description:
-			'Products, integrations and AI agent infrastructure I have built and run: WhatsApp sales CRM, ads-to-revenue attribution, agentic SEO, MCP servers and the agents that operate them.',
-		heading: 'I build the systems behind sales teams that sell on WhatsApp.',
+			'Produk, integrasi, dan infrastruktur AI agent yang saya bangun dan jalankan: CRM WhatsApp, atribusi iklan ke revenue, agentic SEO, dan MCP server.',
+		heading: 'Sistem yang saya bangun dan jalankan sendiri.',
 		intro:
-			'One narrow problem: deals die on day three because nobody remembers the follow-up, and nobody can tell which ad brought the customer who paid. I work on that problem only, from the WhatsApp conversation to the CRM, back to the ad that started it, with AI agents doing the work behind the scenes and people keeping the relationship.',
+			'Saya tidak hanya mengajar Agentic BPM. Saya memakainya setiap hari: AI agent mengerjakan bagian yang berulang, orang memegang keputusan dan hubungan dengan pelanggan.',
 	},
 	youtube: {
 		name: 'YouTube',
-		title: 'YouTube: growth marketing measured in incremental revenue',
+		title: 'YouTube: proses bisnis dan AI agent untuk owner',
 		description:
-			"I share practical insights on how to grow a business that's profitable, scalable, and built for the long term. Topics include CAC, LTV, ROAS, cash flow, AI systems, and WhatsApp commerce.",
-		heading: 'Growth marketing, measured in incremental revenue',
+			'Channel YouTube Anthony Christmantoro tentang menjalankan bisnis dengan proses yang rapi dan AI agent, lengkap dengan angka yang sebenarnya.',
+		heading: 'Menjalankan bisnis dengan AI agent, dengan angka yang sebenarnya',
 		intro:
-			"I share practical insights on how to grow a business that's profitable, scalable, and built for the long term—not just one that gets more traffic.",
-		ctaLabel: 'Subscribe on YouTube',
+			'Saya berbagi cara kerjanya, biayanya, dan apa yang rusak di tengah jalan. Untuk owner yang ingin bisnisnya jalan tanpa harus diawasi terus.',
+		ctaLabel: 'Subscribe di YouTube',
 		ctaUrl: YOUTUBE_URL,
 	},
 };

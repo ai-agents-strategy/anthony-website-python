@@ -1,26 +1,27 @@
 ---
 // @lat: [[pages#Shared header and footer]]
 // One footer for every page: the secondary destinations that do not fit the header.
-import { EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
+import { ABPM_REPO_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
 
 const year = new Date().getFullYear();
 
 const groups = [
 	{
-		title: 'site',
+		title: 'situs',
 		links: [
-			{ href: '/blog', label: 'blog' },
-			{ href: '/about', label: 'about' },
+			{ href: '/id/blog', label: 'tulisan' },
+			{ href: '/about', label: 'tentang' },
 			{ href: '/youtube', label: 'youtube' },
-			{ href: '/contact', label: 'contact' },
+			{ href: '/contact', label: 'kontak' },
 		],
 	},
 	{
-		title: 'elsewhere',
+		title: 'di tempat lain',
 		links: [
 			{ href: LINKEDIN_URL, label: 'LinkedIn' },
 			{ href: GITHUB_URL, label: 'GitHub' },
-			{ href: YOUTUBE_URL, label: 'YouTube channel' },
+			{ href: ABPM_REPO_URL, label: 'Framework Agentic BPM' },
+			{ href: YOUTUBE_URL, label: 'Channel YouTube' },
 			{ href: `mailto:${EMAIL}`, label: EMAIL },
 		],
 	},

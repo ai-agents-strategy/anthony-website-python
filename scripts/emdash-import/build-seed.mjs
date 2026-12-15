@@ -122,6 +122,7 @@ const projects = read('projects').map(({ slug, fm, body: md }) => ({
 const pages = Object.entries(PAGE_DEFAULTS).map(([slug, p]) => ({
 	id: `page-${slug}`,
 	slug,
+	locale: 'id',
 	status: 'published',
 	data: clean({ title: p.name, heading: p.heading, intro: p.intro, cta_label: p.ctaLabel, cta_url: p.ctaUrl }),
 }));
@@ -136,7 +137,7 @@ const seed = {
 	},
 	settings: {
 		title: 'Anthony Christmantoro',
-		tagline: 'Growth marketing measured in incremental revenue',
+		tagline: 'Trainer & Konsultan Agentic BPM',
 		url: 'https://www.anthony.id',
 		timezone: 'Asia/Jakarta',
 		dateFormat: 'MMM d, yyyy',

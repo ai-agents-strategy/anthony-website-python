@@ -7,13 +7,13 @@ import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import LiftCalculator from '../components/LiftCalculator.astro';
-import { BOOK_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
+import { ABPM_REPO_URL, BOOK_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
 import '../styles/home.css';
 
 import { getListedPosts } from '../lib/content';
 
 
-const posts = (await getListedPosts()).slice(0, 5);
+const posts = (await getListedPosts('id')).slice(0, 5);
 
 
 const personSchema = {
@@ -21,17 +21,17 @@ const personSchema = {
 	'@type': 'Person',
 	name: SITE_AUTHOR,
 	url: Astro.site?.toString(),
-	jobTitle: 'Fractional Head of Growth',
+	jobTitle: 'Trainer & Konsultan Agentic BPM',
 	description:
-		'Growth marketing measured in incremental revenue, for companies whose sales happen on WhatsApp.',
-	knowsAbout: ['Growth marketing', 'Incremental revenue', 'Marketing engineering', 'Linux (Ubuntu)', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
+		'Training dan konsultasi Agentic Business Process Management untuk owner bisnis di Indonesia.',
+	knowsAbout: ['Agentic Business Process Management', 'Business process improvement', 'Process redesign', 'Incremental revenue', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
 	sameAs: [GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL],
 };
 
 const steps = [
-	{ cmd: 'audit', title: 'Lead Leak Audit', line: 'I trace your leads from the ad to the paid invoice and find where they leak.' },
-	{ cmd: 'setup', title: 'Set up', line: 'Tracking, a follow-up that does not depend on memory, and one weekly report.' },
-	{ cmd: 'run --weekly', title: 'Run it with you', line: 'Your fractional Head of Growth. One number every week: incremental revenue.' },
+	{ cmd: 'training', title: 'Training', line: 'Owner dan tim belajar membaca proses, lalu menentukan mana yang dikerjakan agent dan mana yang tetap dipegang orang.' },
+	{ cmd: 'konsultasi', title: 'Konsultasi', line: 'Kita ambil satu proses, cari akar masalahnya, rombak alurnya, lalu ukur hasilnya.' },
+	{ cmd: 'framework --open', title: 'Framework terbuka', line: 'Metodenya saya buka di GitHub: 12 tahap, daftar pertanyaan, dan worksheet. Bebas dipakai.' },
 ];
 
 // Meta, H1, intro and primary button come from EmDash (`pages/home`), see src/lib/pages.ts.
@@ -40,7 +40,7 @@ const copy = await getPageCopy('home');
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="id">
 	<head>
 		<HeadMeta
 			title={copy.title}
@@ -63,25 +63,24 @@ const copy = await getPageCopy('home');
 						<p class="lead">{copy.intro}</p>
 						<p class="actions">
 							<a class="btn btn--primary" href={copy.ctaUrl}>{copy.ctaLabel}</a>
-							<a class="btn btn--secondary" href="/what-we-do">How it works</a>
+							<a class="btn btn--secondary" href="/what-we-do">Lihat cara kerjanya</a>
 						</p>
 					</div>
-					<figure class="session well" aria-label="Example: a monthly growth report in incremental revenue">
-						<figcaption class="session-head"><span>anthony@ubuntu:~/your-company</span><span>example numbers</span></figcaption>
-<pre><span class="ln cmd"><span class="prompt">~ $</span> growth report <span class="arg">--month nov</span></span>
-<span class="ln"><span class="out">  paid invoices   oct   IDR 412M</span></span>
-<span class="ln"><span class="out">                  nov   IDR 468M</span></span>
-<span class="ln"><span class="out">  baseline        nov   IDR 431M</span></span>
-<span class="ln"><span class="ok">  incremental revenue   +IDR 37M</span></span>
+					<figure class="session well" aria-label="Contoh: membaca satu proses bisnis, dari masalah sampai perbaikan">
+						<figcaption class="session-head"><span>anthony@ubuntu:~/bisnis-anda</span><span>angka contoh</span></figcaption>
+<pre><span class="ln cmd"><span class="prompt">~ $</span> proses cek <span class="arg">--nama follow-up-lead</span></span>
+<span class="ln"><span class="out">  lead masuk       500 / bulan</span></span>
+<span class="ln"><span class="out">  di-follow-up     40%</span></span>
+<span class="ln"><span class="out">  tidak disentuh   300 lead</span></span>
 
-<span class="ln cmd"><span class="prompt">~ $</span> growth explain <span class="arg">--incremental</span></span>
-<span class="ln"><span class="out">  + 23 deals from chats nobody answered</span></span>
-<span class="ln"><span class="out">  + first reply: 4 hours to 12 minutes</span></span>
-<span class="ln"><span class="out">  = ad spend: unchanged</span></span>
+<span class="ln cmd"><span class="prompt">~ $</span> proses cari <span class="arg">--akar-masalah</span></span>
+<span class="ln"><span class="out">  lead masuk tanpa penanggung jawab</span></span>
+<span class="ln"><span class="out">  follow-up bergantung pada ingatan</span></span>
 
-<span class="ln cmd"><span class="prompt">~ $</span> growth next <span class="arg">--week 49</span></span>
-<span class="ln"><span class="out">  fix: follow-up stops on day 3</span></span>
-<span class="ln"><span class="ok">  review with the owner, monday 09:00</span></span>
+<span class="ln cmd"><span class="prompt">~ $</span> proses rombak <span class="arg">--agent paling-akhir</span></span>
+<span class="ln"><span class="out">  1. aturan pembagian lead</span></span>
+<span class="ln"><span class="out">  2. agent menyiapkan follow-up</span></span>
+<span class="ln"><span class="ok">  3. sales menyetujui, lalu kirim</span></span>
 <span class="ln cmd"><span class="prompt">~ $</span> <span class="caret" aria-hidden="true"></span></span></pre>
 					</figure>
 				</div>
@@ -90,19 +89,22 @@ const copy = await getPageCopy('home');
 			<section class="section section--l" aria-labelledby="diff-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="diff-h">Your leads aren’t the problem.</h2>
-						<p>What happens after they message you is. Ads, agency, freelancer, WhatsApp, and nobody owns the number.</p>
+						<h2 id="diff-h">Punya bisnis, atau punya pekerjaan?</h2>
+						<p>
+							Di buku <cite>The E-Myth Revisited</cite>, Michael E. Gerber menulis bahwa owner yang bisnisnya bergantung
+							pada dirinya sebenarnya hanya punya pekerjaan. Jalan keluarnya: bangun sistemnya.
+						</p>
 					</div>
 					<div class="diff well" data-reveal>
-						<div class="diff-head"><span>--- a/your-sales-team</span><span>+++ b/with-the-system</span></div>
+						<div class="diff-head"><span>--- a/bergantung-pada-owner</span><span>+++ b/dijalankan-sistem</span></div>
 						<ol data-stagger>
-							<li class="hunk"><span class="sign"></span><span>@@ from the ad to the closed deal @@</span></li>
-							<li class="del"><span class="sign">-</span><span>follow-up lives in people’s heads and chats</span></li>
-							<li class="del"><span class="sign">-</span><span>reports stop at leads and clicks</span></li>
-							<li class="del"><span class="sign">-</span><span>three reports, nobody answers for the number</span></li>
-							<li class="add"><span class="sign">+</span><span>every conversation readable in one CRM</span></li>
-							<li class="add"><span class="sign">+</span><span>every deal traced to the ad that started it</span></li>
-							<li class="add"><span class="sign">+</span><span>agents do the busywork, your team keeps the relationship</span></li>
+							<li class="hunk"><span class="sign"></span><span>@@ satu minggu di bisnis Anda @@</span></li>
+							<li class="del"><span class="sign">-</span><span>semua keputusan menunggu owner</span></li>
+							<li class="del"><span class="sign">-</span><span>SOP ada, tapi tidak ada yang membacanya</span></li>
+							<li class="del"><span class="sign">-</span><span>pekerjaan diingat di kepala dan di chat</span></li>
+							<li class="add"><span class="sign">+</span><span>setiap langkah punya satu penanggung jawab</span></li>
+							<li class="add"><span class="sign">+</span><span>agent menjalankan bagian yang berulang dari SOP</span></li>
+							<li class="add"><span class="sign">+</span><span>owner hanya memutuskan yang memang perlu owner</span></li>
 						</ol>
 					</div>
 				</div>
@@ -111,40 +113,40 @@ const copy = await getPageCopy('home');
 			<section class="section" aria-labelledby="proof-h" data-flow>
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="proof-h">From the first ad to the paid invoice.</h2>
-						<p>Most reports stop at the click. I follow the lead to the bank, because that is where incremental revenue shows up.</p>
+						<h2 id="proof-h">Rapikan prosesnya dulu. Agent paling akhir.</h2>
+						<p>Agent yang dipasang di proses berantakan hanya membuat berantakannya lebih cepat. Jadi urutannya begini.</p>
 					</div>
 					<ol class="funnel">
 						<li>
-							<p class="stage">upper funnel</p>
+							<p class="stage">1. pahami bisnisnya</p>
 							<dl>
-								<div data-log="ad 2385 · audience: logistics owners · creative: video-03"><dt>impression</dt><dd>which ad, audience and creative</dd></div>
-								<div data-log="wa.me link opened · ref=ad_2385 carried into the chat"><dt>click</dt><dd>the ad id rides along into WhatsApp</dd></div>
+								<div data-log="60% lead tidak pernah di-follow-up"><dt>masalah</dt><dd>apa yang hilang, dalam uang atau jam</dd></div>
+								<div data-log="lead masuk tanpa penanggung jawab"><dt>akar</dt><dd>mengapa itu terjadi, dengan bukti</dd></div>
 							</dl>
 						</li>
 						<li>
-							<p class="stage">middle funnel</p>
+							<p class="stage">2. rombak prosesnya</p>
 							<dl>
-								<div data-log="first reply in 2m 14s · owner: rep-2"><dt>chat</dt><dd>first reply time, and who owns the lead</dd></div>
-								<div data-log="intent: price quote · 3 shipments a week · label: hot"><dt>qualified</dt><dd>intent and buying signals labelled</dd></div>
+								<div data-log="lead masuk, kualifikasi, pembagian, follow-up"><dt>sekarang</dt><dd>bagaimana kerja benar-benar berjalan</dd></div>
+								<div data-log="satu aturan pembagian, satu standar follow-up"><dt>baru</dt><dd>buang, sederhanakan, standarkan</dd></div>
 							</dl>
 						</li>
 						<li>
-							<p class="stage">bottom funnel</p>
+							<p class="stage">3. pasang agent</p>
 							<dl>
-								<div data-log="quote sent · follow-ups on day 1, 3 and 7 · stage: negotiation"><dt>deal</dt><dd>quote, follow-ups, stage in the CRM</dd></div>
-								<div data-log="invoice paid · matched back to ad 2385 · ad cost of this deal: IDR 410K"><dt>paid</dt><dd>the invoice matched back to the ad</dd></div>
+								<div data-log="agent menyiapkan follow-up, sales menyetujui"><dt>agent</dt><dd>tugas sempit, batas keputusan jelas</dd></div>
+								<div data-log="waktu respons dan conversion dibandingkan dengan baseline"><dt>ukur</dt><dd>bandingkan dengan angka sebelum mulai</dd></div>
 							</dl>
 						</li>
 					</ol>
-					<p class="trace" aria-hidden="true"><span>ad_id</span><span class="line"><span class="fill"></span></span><span>invoice</span></p>
+					<p class="trace" aria-hidden="true"><span>masalah</span><span class="line"><span class="fill"></span></span><span>hasil</span></p>
 					<div class="run well">
-						<div class="run-head"><span>$ trace lead --sample-run</span><button type="button" class="run-replay">replay</button></div>
-						<p class="run-log">[6/6] paid  {'invoice paid · matched back to ad 2385 · ad cost of this deal: IDR 410K'}</p>
+						<div class="run-head"><span>$ proses jalankan --contoh</span><button type="button" class="run-replay">ulangi</button></div>
+						<p class="run-log">[6/6] ukur  waktu respons dan conversion dibandingkan dengan baseline</p>
 					</div>
 					<p class="figures-note">
-						Four years co-founding Pipeline, a B2B lead generation agency: I built its CRM and automation and carried
-						the P&amp;L. Before that, marketing lead at a fintech startup and at Afterpay Indonesia.
+						Saya menjalankan bisnis saya sendiri bersama AI agent. Sebelumnya saya ikut mendirikan Pipeline, agency
+						lead generation B2B, dan menjalankannya empat tahun: membangun CRM dan otomasinya, dan memegang P&amp;L-nya.
 					</p>
 				</div>
 			</section>
@@ -154,8 +156,8 @@ const copy = await getPageCopy('home');
 			<section class="section section--l" aria-labelledby="build-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="build-h">How it works.</h2>
-						<p>Fractional Head of Growth: part-time, in your weekly review, answering for the number.</p>
+						<h2 id="build-h">Cara kita bekerja sama.</h2>
+						<p>Mulai dari satu proses. Alatnya dipilih belakangan.</p>
 					</div>
 					<ol class="rows" data-reveal data-stagger>
 						{steps.map((st) => (
@@ -165,28 +167,28 @@ const copy = await getPageCopy('home');
 							</li>
 						))}
 					</ol>
-					<p class="more"><a href="/what-we-do">How I measure incremental revenue</a></p>
+					<p class="more"><a href="/what-we-do">Detail training dan konsultasi</a> · <a href={ABPM_REPO_URL}>Buka framework di GitHub</a></p>
 				</div>
 			</section>
 
-			<section class="section statement" aria-label="How I work">
+			<section class="section statement" aria-label="Prinsip kerja">
 				<div class="container" data-reveal>
-					<p>AI works behind the scenes. <span class="muted">People keep the relationship.</span></p>
+					<p>Agent menjalankan sistem. <span class="muted">Owner dan tim menjalankan agent-nya.</span></p>
 				</div>
 			</section>
 
 			<section class="section" aria-labelledby="fit-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="fit-h">Who this is for.</h2>
+						<h2 id="fit-h">Untuk siapa ini.</h2>
 					</div>
 					<table class="fit" data-reveal>
-						<thead class="visually-hidden"><tr><th scope="col">flag</th><th scope="col">your team</th></tr></thead>
+						<thead class="visually-hidden"><tr><th scope="col">tanda</th><th scope="col">bisnis Anda</th></tr></thead>
 						<tbody>
-							<tr><td>--fit</td><td>Sales happen on WhatsApp, and leads go cold before the reply.</td></tr>
-							<tr><td>--fit</td><td>Owner-led or family business that judges marketing by the bank.</td></tr>
-							<tr><td>--fit</td><td>Long sales cycles, personal touch.</td></tr>
-							<tr class="no"><td>--not-a-fit</td><td>If someone buys in five minutes, you do not need me.</td></tr>
+							<tr><td>--cocok</td><td>Bisnis keluarga atau bisnis yang dipimpin owner, dan sudah punya tim.</td></tr>
+							<tr><td>--cocok</td><td>Anda generasi kedua dan ingin merapikan cara kerja yang diwariskan.</td></tr>
+							<tr><td>--cocok</td><td>Pekerjaan tim tersebar di Excel, WhatsApp, dan ingatan orang.</td></tr>
+							<tr class="no"><td>--belum-cocok</td><td>Anda ingin beli AI dulu, baru mencari masalahnya.</td></tr>
 						</tbody>
 					</table>
 				</div>
@@ -197,16 +199,16 @@ const copy = await getPageCopy('home');
 					<section class="section" aria-labelledby="writing-h">
 						<div class="container">
 							<div class="head">
-								<h2 id="writing-h">Writing.</h2>
-								<p><a href="/blog">All posts</a></p>
+								<h2 id="writing-h">Tulisan.</h2>
+								<p><a href="/id/blog">Semua tulisan</a></p>
 							</div>
 							<ul class="posts">
 								{posts.map((post) => (
 									<li>
 										<time datetime={post.data.publishedAt.toISOString()}>
-											<FormattedDate date={post.data.publishedAt} />
+											<FormattedDate date={post.data.publishedAt} lang="id" />
 										</time>
-										<a href={`/blog/${post.id}/`}>{post.data.title}</a>
+										<a href={`/id/blog/${post.id}/`}>{post.data.title}</a>
 									</li>
 								))}
 							</ul>
@@ -214,16 +216,16 @@ const copy = await getPageCopy('home');
 					</section>
 				)
 			}
-			<section class="closing" aria-label="Book a call">
+			<section class="closing" aria-label="Jadwalkan obrolan">
 				<div class="container">
-				<p class="close">Bring your ad account and your WhatsApp inbox.</p>
+				<p class="close">Bawa satu proses yang selalu kembali ke meja Anda.</p>
 				<p class="actions">
-					<a class="btn btn--primary" href={BOOK_URL}>Book a 30 minute call</a>
-					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Email me</a>
+					<a class="btn btn--primary" href={BOOK_URL}>Ngobrol 30 menit</a>
+					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Kirim email</a>
 				</p>
 				<div class="fun-fact well">
 					<p><span class="prompt">~ $</span> cat fun-fact.txt</p>
-					<p>A marketer who runs Ubuntu and works in the terminal every day.</p>
+					<p>Orang marketing yang memakai Ubuntu dan bekerja di terminal setiap hari.</p>
 				</div>
 			</div>
 			</section>
