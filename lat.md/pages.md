@@ -15,13 +15,14 @@ The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta 
 Sections (Agentic BPM version, 2026-12-15):
 1. **Hero** — badge "Strategic Technical Partner", the H1 (the part after the first comma is green) and the bridge figure: what the owner says → a written process → team, AI agent and vendor. A photo of Anthony can join it later.
 2. **Kamu paham bisnisnya. Saya menjembatani ke sistemnya.** — three roles: menerjemahkan, merancang, memilih vendor.
-3. **Kalau kamu libur, apa yang ikut berhenti?** — credits Gerber's *The E-Myth Revisited*; two cards, now and after.
-4. **Kita mulai dari sales** — a leak chart with example numbers, then chatagent.so as the disclosed example.
-5. **Berapa yang bisa kembali dari lead yang sudah ada?** — see [[pages#/#Lift calculator]].
-6. **Vendor bicara fitur. Kamu butuh jawaban.** — four questions to ask a vendor and the disclosure about his own companies.
-7. **Untuk siapa ini** — fit and not a fit.
-8. **Tulisan** — latest 5 Indonesian posts.
-9. **Closing** — "Bawa satu proses yang hanya kamu yang paham."
+3. **Teknologi yang saya bangun, bukan hanya saya sarankan.** — chatagent.so, Read.ad, pSEO.bot and Pipeline, each with a real screenshot (`src/assets/products/`, 1200 px WebP), the owner's problem first and Anthony's role. Pipeline is labelled as a company he co-founded, not his own product. Retake a screenshot when that homepage changes.
+4. **Kalau kamu libur, apa yang ikut berhenti?** — credits Gerber's *The E-Myth Revisited*; two cards, now and after.
+5. **Kita mulai dari sales** — a leak chart with example numbers, then chatagent.so as the disclosed example.
+6. **Berapa yang bisa kembali dari lead yang sudah ada?** — see [[pages#/#Lift calculator]].
+7. **Vendor bicara fitur. Kamu butuh jawaban.** — four questions to ask a vendor and the disclosure about his own companies.
+8. **Untuk siapa ini** — fit and not a fit.
+9. **Tulisan** — latest 5 Indonesian posts.
+10. **Closing** — "Bawa satu proses yang hanya kamu yang paham."
 
 No prices. Person JSON-LD jobTitle is "Strategic Technical Partner, Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
 

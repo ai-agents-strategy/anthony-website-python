@@ -9,6 +9,10 @@ import Footer from '../components/Footer.astro';
 import LiftCalculator from '../components/LiftCalculator.astro';
 import { ABPM_REPO_URL, BOOK_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL, SITE_AUTHOR } from '../consts';
 import '../styles/home.css';
+import chatagentShot from '../assets/products/chatagent.webp';
+import readadShot from '../assets/products/readad.webp';
+import pseoShot from '../assets/products/pseo.webp';
+import pipelineShot from '../assets/products/pipeline.webp';
 
 import { getListedPosts } from '../lib/content';
 
@@ -32,6 +36,13 @@ const roles = [
 	{ title: 'Menerjemahkan', line: 'Saya menggali cara kamu mengambil keputusan, lalu menuliskannya jadi aturan dan langkah yang dipahami tim.', get: 'Pengalaman kamu tidak hilang saat kamu tidak di tempat.' },
 	{ title: 'Merancang', line: 'Saya menyusun prosesnya: siapa memegang apa, mana yang disiapkan AI agent, dan mana yang tetap diputuskan orang.', get: 'Tim tahu tugasnya. Agent tahu batasnya.' },
 	{ title: 'Memilih vendor', line: 'Saya menerjemahkan proposal teknis ke bahasa bisnis, dan menyiapkan pertanyaan yang perlu dijawab vendor.', get: 'Kamu memutuskan dengan paham, bukan dengan menebak.' },
+];
+
+const products = [
+	{ name: 'chatagent.so', url: 'https://www.chatagent.so/id/', role: 'Produk saya', shot: chatagentShot, ask: 'Lead masuk, tapi hilang sebelum closing?', line: 'Aplikasi sales untuk tim yang jualan lewat WhatsApp. Chat, follow-up, dan deal terlihat dalam satu alur.' },
+	{ name: 'Read.ad', url: 'https://www.read.ad/', role: 'Produk saya', shot: readadShot, ask: 'Iklan jalan, tapi tidak tahu mana yang menghasilkan?', line: 'Menghubungkan data iklan Meta, Google, dan TikTok ke Claude. Kamu tinggal bertanya, lalu membaca jawabannya.' },
+	{ name: 'pSEO.bot', url: 'https://www.pseo.bot/', role: 'Produk saya', shot: pseoShot, ask: 'Website ada, tapi sepi dari Google?', line: 'AI agent menemukan halaman yang kurang dan menyiapkan draf. Orang yang menyetujui sebelum tayang.' },
+	{ name: 'Pipeline', url: 'https://www.pipeline.co.id/', role: 'Perusahaan yang saya ikut dirikan', shot: pipelineShot, ask: 'Butuh tim yang mengerjakannya?', line: 'Mengelola alur dari iklan, chat WhatsApp, sampai penjualan, untuk bisnis di Indonesia.' },
 ];
 
 // Example numbers, labelled as such on the page.
@@ -125,6 +136,30 @@ const h1Accent = h1Rest.join(', ');
 							</li>
 						))}
 					</ol>
+				</div>
+			</section>
+
+			<section class="section section--after" aria-labelledby="products-h">
+				<div class="container">
+					<div class="head" data-reveal>
+						<h2 id="products-h">Teknologi yang saya bangun, <span class="hl">bukan hanya saya sarankan.</span></h2>
+						<p>Setiap produk berangkat dari satu masalah bisnis. Dari sini kamu bisa menilai sendiri cara saya bekerja.</p>
+					</div>
+					<ul class="products">
+						{products.map((p) => (
+							<li class="card" data-reveal>
+								<a href={p.url}>
+									<img src={p.shot.src} width={p.shot.width} height={p.shot.height} alt={`Halaman depan ${p.name}`} loading="lazy" decoding="async" />
+									<span class="product-text">
+										<span class="product-head"><strong>{p.name}</strong><span>{p.role}</span></span>
+										<span class="product-ask">{p.ask}</span>
+										<span class="product-line">{p.line}</span>
+									</span>
+								</a>
+							</li>
+						))}
+					</ul>
+					<p class="more"><a href="/stack">Lihat semua yang saya bangun</a></p>
 				</div>
 			</section>
 

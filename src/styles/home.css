@@ -75,6 +75,22 @@ a:not([class]):hover { color: var(--color-ink); }
 .card--before li::before { content: "✕"; color: var(--color-warn); }
 .card--after li::before { content: "✓"; color: var(--color-accent); }
 
+/* Products: real screens, each opened by the owner's problem */
+.section--after { padding-top: 0; }
+.products { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); }
+.products .card { overflow: hidden; }
+.products a { display: block; height: 100%; color: inherit; text-decoration: none; }
+.products a:focus-visible { outline-offset: -2px; border-radius: var(--radius-card); }
+.products img { width: 100%; border-bottom: 1px solid var(--color-rule); }
+.product-text { display: grid; gap: var(--space-xs); padding: 1.5rem 1.75rem 1.75rem; }
+.product-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; }
+.product-head strong { font-size: 1.3125rem; font-weight: 600; letter-spacing: -0.02em; transition: color var(--dur-micro) ease-out; }
+.products a:hover strong { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.product-head span { color: var(--color-muted); font-size: 0.9375rem; }
+.product-ask { color: var(--color-accent); font-weight: 600; }
+.product-line { color: var(--color-ink-2); }
+.more { margin-top: var(--space-xl); }
+
 /* Where leads leak */
 .leak { margin: 0; padding: 1.75rem 2rem; }
 .leak figcaption { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; margin-bottom: var(--space-lg); }
@@ -116,7 +132,8 @@ a:not([class]):hover { color: var(--color-ink); }
 	.roles { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 40rem) {
-	.compare { grid-template-columns: minmax(0, 1fr); }
+	.compare, .products { grid-template-columns: minmax(0, 1fr); }
+	.product-text { padding: 1.25rem; }
 	.compare .card, .leak, .asks { padding: 1.5rem 1.25rem; }
 	.leak li { grid-template-columns: minmax(0, 1fr) auto; }
 	.leak-track { grid-column: 1 / -1; grid-row: 2; }

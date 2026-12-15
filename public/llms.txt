@@ -24,3 +24,7 @@
 - [chatagent.so](https://www.chatagent.so): aplikasi sales untuk tim yang jualan lewat WhatsApp
 - [Read.ad](https://read.ad): menghubungkan iklan dengan revenue
 - [pSEO.bot](https://www.pseo.bot): platform agentic SEO
+
+## Perusahaan yang ikut didirikan
+
+- [Pipeline](https://www.pipeline.co.id): agency lead generation WhatsApp untuk bisnis di Indonesia
