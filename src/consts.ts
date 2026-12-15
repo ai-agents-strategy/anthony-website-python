@@ -1,6 +1,6 @@
 export const SITE_TITLE = 'Anthony Christmantoro';
 export const SITE_DESCRIPTION =
-	'Trainer dan konsultan Agentic BPM. Merapikan proses bisnis dulu, baru memasang AI agent di bagian yang tepat.';
+	'Saya bantu owner merapikan proses sales dulu, baru memasang AI agent di bagian yang tepat.';
 export const SITE_AUTHOR = 'Anthony Christmantoro';
 export const GITHUB_URL = 'https://github.com/christmantoro';
 export const LINKEDIN_URL = 'https://linkedin.com/in/anthony-christmantoro';

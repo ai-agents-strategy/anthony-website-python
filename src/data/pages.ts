@@ -21,68 +21,68 @@ export interface PageCopy {
 export const PAGE_DEFAULTS: Record<string, PageCopy & { name: string }> = {
 	home: {
 		name: 'Beranda',
-		title: 'Anthony Christmantoro, Trainer & Konsultan Agentic BPM',
+		title: 'Anthony Christmantoro, Trainer & Konsultan Proses Sales dan AI Agent',
 		description:
-			'Saya bantu owner merapikan proses bisnis dulu, baru memasang AI agent di bagian yang tepat. Training dan konsultasi Agentic BPM, supaya bisnis jalan tanpa semua harus lewat Anda.',
-		heading: 'Bisnis jalan tanpa semua harus lewat Anda.',
-		intro: 'Saya Anthony, trainer dan konsultan Agentic BPM. Saya bantu owner merapikan proses dulu, baru memasang AI agent di bagian yang tepat.',
+			'Lead masuk terus, tapi closing tidak ikut naik? Saya bantu owner merapikan proses sales di WhatsApp dulu, baru memasang AI agent di bagian yang tepat.',
+		heading: 'Sales jalan tanpa semua harus kamu kejar.',
+		intro: 'Lead sudah masuk, tapi banyak yang hilang sebelum closing. Saya Anthony. Saya bantu owner merapikan proses sales dulu, baru memasang AI agent di bagian yang tepat.',
 		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
 	'what-we-do': {
 		name: 'Layanan',
-		title: 'Training & Konsultasi Agentic BPM, Anthony Christmantoro',
+		title: 'Training & Konsultasi Proses Sales dengan AI Agent, Anthony Christmantoro',
 		description:
-			'Training untuk owner dan tim, serta konsultasi untuk merombak satu proses sampai hasilnya terukur. Mulai dari masalah bisnis, baru ke AI agent.',
-		heading: 'Training dan konsultasi Agentic BPM.',
-		intro: 'Agentic BPM adalah cara mengelola proses bisnis ketika sebagian pekerjaannya dijalankan AI agent. Saya mulai dari masalah bisnisnya. Agent datang paling akhir.',
+			'Training untuk owner dan tim sales, serta konsultasi untuk merapikan proses sales dari chat masuk sampai closing. Prosesnya dulu, AI agent belakangan.',
+		heading: 'Rapikan proses sales kamu, dari chat masuk sampai closing.',
+		intro: 'Saya melatih owner dan tim sales menemukan di mana lead hilang, lalu memperbaiki prosesnya. AI agent baru dipasang setelah prosesnya jelas.',
 		ctaLabel: 'Ngobrol 30 menit',
 		ctaUrl: BOOK_URL,
 	},
 	'ai-agents-with-your-team': {
-		name: 'AI agent dan tim Anda',
-		title: 'Cara Memakai AI Agent Bersama Tim yang Sudah Ada, Anthony Christmantoro',
+		name: 'AI agent dan tim kamu',
+		title: 'Cara Memakai AI Agent Bersama Tim Sales, Anthony Christmantoro',
 		description:
-			'Banyak adopsi AI gagal karena agent dianggap pengganti orang. Ini cara praktis membagi kerja antara tim Anda dan AI agent.',
-		heading: 'Pakai AI agent bersama tim yang sudah Anda punya',
+			'Banyak tim menolak AI karena merasa mau digantikan. Ini cara membagi kerja antara tim sales kamu dan AI agent, lengkap dengan aturan serah terimanya.',
+		heading: 'Pakai AI agent bersama tim sales yang sudah kamu punya',
 		intro:
-			'Banyak proyek AI gagal karena alasan yang sederhana. Agent diperlakukan sebagai pengganti, jadi tim diam-diam menolak memakainya. Yang berhasil memperlakukan agent sebagai rekan kerja baru: tugasnya sempit, serah terimanya jelas.',
+			'Banyak proyek AI gagal karena tim merasa mau digantikan. Mereka diam-diam tidak memakainya. Perlakukan agent sebagai rekan kerja baru: tugasnya sempit, serah terimanya jelas.',
 	},
 	about: {
 		name: 'Tentang',
-		title: 'Tentang Anthony Christmantoro, Trainer & Konsultan Agentic BPM',
+		title: 'Tentang Anthony Christmantoro, Trainer & Konsultan Proses Sales',
 		description:
-			'Anak matematika yang kuliah desain, ikut mendirikan agency lead generation, membangun chatagent.so, dan sekarang menjalankan bisnisnya bersama AI agent.',
-		heading: 'Tentang saya',
+			'Anak matematika yang kuliah desain, pernah kehilangan deal karena telat follow-up, lalu membangun chatagent.so dan mengajarkan cara merapikan proses sales.',
+		heading: 'Saya pernah kehilangan deal karena telat follow-up.',
 		intro:
-			'Saya Anthony, trainer dan konsultan Agentic BPM. Yang saya ajarkan adalah cara kerja yang saya pakai sendiri untuk menjalankan bisnis saya.',
+			'Saya Anthony, trainer dan konsultan Agentic BPM. Sekarang saya fokus ke satu proses yang paling cepat terasa di rekening: sales.',
 	},
 	contact: {
 		name: 'Kontak',
-		title: 'Kontak Anthony Christmantoro, Trainer & Konsultan Agentic BPM',
+		title: 'Kontak Anthony Christmantoro, Trainer & Konsultan Proses Sales',
 		description:
-			'Jadwalkan obrolan 30 menit tentang satu proses yang masih bergantung pada Anda. Untuk training tim atau konsultasi Agentic BPM.',
-		heading: 'Kontak',
+			'Jadwalkan obrolan 30 menit tentang proses sales kamu. Untuk training tim sales atau konsultasi dari chat masuk sampai closing.',
+		heading: 'Ceritakan di mana lead kamu hilang.',
 		intro:
-			'Obrolan biasanya mulai dari satu pertanyaan: pekerjaan apa yang langsung berhenti kalau Anda tidak ada? Jadwalkan waktu, atau kirim email.',
+			'Belum tahu jawabannya? Tidak apa-apa. Justru itu yang kita cari bersama. Pilih waktu ngobrol, atau kirim email.',
 	},
 	stack: {
 		name: 'Karya',
 		title: 'Karya: sistem dan AI agent yang dibangun Anthony Christmantoro',
 		description:
-			'Produk, integrasi, dan infrastruktur AI agent yang saya bangun dan jalankan: CRM WhatsApp, atribusi iklan ke revenue, agentic SEO, dan MCP server.',
-		heading: 'Sistem yang saya bangun dan jalankan sendiri.',
+			'Produk, integrasi, dan AI agent yang saya bangun dan jalankan sendiri: CRM WhatsApp, atribusi iklan ke revenue, agentic SEO, dan MCP server.',
+		heading: 'Sistem yang saya bangun dan pakai sendiri.',
 		intro:
-			'Saya tidak hanya mengajar Agentic BPM. Saya memakainya setiap hari: AI agent mengerjakan bagian yang berulang, orang memegang keputusan dan hubungan dengan pelanggan.',
+			'Saya tidak hanya mengajar. Saya memakai cara kerja ini setiap hari. AI agent mengerjakan yang berulang. Orang memegang keputusan dan hubungan dengan pelanggan.',
 	},
 	youtube: {
 		name: 'YouTube',
-		title: 'YouTube: proses bisnis dan AI agent untuk owner',
+		title: 'YouTube: proses sales dan AI agent untuk owner',
 		description:
-			'Channel YouTube Anthony Christmantoro tentang menjalankan bisnis dengan proses yang rapi dan AI agent, lengkap dengan angka yang sebenarnya.',
+			'Channel YouTube Anthony Christmantoro tentang merapikan proses sales dan menjalankan bisnis bersama AI agent, dengan angka yang sebenarnya.',
 		heading: 'Menjalankan bisnis dengan AI agent, dengan angka yang sebenarnya',
 		intro:
-			'Saya berbagi cara kerjanya, biayanya, dan apa yang rusak di tengah jalan. Untuk owner yang ingin bisnisnya jalan tanpa harus diawasi terus.',
+			'Saya berbagi cara kerjanya, biayanya, dan apa yang rusak di tengah jalan. Untuk owner yang tidak mau terus mengejar semuanya sendiri.',
 		ctaLabel: 'Subscribe di YouTube',
 		ctaUrl: YOUTUBE_URL,
 	},

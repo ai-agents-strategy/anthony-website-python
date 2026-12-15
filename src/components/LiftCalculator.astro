@@ -25,10 +25,9 @@ const after = [
 <section class="section section--l lift" aria-labelledby="lift-h" data-lift>
 	<div class="container">
 		<div class="head" data-reveal>
-			<h2 id="lift-h">Berapa nilai proses yang lebih rapi?</h2>
+			<h2 id="lift-h">Berapa yang bisa kembali dari lead yang sudah ada?</h2>
 			<p>
-				Ambil satu proses: follow-up lead. Jumlah lead tetap sama. Kalau lebih banyak chat jadi meeting, atau nilai
-				order naik, revenue ikut bergerak.
+				Jumlah lead tetap sama. Biaya iklan juga sama. Yang berubah hanya berapa banyak chat yang jadi meeting, dan berapa nilai order-nya.
 			</p>
 		</div>
 
@@ -41,7 +40,7 @@ const after = [
 
 		<div class="lift-body">
 			<div class="lift-inputs well">
-				<p class="lift-label">proses Anda hari ini</p>
+				<p class="lift-label">sales kamu hari ini</p>
 				{today.map((f) => (
 					<label class="lift-field">
 						<span>{f.label} <output data-out={f.key}>{f.fmt}</output></span>
@@ -83,8 +82,7 @@ const after = [
 		</div>
 
 		<p class="lift-note">
-			Ini angka contoh, bukan janji hasil. Masukkan angka Anda sendiri. Yang menggerakkan angkanya adalah prosesnya:
-			kecepatan balas, follow-up yang tidak bergantung pada ingatan, dan kualifikasi sebelum penawaran.
+			Ini angka contoh, bukan janji hasil. Masukkan angka kamu sendiri. Yang menggerakkannya: balasan yang lebih cepat, follow-up yang tidak bergantung pada ingatan, dan kualifikasi sebelum penawaran.
 		</p>
 	</div>
 </section>

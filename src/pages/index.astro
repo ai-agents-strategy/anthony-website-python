@@ -23,15 +23,15 @@ const personSchema = {
 	url: Astro.site?.toString(),
 	jobTitle: 'Trainer & Konsultan Agentic BPM',
 	description:
-		'Training dan konsultasi Agentic Business Process Management untuk owner bisnis di Indonesia.',
-	knowsAbout: ['Agentic Business Process Management', 'Business process improvement', 'Process redesign', 'Incremental revenue', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
+		'Training dan konsultasi proses sales dengan AI agent untuk owner bisnis di Indonesia.',
+	knowsAbout: ['Agentic Business Process Management', 'Agentic sales process management', 'Sales process', 'Business process improvement', 'Process redesign', 'Incremental revenue', 'AI agents', 'WhatsApp Business Platform', 'Meta Marketing API', 'CRM', 'Ads-to-revenue attribution'],
 	sameAs: [GITHUB_URL, LINKEDIN_URL, YOUTUBE_URL],
 };
 
 const steps = [
-	{ cmd: 'training', title: 'Training', line: 'Owner dan tim belajar membaca proses, lalu menentukan mana yang dikerjakan agent dan mana yang tetap dipegang orang.' },
-	{ cmd: 'konsultasi', title: 'Konsultasi', line: 'Kita ambil satu proses, cari akar masalahnya, rombak alurnya, lalu ukur hasilnya.' },
-	{ cmd: 'framework --open', title: 'Framework terbuka', line: 'Metodenya saya buka di GitHub: 12 tahap, daftar pertanyaan, dan worksheet. Bebas dipakai.' },
+	{ cmd: 'training', title: 'Training', line: 'Owner dan tim sales memetakan prosesnya sendiri, menemukan di mana lead hilang, lalu membagi kerja antara orang dan agent.' },
+	{ cmd: 'konsultasi', title: 'Konsultasi', line: 'Kita ambil satu kebocoran, cari penyebabnya, rapikan alurnya, lalu bandingkan angkanya.' },
+	{ cmd: 'framework --open', title: 'Framework terbuka', line: 'Metodenya saya buka di GitHub: 12 tahap, daftar pertanyaan, dan worksheet. Kamu bebas memakainya.' },
 ];
 
 // Meta, H1, intro and primary button come from EmDash (`pages/home`), see src/lib/pages.ts.
@@ -66,8 +66,8 @@ const copy = await getPageCopy('home');
 							<a class="btn btn--secondary" href="/what-we-do">Lihat cara kerjanya</a>
 						</p>
 					</div>
-					<figure class="session well" aria-label="Contoh: membaca satu proses bisnis, dari masalah sampai perbaikan">
-						<figcaption class="session-head"><span>anthony@ubuntu:~/bisnis-anda</span><span>angka contoh</span></figcaption>
+					<figure class="session well" aria-label="Contoh: membaca proses sales, dari lead yang hilang sampai perbaikannya">
+						<figcaption class="session-head"><span>anthony@ubuntu:~/sales-kamu</span><span>angka contoh</span></figcaption>
 <pre><span class="ln cmd"><span class="prompt">~ $</span> proses cek <span class="arg">--nama follow-up-lead</span></span>
 <span class="ln"><span class="out">  lead masuk       500 / bulan</span></span>
 <span class="ln"><span class="out">  di-follow-up     40%</span></span>
@@ -89,22 +89,22 @@ const copy = await getPageCopy('home');
 			<section class="section section--l" aria-labelledby="diff-h">
 				<div class="container">
 					<div class="head" data-reveal>
-						<h2 id="diff-h">Punya bisnis, atau punya pekerjaan?</h2>
+						<h2 id="diff-h">Chat masuk setiap hari. Closing masih menunggu kamu.</h2>
 						<p>
-							Di buku <cite>The E-Myth Revisited</cite>, Michael E. Gerber menulis bahwa owner yang bisnisnya bergantung
-							pada dirinya sebenarnya hanya punya pekerjaan. Jalan keluarnya: bangun sistemnya.
+							Kalau penjualan berhenti saat kamu libur, yang kamu punya baru pekerjaan, belum bisnis. Itu pelajaran
+							Michael E. Gerber di <cite>The E-Myth Revisited</cite>. Jalan keluarnya: bangun sistemnya.
 						</p>
 					</div>
 					<div class="diff well" data-reveal>
-						<div class="diff-head"><span>--- a/bergantung-pada-owner</span><span>+++ b/dijalankan-sistem</span></div>
+						<div class="diff-head"><span>--- a/bergantung-pada-owner</span><span>+++ b/dijalankan-proses</span></div>
 						<ol data-stagger>
-							<li class="hunk"><span class="sign"></span><span>@@ satu minggu di bisnis Anda @@</span></li>
-							<li class="del"><span class="sign">-</span><span>semua keputusan menunggu owner</span></li>
-							<li class="del"><span class="sign">-</span><span>SOP ada, tapi tidak ada yang membacanya</span></li>
-							<li class="del"><span class="sign">-</span><span>pekerjaan diingat di kepala dan di chat</span></li>
-							<li class="add"><span class="sign">+</span><span>setiap langkah punya satu penanggung jawab</span></li>
-							<li class="add"><span class="sign">+</span><span>agent menjalankan bagian yang berulang dari SOP</span></li>
-							<li class="add"><span class="sign">+</span><span>owner hanya memutuskan yang memang perlu owner</span></li>
+							<li class="hunk"><span class="sign"></span><span>@@ satu minggu di tim sales kamu @@</span></li>
+							<li class="del"><span class="sign">-</span><span>setiap harga dan diskon menunggu owner</span></li>
+							<li class="del"><span class="sign">-</span><span>chat pelanggan tercecer di HP masing-masing sales</span></li>
+							<li class="del"><span class="sign">-</span><span>follow-up bergantung pada ingatan</span></li>
+							<li class="add"><span class="sign">+</span><span>setiap lead punya satu penanggung jawab</span></li>
+							<li class="add"><span class="sign">+</span><span>agent menyiapkan follow-up, sales yang mengirim</span></li>
+							<li class="add"><span class="sign">+</span><span>owner tahu deal mana yang macet, tanpa bertanya</span></li>
 						</ol>
 					</div>
 				</div>
@@ -114,28 +114,28 @@ const copy = await getPageCopy('home');
 				<div class="container">
 					<div class="head" data-reveal>
 						<h2 id="proof-h">Rapikan prosesnya dulu. Agent paling akhir.</h2>
-						<p>Agent yang dipasang di proses berantakan hanya membuat berantakannya lebih cepat. Jadi urutannya begini.</p>
+						<p>Kalau lead tidak jelas milik siapa, AI hanya membuat berantakannya lebih cepat. Jadi urutannya begini.</p>
 					</div>
 					<ol class="funnel">
 						<li>
-							<p class="stage">1. pahami bisnisnya</p>
+							<p class="stage">1. cari yang bocor</p>
 							<dl>
-								<div data-log="60% lead tidak pernah di-follow-up"><dt>masalah</dt><dd>apa yang hilang, dalam uang atau jam</dd></div>
-								<div data-log="lead masuk tanpa penanggung jawab"><dt>akar</dt><dd>mengapa itu terjadi, dengan bukti</dd></div>
+								<div data-log="60% lead tidak pernah di-follow-up"><dt>masalah</dt><dd>di tahap mana lead hilang</dd></div>
+								<div data-log="lead masuk tanpa penanggung jawab"><dt>akar</dt><dd>kenapa itu terjadi, dengan bukti</dd></div>
 							</dl>
 						</li>
 						<li>
-							<p class="stage">2. rombak prosesnya</p>
+							<p class="stage">2. rapikan prosesnya</p>
 							<dl>
-								<div data-log="lead masuk, kualifikasi, pembagian, follow-up"><dt>sekarang</dt><dd>bagaimana kerja benar-benar berjalan</dd></div>
-								<div data-log="satu aturan pembagian, satu standar follow-up"><dt>baru</dt><dd>buang, sederhanakan, standarkan</dd></div>
+								<div data-log="lead masuk, kualifikasi, pembagian, follow-up"><dt>sekarang</dt><dd>cara kerja tim yang sebenarnya</dd></div>
+								<div data-log="satu aturan pembagian, satu standar follow-up"><dt>baru</dt><dd>lebih sedikit langkah, aturannya jelas</dd></div>
 							</dl>
 						</li>
 						<li>
 							<p class="stage">3. pasang agent</p>
 							<dl>
-								<div data-log="agent menyiapkan follow-up, sales menyetujui"><dt>agent</dt><dd>tugas sempit, batas keputusan jelas</dd></div>
-								<div data-log="waktu respons dan conversion dibandingkan dengan baseline"><dt>ukur</dt><dd>bandingkan dengan angka sebelum mulai</dd></div>
+								<div data-log="agent menyiapkan follow-up, sales menyetujui"><dt>agent</dt><dd>kerjakan yang berulang, sales yang closing</dd></div>
+								<div data-log="waktu respons dan conversion dibandingkan dengan baseline"><dt>ukur</dt><dd>bandingkan dengan angka sebelumnya</dd></div>
 							</dl>
 						</li>
 					</ol>
@@ -145,8 +145,9 @@ const copy = await getPageCopy('home');
 						<p class="run-log">[6/6] ukur  waktu respons dan conversion dibandingkan dengan baseline</p>
 					</div>
 					<p class="figures-note">
-						Saya menjalankan bisnis saya sendiri bersama AI agent. Sebelumnya saya ikut mendirikan Pipeline, agency
-						lead generation B2B, dan menjalankannya empat tahun: membangun CRM dan otomasinya, dan memegang P&amp;L-nya.
+						Mau lihat contohnya? Saya membangun <a href="https://www.chatagent.so/id/">chatagent.so</a>, aplikasi sales untuk
+						tim yang jualan lewat WhatsApp. Di sana kamu bisa melihat chat, follow-up, dan deal dalam satu alur. Itu produk
+						saya sendiri. Kalau kamu sudah punya CRM lain, metodenya tetap bisa dipakai.
 					</p>
 				</div>
 			</section>
@@ -157,7 +158,7 @@ const copy = await getPageCopy('home');
 				<div class="container">
 					<div class="head" data-reveal>
 						<h2 id="build-h">Cara kita bekerja sama.</h2>
-						<p>Mulai dari satu proses. Alatnya dipilih belakangan.</p>
+						<p>Mulai dari satu kebocoran. Alatnya dipilih belakangan.</p>
 					</div>
 					<ol class="rows" data-reveal data-stagger>
 						{steps.map((st) => (
@@ -173,7 +174,7 @@ const copy = await getPageCopy('home');
 
 			<section class="section statement" aria-label="Prinsip kerja">
 				<div class="container" data-reveal>
-					<p>Agent menjalankan sistem. <span class="muted">Owner dan tim menjalankan agent-nya.</span></p>
+					<p>Agent mengerjakan yang berulang. <span class="muted">Tim kamu yang closing.</span></p>
 				</div>
 			</section>
 
@@ -183,12 +184,12 @@ const copy = await getPageCopy('home');
 						<h2 id="fit-h">Untuk siapa ini.</h2>
 					</div>
 					<table class="fit" data-reveal>
-						<thead class="visually-hidden"><tr><th scope="col">tanda</th><th scope="col">bisnis Anda</th></tr></thead>
+						<thead class="visually-hidden"><tr><th scope="col">tanda</th><th scope="col">bisnis kamu</th></tr></thead>
 						<tbody>
-							<tr><td>--cocok</td><td>Bisnis keluarga atau bisnis yang dipimpin owner, dan sudah punya tim.</td></tr>
-							<tr><td>--cocok</td><td>Anda generasi kedua dan ingin merapikan cara kerja yang diwariskan.</td></tr>
-							<tr><td>--cocok</td><td>Pekerjaan tim tersebar di Excel, WhatsApp, dan ingatan orang.</td></tr>
-							<tr class="no"><td>--belum-cocok</td><td>Anda ingin beli AI dulu, baru mencari masalahnya.</td></tr>
+							<tr><td>--cocok</td><td>Kamu owner dan sudah punya tim sales, tapi masih ikut mengejar deal.</td></tr>
+							<tr><td>--cocok</td><td>Kamu generasi kedua dan ingin merapikan cara jualan yang diwariskan.</td></tr>
+							<tr><td>--cocok</td><td>Data lead tersebar di WhatsApp, Excel, dan ingatan sales.</td></tr>
+							<tr class="no"><td>--belum-cocok</td><td>Kamu ingin beli AI dulu, baru mencari masalahnya.</td></tr>
 						</tbody>
 					</table>
 				</div>
@@ -218,7 +219,7 @@ const copy = await getPageCopy('home');
 			}
 			<section class="closing" aria-label="Jadwalkan obrolan">
 				<div class="container">
-				<p class="close">Bawa satu proses yang selalu kembali ke meja Anda.</p>
+				<p class="close">Sebelum menambah lead, cari dulu di mana yang lama hilang.</p>
 				<p class="actions">
 					<a class="btn btn--primary" href={BOOK_URL}>Ngobrol 30 menit</a>
 					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Kirim email</a>

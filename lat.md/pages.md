@@ -15,15 +15,15 @@ Terminal theme: dark green-cast ground, Martian Mono, one phosphor-green accent.
 The page does not use `BaseHead` or `global.css`: it uses `HeadMeta` (same meta tags, no site stylesheet) plus `src/styles/home.css`, which imports the Hallmark `tokens.css` and `base.css`. It uses the shared `Header` and `Footer` like every other page; see [[pages#Shared header and footer]].
 
 Sections (Agentic BPM version, 2026-12-15):
-1. **Hero** — "Bisnis jalan tanpa semua harus lewat Anda." Beside it a typed shell session, labelled "angka contoh", that reads one process (lead follow-up, numbers from the public framework's example) from problem to redesign.
-2. **Punya bisnis, atau punya pekerjaan?** — credits Gerber's *The E-Myth Revisited*; a unified diff from owner-dependent to system-run.
-3. **Rapikan prosesnya dulu. Agent paling akhir.** — the framework's three layers as a six-step sample run (see [[pages#/#Homepage motion]]).
-4. **Berapa nilai proses yang lebih rapi?** — the lift calculator, see [[pages#/#Lift calculator]].
+1. **Hero** — "Sales jalan tanpa semua harus kamu kejar." Beside it a typed shell session, labelled "angka contoh", that reads the lead follow-up process from lost leads to the fix.
+2. **Chat masuk setiap hari. Closing masih menunggu kamu.** — credits Gerber's *The E-Myth Revisited*; a unified diff from owner-dependent to process-run sales.
+3. **Rapikan prosesnya dulu. Agent paling akhir.** — three steps (cari yang bocor, rapikan prosesnya, pasang agent) as a six-step sample run (see [[pages#/#Homepage motion]]), then chatagent.so as the disclosed example.
+4. **Berapa yang bisa kembali dari lead yang sudah ada?** — the lift calculator, see [[pages#/#Lift calculator]].
 5. **Cara kita bekerja sama** — training, konsultasi, open framework.
-6. **Statement** — "Agent menjalankan sistem. Owner dan tim menjalankan agent-nya."
+6. **Statement** — "Agent mengerjakan yang berulang. Tim kamu yang closing."
 7. **Untuk siapa ini** — a `--cocok` / `--belum-cocok` table.
 8. **Tulisan** — latest 5 Indonesian posts.
-9. **Closing** — "Bawa satu proses yang selalu kembali ke meja Anda."
+9. **Closing** — "Sebelum menambah lead, cari dulu di mana yang lama hilang."
 
 No prices. Person JSON-LD jobTitle is "Trainer & Konsultan Agentic BPM". Hallmark rules: every colour and font via tokens, no tracked-caps labels.
 

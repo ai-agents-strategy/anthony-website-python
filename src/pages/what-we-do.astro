@@ -26,11 +26,11 @@ const schema = JSON.stringify({
 		},
 		{
 			'@type': 'ProfessionalService',
-			name: 'Training dan konsultasi Agentic BPM',
+			name: 'Training dan konsultasi proses sales dengan AI agent',
 			provider: { '@type': 'Person', name: 'Anthony Christmantoro', url: SITE_URL, jobTitle: 'Trainer & Konsultan Agentic BPM' },
 			description: copy.description,
 			areaServed: { '@type': 'Country', name: 'Indonesia' },
-			serviceType: ['Training Agentic BPM', 'Konsultasi proses bisnis', 'Agentic Process Redesign'],
+			serviceType: ['Training proses sales', 'Konsultasi proses sales', 'Agentic sales process management'],
 		},
 	],
 });
@@ -38,38 +38,42 @@ const schema = JSON.stringify({
 const offers = [
 	{
 		name: 'Training',
-		when: 'untuk owner, direksi, dan tim',
-		body: 'Kita belajar dengan proses dari bisnis Anda sendiri. Peserta memetakan satu proses, mencari akar masalahnya, lalu menentukan langkah mana yang dibuang, distandarkan, dikerjakan agent, atau tetap dipegang orang.',
-		get: 'Hasilnya: tim yang bisa membaca prosesnya sendiri, dan satu proses yang sudah dipetakan.',
+		when: 'untuk owner, manajer, dan tim sales',
+		body: 'Kita belajar dengan proses sales kamu sendiri, bukan studi kasus orang lain. Tim memetakan langkah dari chat masuk sampai closing. Lalu mereka menandai di mana lead hilang, dan menentukan mana yang dikerjakan agent dan mana yang tetap dipegang sales.',
+		get: 'Yang kamu bawa pulang: peta proses sales kamu, dan tim yang bisa memperbaikinya sendiri.',
 	},
 	{
 		name: 'Konsultasi',
-		when: 'satu proses dalam satu waktu',
-		body: 'Saya mendampingi Anda dari masalah sampai rancangan proses baru: angka awal, akar masalah, alur baru, tugas setiap agent, dan keputusan yang tetap butuh persetujuan manusia.',
-		get: 'Hasilnya: proses baru yang disetujui tim, dengan angka awal sebagai pembanding.',
+		when: 'satu kebocoran dalam satu waktu',
+		body: 'Misalnya penawaran yang terkirim lalu didiamkan. Kita catat angkanya hari ini dan cari penyebabnya. Setelah itu kita susun alur baru: siapa melakukan apa, kapan, dan bagian mana yang disiapkan agent.',
+		get: 'Yang kamu dapat: proses baru yang disepakati tim, dengan angka awal sebagai pembanding.',
 	},
 ];
 
 const faqs = [
 	{
-		q: 'Apa itu Agentic BPM?',
-		a: 'BPM adalah business process management, cara mengelola dan memperbaiki proses bisnis. Agentic berarti sebagian langkahnya dijalankan AI agent, dengan batas keputusan yang jelas dan orang yang bertanggung jawab.',
+		q: 'Apa itu agentic sales process management?',
+		a: 'Cara mengelola proses sales ketika sebagian langkahnya dikerjakan AI agent. Misalnya agent merangkum chat dan menyiapkan follow-up, lalu sales memeriksa dan mengirimnya. Metodenya berasal dari Agentic BPM, cara mengelola proses bisnis bersama AI agent.',
 	},
 	{
 		q: 'Apakah saya harus ganti software?',
-		a: 'Tidak harus. Kita mulai dari proses dan sistem yang sudah Anda pakai. Alat dipilih setelah prosesnya jelas.',
+		a: 'Tidak harus. Kita mulai dari proses dan alat yang sudah kamu pakai. Alat baru dibahas setelah prosesnya jelas.',
+	},
+	{
+		q: 'Apakah saya harus memakai chatagent.so?',
+		a: 'Tidak. chatagent.so adalah produk saya, dan saya memakainya untuk menunjukkan proses sales yang berjalan di WhatsApp. Kalau kamu sudah punya CRM lain, kita pakai yang ada.',
 	},
 	{
 		q: 'Siapa yang membangun sistemnya?',
-		a: 'Saya fokus di training dan konsultasi. Kalau prosesnya perlu dibangun secara teknis, tim IT atau vendor Anda bisa mengerjakannya. Pilihan lain adalah Pipeline, perusahaan yang saya ikut dirikan.',
+		a: 'Saya fokus di training dan konsultasi. Untuk bagian teknis, tim IT atau vendor kamu bisa mengerjakannya. Pilihan lain adalah Pipeline, perusahaan yang saya ikut dirikan.',
 	},
 	{
-		q: 'Apakah AI agent akan menggantikan tim saya?',
-		a: 'Bukan itu tujuannya. Agent mengerjakan bagian yang berulang. Penilaian, hubungan dengan pelanggan, dan tanggung jawab tetap di tangan orang.',
+		q: 'Apakah AI agent akan menggantikan tim sales saya?',
+		a: 'Tidak. Agent mengerjakan yang berulang, seperti mencatat dan mengingatkan. Menilai pembeli, negosiasi, dan closing tetap dikerjakan sales kamu.',
 	},
 	{
 		q: 'Berapa biayanya?',
-		a: 'Tergantung jumlah peserta atau proses yang dikerjakan. Saya beri penawaran setelah obrolan pertama.',
+		a: 'Tergantung jumlah peserta atau proses yang dikerjakan. Kamu mendapat penawaran setelah obrolan pertama.',
 	},
 ];
 ---
@@ -234,15 +238,15 @@ const faqs = [
 			</p>
 
 			<section aria-labelledby="leak-h">
-				<h2 id="leak-h">Biasanya masalahnya bukan kurang AI.</h2>
+				<h2 id="leak-h">Lead-nya sudah ada. Hilangnya di tengah jalan.</h2>
 				<p>
-					Banyak perusahaan mulai dengan bertanya, "agent apa yang perlu kita bangun?" Saya mulai dari pertanyaan
-					lain: masalah bisnis apa yang perlu selesai? Ini yang sering membuat proyek AI tidak terasa hasilnya:
+					Saat penjualan seret, biasanya budget iklan yang ditambah. Sekarang ada pilihan baru: beli AI. Padahal
+					lead yang sudah kamu bayar sering hilang di tempat yang sama:
 				</p>
 				<ul class="leaks">
-					<li>prosesnya masih berantakan, jadi agent hanya mempercepat yang salah</li>
-					<li>tidak ada angka awal, jadi tidak ada yang tahu apakah hasilnya membaik</li>
-					<li>tidak jelas siapa yang memutuskan, jadi agent terlalu bebas atau tidak berguna</li>
+					<li>chat dibalas sesuai urutan masuk, bukan sesuai keseriusan pembeli</li>
+					<li>penawaran sudah dikirim, lalu tidak ada yang follow-up</li>
+					<li>kamu baru tahu deal hilang setelah pelanggan membeli di tempat lain</li>
 				</ul>
 			</section>
 
@@ -263,46 +267,46 @@ const faqs = [
 			</section>
 
 			<section id="measure" aria-labelledby="measure-h">
-				<h2 id="measure-h">Metodenya: tiga lapis, 12 tahap.</h2>
-				<p>Setiap lapis harus selesai sebelum lanjut. Proses baru harus masuk akal di atas kertas, tanpa AI, sebelum kita bicara soal agent.</p>
+				<h2 id="measure-h">Tiga langkah, urutannya tidak dibalik.</h2>
+				<p>Proses baru harus masuk akal di atas kertas, tanpa AI. Setelah itu baru kita bicara soal agent.</p>
 				<ul class="measure">
-					<li><strong>Pahami bisnis</strong><span>Masalah, dampak, hasil yang diinginkan, angka awal, selisihnya, dan akar masalah.</span></li>
-					<li><strong>Rombak proses</strong><span>Petakan cara kerja sekarang, tentukan hasil setiap langkah, lalu buang, sederhanakan, dan standarkan.</span></li>
-					<li><strong>Pasang agent</strong><span>Pilih aktivitas yang cocok untuk agent, tentukan keputusan yang butuh persetujuan, lalu ukur terhadap angka awal.</span></li>
+					<li><strong>Cari yang bocor</strong><span>Hitung berapa lead yang masuk, dibalas, dikirimi penawaran, dan closing. Lalu cari kenapa angkanya turun.</span></li>
+					<li><strong>Rapikan prosesnya</strong><span>Tentukan siapa memegang lead, kapan harus follow-up, dan langkah mana yang bisa dibuang.</span></li>
+					<li><strong>Pasang agent</strong><span>Agent mengerjakan yang berulang. Sales tetap memutuskan. Hasilnya dibandingkan dengan angka awal.</span></li>
 				</ul>
 				<p>
-					Framework lengkapnya <a href={ABPM_REPO_URL}>terbuka di GitHub</a>, termasuk daftar pertanyaan dan
-					worksheet. Anda boleh memakainya tanpa saya.
+					Di baliknya ada <a href={ABPM_REPO_URL}>framework Agentic BPM</a> dengan 12 tahap, daftar pertanyaan, dan
+					worksheet. Semuanya terbuka di GitHub. Kamu boleh memakainya tanpa saya.
 				</p>
 			</section>
 
 			<section aria-labelledby="book-h">
-				<h2 id="book-h">Dari buku lama, untuk cara kerja baru.</h2>
+				<h2 id="book-h">Bisnis kamu tidak boleh berhenti saat kamu libur.</h2>
 				<p>
-					Salah satu rujukan saya adalah <cite>The E-Myth Revisited</cite> karya Michael E. Gerber. Gagasannya: sistem
-					menjalankan bisnis, orang menjalankan sistem. Karena itu owner perlu waktu untuk mengerjakan bisnisnya,
+					Salah satu rujukan saya adalah <cite>The E-Myth Revisited</cite> karya Michael E. Gerber. Gagasannya
+					sederhana: sistem menjalankan bisnis, orang menjalankan sistem. Owner perlu waktu untuk membangun bisnisnya,
 					bukan hanya bekerja di dalamnya.
 				</p>
 				<p>
-					Dulu sistem berarti manual dan SOP yang dibaca orang. Sekarang sebagian SOP bisa dijalankan agent. Tugas
-					owner dan tim bergeser: menentukan aturannya, memeriksa hasilnya, dan memutuskan saat kasusnya tidak biasa.
+					Dulu sistem berarti SOP yang dibaca orang, kalau sempat. Sekarang sebagian SOP bisa dikerjakan agent. Tugas
+					kamu dan tim: menentukan aturannya, memeriksa hasilnya, dan memutuskan saat kasusnya tidak biasa.
 				</p>
 			</section>
 
 			<section aria-labelledby="fit-h">
 				<h2 id="fit-h">Untuk siapa ini.</h2>
 				<ul class="fit">
-					<li>Owner atau direksi bisnis yang sudah punya tim.</li>
-					<li>Generasi kedua bisnis keluarga yang ingin merapikan cara kerja lama.</li>
-					<li>Proses sales, marketing, atau layanan pelanggan yang masih jalan di Excel dan WhatsApp.</li>
-					<li class="no">Anda mencari daftar tools AI.</li>
-					<li class="no">Anda tidak bisa membuka angka prosesnya, walaupun hanya perkiraan.</li>
-					<li class="no">Tidak ada orang di tim yang bisa bertanggung jawab atas proses itu.</li>
+					<li>Owner atau direksi yang sudah punya tim sales.</li>
+					<li>Generasi kedua bisnis keluarga yang ingin merapikan cara jualan lama.</li>
+					<li>Tim yang jualan lewat WhatsApp dan mencatat di Excel, atau tidak mencatat sama sekali.</li>
+					<li class="no">Kamu hanya mencari daftar tools AI.</li>
+					<li class="no">Kamu belum bisa membuka angka penjualan, walaupun hanya perkiraan.</li>
+					<li class="no">Tidak ada orang di tim yang bisa memegang proses sales-nya.</li>
 				</ul>
 			</section>
 
 			<section aria-labelledby="faq-h">
-				<h2 id="faq-h">Pertanyaan dari owner.</h2>
+				<h2 id="faq-h">Pertanyaan yang sering muncul.</h2>
 				{
 					faqs.map((f) => (
 						<details>
@@ -314,7 +318,7 @@ const faqs = [
 			</section>
 
 			<section aria-label="Jadwalkan obrolan">
-				<p class="close">Bawa satu proses yang selalu kembali ke meja Anda. Kita mulai dari situ.</p>
+				<p class="close">Bisa jadi kamu tidak butuh lead baru. Kita cek dulu yang sudah masuk.</p>
 				<p class="actions">
 					<a class="btn btn--primary" href={BOOK_URL}>Ngobrol 30 menit</a>
 					<a class="btn btn--secondary" href={`mailto:${EMAIL}`}>Kirim email</a>

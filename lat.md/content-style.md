@@ -8,7 +8,18 @@ Non-technical founders and lean marketing teams. They care about outcomes, decis
 
 ## Language
 
-Every page and new post is written in Indonesian since 2026-12-15, natively and not as a translation. English posts under /blog/ stay as they are. See [[positioning#Site Positioning#Public identity]].
+Every page and new post is written in Indonesian since 2026-12-15, natively and not as a translation. English posts under /blog/ stay as they are.
+
+The voice follows the Indonesian pages of chatagent.so (Anthony, 2026-12-15):
+
+- "kamu", never "Anda". Semi-formal standard Indonesian, no slang. Anthony speaks as "saya".
+- One idea per sentence, 8 to 15 words. Short paragraphs.
+- Problem first, then what it costs, then the fix. Start from money or lost leads, not from the method.
+- The reader's own words: chat masuk, lead hilang, follow-up, penawaran didiamkan, closing, bocor, deal macet.
+- AI prepares, the sales team decides and closes.
+- Test: would a sales manager say it like this to a colleague on WhatsApp?
+
+See [[positioning#Site Positioning#Public identity]].
 
 ## Tone
 

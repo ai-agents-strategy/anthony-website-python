@@ -2,26 +2,27 @@
 
 Public-facing identity and messaging for anthony.id. This positioning drives all copy, content, and product narrative on the site.
 
-Changed on 2026-12-15: the site is in Indonesian and Anthony is Trainer and Consultant in Agentic BPM. It replaces "Fractional Head of Growth" and the older "T-shaped Meta marketer" direction.
+Changed on 2026-12-15: the site is in Indonesian and Anthony is Trainer and Consultant in Agentic BPM, focused on one process first: sales, from the first WhatsApp chat to closing (agentic sales process management). It replaces "Fractional Head of Growth" and the older "T-shaped Meta marketer" direction.
 
 ## Audience
 
-Business owners and directors in Indonesia who already have a team, above all second-generation owners of family businesses. They know process vocabulary, but daily work still runs on Excel, WhatsApp and memory.
+Business owners and directors in Indonesia who already have a sales team, above all second-generation owners of family businesses. They know process vocabulary, but daily work still runs on Excel, WhatsApp and memory.
 
 ## Public identity
 
 Who Anthony is, what he promises and how he sounds.
 
 - Title: **Trainer & Konsultan Agentic BPM**
-- Headline: **"Bisnis jalan tanpa semua harus lewat Anda."**
-- Promise: fix one process first, then put AI agents where they fit, and measure against the baseline.
+- Headline: **"Sales jalan tanpa semua harus kamu kejar."**
+- Promise: find where leads are lost, fix the sales process, then put AI agents where they fit, and measure against the baseline.
+- Example: chatagent.so shows such a process running. Always say it is his own product and that another CRM works too. anthony.id is about redesigning the sales process, chatagent.so about the software.
 - Principle: agent last. A process must make sense on paper, without AI, before an agent is designed.
 - Proof: he runs his own businesses with AI agents, and the method is open on GitHub.
-- Language: Indonesian, "saya" and "Anda", short sentences. Keep English business terms that have no natural Indonesian equivalent (incremental revenue, follow-up, lead, baseline).
+- Language: Indonesian, "saya" and "kamu", short sentences, same voice as chatagent.so/id. See [[content-style#Content Style Guide#Language]]. Keep English business terms that have no natural Indonesian equivalent (incremental revenue, follow-up, lead, baseline).
 
 ## Offer
 
-Two offers, no prices on the site: training for owners and teams, and consulting on one process at a time.
+Two offers, no prices on the site: training for owners and teams, and consulting on one leak in the sales process at a time.
 
 Technical building is not Anthony's offer. The client's own IT team or vendor can do it, or Pipeline; the site says that he co-founded Pipeline.
 

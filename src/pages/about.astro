@@ -10,10 +10,10 @@ import Header from '../components/Header.astro';
 import { ABPM_REPO_URL, BOOK_URL, GITHUB_URL, LINKEDIN_URL } from '../consts';
 
 const seeDifferently = [
-	{ most: 'Kita butuh AI agent.', mine: 'Sering kali yang dibutuhkan dulu adalah satu aturan dan satu penanggung jawab.' },
-	{ most: 'Kita butuh lebih banyak lead.', mine: 'Deal berikutnya biasanya sudah ada di chat. Hanya belum terbaca.' },
-	{ most: 'Biar AI yang bicara dengan pelanggan.', mine: 'Biar AI bekerja di belakang layar. Orang yang menjaga hubungannya.' },
-	{ most: 'Kita butuh strategi yang lebih bagus.', mine: 'Strategi sekarang murah. Yang jarang dilakukan adalah melihat angkanya setiap minggu.' },
+	{ most: 'Kita butuh AI agent.', mine: 'Sering kali yang kurang adalah satu aturan dan satu penanggung jawab.' },
+	{ most: 'Kita butuh lebih banyak lead.', mine: 'Deal berikutnya biasanya sudah ada di chat WhatsApp. Hanya belum terbaca.' },
+	{ most: 'Biar AI yang bicara dengan pelanggan.', mine: 'Biar AI menyiapkan. Orang yang menjaga hubungannya.' },
+	{ most: 'Kita butuh strategi yang lebih bagus.', mine: 'Strategi mudah dicari. Yang jarang adalah melihat angkanya setiap minggu.' },
 ];
 
 // Meta, H1, intro and primary button come from EmDash (`pages/about`), see src/lib/pages.ts.
@@ -115,19 +115,18 @@ const copy = await getPageCopy('about');
 			</section>
 
 			<section aria-labelledby="pipeline-h">
-				<h2 id="pipeline-h">Saya belajar proses dari deal yang hilang.</h2>
+				<h2 id="pipeline-h">Dua minggu tanpa kabar, deal-nya pindah.</h2>
 				<p>
 					Saya ikut mendirikan Pipeline, agency lead generation B2B, dan menjalankannya selama empat tahun. Saya
 					membangun CRM dan otomasinya, dan memegang P&amp;L-nya. Sebelum itu saya memimpin marketing di sebuah startup
 					fintech dan di Afterpay Indonesia.
 				</p>
 				<p>
-					Pelajaran yang paling membekas datang dari deal yang saya sendiri gagal jaga. Calon klien menulis bahwa sudah
-					dua minggu tidak ada kabar dari kami, dan mereka sudah bernegosiasi dengan agency lain. Catatan saya hari itu:
+					Pelajaran paling mahal datang dari deal yang gagal saya jaga sendiri. Calon klien menulis bahwa sudah dua minggu tidak ada kabar dari kami. Mereka sudah bernegosiasi dengan agency lain. Catatan saya hari itu:
 				</p>
 				<blockquote lang="en">“We failed too late response.”</blockquote>
 				<p>
-					Orangnya ada, niatnya ada. Yang tidak ada adalah proses yang memastikan follow-up terjadi.
+					Orangnya ada. Niatnya ada. Yang tidak ada adalah proses yang memastikan follow-up terjadi. Mungkin kamu juga pernah mengalaminya.
 				</p>
 			</section>
 
@@ -142,27 +141,27 @@ const copy = await getPageCopy('about');
 				<p>
 					Sekarang saya menjalankan bisnis saya bersama tim AI agent: <a href="/stack">chatagent.so, Read.ad, pSEO.bot</a>,
 					dan agent yang mengerjakannya. Di bulan November itu berarti pemakaian AI senilai sekitar $3.000 menurut harga
-					API, sekitar 135 jam kerja dalam 24 hari, lalu burnout. Sekarang saya bekerja 25 jam seminggu. Agent membuat
-					Anda lebih cepat. Agent tidak membuat Anda istirahat.
+					API, sekitar 135 jam kerja dalam 24 hari, lalu burnout. Sekarang saya bekerja 25 jam seminggu. Agent membuat kamu lebih cepat. Agent tidak membuat kamu istirahat.
 				</p>
 			</section>
 
 			<section aria-labelledby="abpm-h">
-				<h2 id="abpm-h">Sekarang saya mengajarkan cara kerjanya.</h2>
+				<h2 id="abpm-h">Sekarang saya mengajarkan caranya.</h2>
 				<p>
 					Di <cite>The E-Myth Revisited</cite>, Michael E. Gerber menulis bahwa sistem menjalankan bisnis dan orang
 					menjalankan sistem. Saya melihat satu hal berubah: agent sekarang bisa menjalankan sebagian sistem itu. Owner
 					dan tim yang menjalankan agent-nya.
 				</p>
 				<p>
-					Metodenya saya tulis di <a href={ABPM_REPO_URL}>framework Agentic BPM</a> yang terbuka untuk siapa saja.
+					Metodenya saya tulis di <a href={ABPM_REPO_URL}>framework Agentic BPM</a> yang terbuka untuk siapa saja. Saya
+					mulai dari sales, karena di situ saya paling lama bekerja, dan di situ kebocorannya paling cepat terlihat.
 				</p>
 			</section>
 
 			<section aria-labelledby="see-h">
 				<h2 id="see-h">Yang saya lihat berbeda.</h2>
 				<table class="see">
-					<thead><tr><th scope="col">Yang sering saya dengar</th><th scope="col">Yang saya lihat di proses dan angkanya</th></tr></thead>
+					<thead><tr><th scope="col">Yang sering saya dengar</th><th scope="col">Yang saya lihat di lapangan</th></tr></thead>
 					<tbody>
 						{
 							seeDifferently.map((r) => (

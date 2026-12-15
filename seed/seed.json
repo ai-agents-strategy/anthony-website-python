@@ -19965,8 +19965,8 @@
 				"status": "published",
 				"data": {
 					"title": "Beranda",
-					"heading": "Bisnis jalan tanpa semua harus lewat Anda.",
-					"intro": "Saya Anthony, trainer dan konsultan Agentic BPM. Saya bantu owner merapikan proses dulu, baru memasang AI agent di bagian yang tepat.",
+					"heading": "Sales jalan tanpa semua harus kamu kejar.",
+					"intro": "Lead sudah masuk, tapi banyak yang hilang sebelum closing. Saya Anthony. Saya bantu owner merapikan proses sales dulu, baru memasang AI agent di bagian yang tepat.",
 					"cta_label": "Ngobrol 30 menit",
 					"cta_url": "https://cal.com/christmantoro/30-min"
 				}
@@ -19978,8 +19978,8 @@
 				"status": "published",
 				"data": {
 					"title": "Layanan",
-					"heading": "Training dan konsultasi Agentic BPM.",
-					"intro": "Agentic BPM adalah cara mengelola proses bisnis ketika sebagian pekerjaannya dijalankan AI agent. Saya mulai dari masalah bisnisnya. Agent datang paling akhir.",
+					"heading": "Rapikan proses sales kamu, dari chat masuk sampai closing.",
+					"intro": "Saya melatih owner dan tim sales menemukan di mana lead hilang, lalu memperbaiki prosesnya. AI agent baru dipasang setelah prosesnya jelas.",
 					"cta_label": "Ngobrol 30 menit",
 					"cta_url": "https://cal.com/christmantoro/30-min"
 				}
@@ -19990,9 +19990,9 @@
 				"locale": "id",
 				"status": "published",
 				"data": {
-					"title": "AI agent dan tim Anda",
-					"heading": "Pakai AI agent bersama tim yang sudah Anda punya",
-					"intro": "Banyak proyek AI gagal karena alasan yang sederhana. Agent diperlakukan sebagai pengganti, jadi tim diam-diam menolak memakainya. Yang berhasil memperlakukan agent sebagai rekan kerja baru: tugasnya sempit, serah terimanya jelas."
+					"title": "AI agent dan tim kamu",
+					"heading": "Pakai AI agent bersama tim sales yang sudah kamu punya",
+					"intro": "Banyak proyek AI gagal karena tim merasa mau digantikan. Mereka diam-diam tidak memakainya. Perlakukan agent sebagai rekan kerja baru: tugasnya sempit, serah terimanya jelas."
 				}
 			},
 			{
@@ -20002,8 +20002,8 @@
 				"status": "published",
 				"data": {
 					"title": "Tentang",
-					"heading": "Tentang saya",
-					"intro": "Saya Anthony, trainer dan konsultan Agentic BPM. Yang saya ajarkan adalah cara kerja yang saya pakai sendiri untuk menjalankan bisnis saya."
+					"heading": "Saya pernah kehilangan deal karena telat follow-up.",
+					"intro": "Saya Anthony, trainer dan konsultan Agentic BPM. Sekarang saya fokus ke satu proses yang paling cepat terasa di rekening: sales."
 				}
 			},
 			{
@@ -20013,8 +20013,8 @@
 				"status": "published",
 				"data": {
 					"title": "Kontak",
-					"heading": "Kontak",
-					"intro": "Obrolan biasanya mulai dari satu pertanyaan: pekerjaan apa yang langsung berhenti kalau Anda tidak ada? Jadwalkan waktu, atau kirim email."
+					"heading": "Ceritakan di mana lead kamu hilang.",
+					"intro": "Belum tahu jawabannya? Tidak apa-apa. Justru itu yang kita cari bersama. Pilih waktu ngobrol, atau kirim email."
 				}
 			},
 			{
@@ -20024,8 +20024,8 @@
 				"status": "published",
 				"data": {
 					"title": "Karya",
-					"heading": "Sistem yang saya bangun dan jalankan sendiri.",
-					"intro": "Saya tidak hanya mengajar Agentic BPM. Saya memakainya setiap hari: AI agent mengerjakan bagian yang berulang, orang memegang keputusan dan hubungan dengan pelanggan."
+					"heading": "Sistem yang saya bangun dan pakai sendiri.",
+					"intro": "Saya tidak hanya mengajar. Saya memakai cara kerja ini setiap hari. AI agent mengerjakan yang berulang. Orang memegang keputusan dan hubungan dengan pelanggan."
 				}
 			},
 			{
@@ -20036,7 +20036,7 @@
 				"data": {
 					"title": "YouTube",
 					"heading": "Menjalankan bisnis dengan AI agent, dengan angka yang sebenarnya",
-					"intro": "Saya berbagi cara kerjanya, biayanya, dan apa yang rusak di tengah jalan. Untuk owner yang ingin bisnisnya jalan tanpa harus diawasi terus.",
+					"intro": "Saya berbagi cara kerjanya, biayanya, dan apa yang rusak di tengah jalan. Untuk owner yang tidak mau terus mengejar semuanya sendiri.",
 					"cta_label": "Subscribe di YouTube",
 					"cta_url": "https://www.youtube.com/@christmantoro"
 				}
