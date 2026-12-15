@@ -205,7 +205,7 @@ hr {
 }
 /* Wide tables in posts scroll inside themselves, so the page never scrolls sideways on a phone. */
 @media (max-width: 760px) {
-	.emdash-table {
+	main .emdash-table {
 		display: block;
 		overflow-x: auto;
 	}
